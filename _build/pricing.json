@@ -1,0 +1,53 @@
+{
+  "checked": "2026-12-16",
+  "companies": [
+    {"key": "chatgpt", "name": "ChatGPT", "maker": "OpenAI", "url": "https://chatgpt.com/pricing/"},
+    {"key": "claude", "name": "Claude", "maker": "Anthropic", "url": "https://claude.com/pricing"},
+    {"key": "gemini", "name": "Gemini", "maker": "Google", "url": "https://gemini.google/subscriptions/"}
+  ],
+  "tiers": [
+    {
+      "name": "무료",
+      "hint": "일단 써 보는 단계",
+      "plans": {
+        "chatgpt": {"plan": "Free", "price": "0달러", "points": ["글 대화는 넉넉하지만 파일 올리기, 이미지 만들기, 딥 리서치는 횟수 제한", "프로젝트 기능 있음"]},
+        "claude": {"plan": "Free", "price": "0달러", "points": ["5시간마다, 일주일마다 쓸 수 있는 양이 정해져 있음", "웹 검색, 파일 만들기, 아티팩트 가능. Opus 모델은 못 씀"]},
+        "gemini": {"plan": "무료", "price": "0달러", "points": ["Deep Research, Gemini Live, 이미지 만들기 가능", "구글 저장공간 15GB"]}
+      }
+    },
+    {
+      "name": "가벼운 유료",
+      "hint": "무료가 자주 막힐 때",
+      "plans": {
+        "chatgpt": {"plan": "Go", "price": "월 8달러", "points": ["무료보다 업로드, 이미지, 음성 대화가 더 많음", "광고가 붙을 수 있음"]},
+        "claude": null,
+        "gemini": {"plan": "Google AI Plus", "price": "월 4.99달러", "points": ["무료의 2배 사용량", "Gemini 4 Hydrogen, 저장공간 400GB"]}
+      }
+    },
+    {
+      "name": "기본 유료",
+      "hint": "매일 공부·작업에 쓸 때",
+      "plans": {
+        "chatgpt": {"plan": "Plus", "price": "월 20달러", "points": ["추론 모델, 늘어난 딥 리서치와 메모리", "코딩 도구 Codex를 더 많이"]},
+        "claude": {"plan": "Pro", "price": "월 20달러", "sub": "1년 결제면 월 17달러", "points": ["코딩 도구 Claude Code, Opus 모델, Research", "무료보다 많은 사용량"]},
+        "gemini": {"plan": "Google AI Pro", "price": "월 19.99달러", "sub": "1년 결제면 199.99달러", "points": ["무료의 4배 사용량, Gemini 4 Neon", "저장공간 5TB, YouTube Premium Lite 포함"]}
+      }
+    },
+    {
+      "name": "많이 쓰는 사람용",
+      "hint": "하루 종일 AI로 일할 때",
+      "plans": {
+        "chatgpt": {"plan": "Pro", "price": "월 100달러부터", "points": ["사용량에 따라 단계가 3개", "가장 센 Pro 모델, 가장 많은 딥 리서치"]},
+        "claude": {"plan": "Max / Ultra", "price": "월 100달러 / 200달러", "points": ["Max는 Pro의 5배 사용량", "Ultra는 일주일 기준 Pro의 10배, 5시간 제한 없음(인증 계정)"]},
+        "gemini": {"plan": "Google AI Ultra", "price": "월 99.99달러부터", "sub": "20배 단계는 199.99달러", "points": ["Pro의 5배 사용량(199.99달러는 20배)", "Gemini 4 Carbon, 저장공간 20TB부터"]}
+      }
+    }
+  ],
+  "sources": [
+    ["OpenAI · ChatGPT 요금제 페이지(2026.12.16 확인)", "https://chatgpt.com/pricing/"],
+    ["OpenAI · Introducing ChatGPT Go(2026.1.16, Go 8달러·Plus 20달러)", "https://openai.com/index/introducing-chatgpt-go/"],
+    ["OpenAI 개발자 커뮤니티 공지 · 100달러 Pro 단계(2026.4.9)", "https://community.openai.com/t/introducing-new-100-month-pro-tier/1378752"],
+    ["Anthropic · Claude 요금제 페이지(2026.12.16 확인)", "https://claude.com/pricing"],
+    ["Google · Gemini 구독 페이지(2026.12.16 확인)", "https://gemini.google/subscriptions/"]
+  ]
+}

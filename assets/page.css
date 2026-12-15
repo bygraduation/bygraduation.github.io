@@ -75,3 +75,31 @@
 .pg a.ait-tab:hover { color: var(--ink); }
 .pg a.ait-tab[aria-current="page"] { color: var(--ink); }
 .pg-peers li a { justify-self: start; }
+
+/* 요금제 비교 */
+.pr-table { padding: 0; gap: 0; overflow: hidden; }
+.pr-row { display: grid; grid-template-columns: minmax(0, 9rem) repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--rule); }
+.pr-row.pr-head { border-top: 0; border-bottom: 1.5px solid var(--ink); background: var(--paper); }
+.pr-row > div { padding: 16px 18px; min-width: 0; }
+.pr-row > div + div { border-left: 1px solid var(--rule); }
+.pr-co b { display: block; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+.pr-co span, .pr-tier span { display: block; font-size: 13px; color: var(--pencil); }
+.pr-tier b { display: block; font-weight: 800; }
+.pr-cname { display: none; font-size: 13px; font-weight: 700; color: var(--pencil); }
+.pr-plan { margin: 0; font-weight: 700; }
+.pr-price { margin: 2px 0 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+.pr-price .ait-num { background: none; padding: 0; }
+.pr-sub { margin: 2px 0 0; font-size: 13px; color: var(--pencil); }
+.pr-cell ul { margin: 10px 0 0; padding-left: 1.1em; font-size: 14px; }
+.pr-cell li { line-height: 1.6; }
+.pr-cell li + li { margin-top: 4px; }
+.pr-cell.is-none { display: flex; flex-direction: column; justify-content: center; }
+.pr-cell.is-none .ait-pen { margin: 0; white-space: normal; font-size: 22px; }
+.pr-src a { color: var(--pen); }
+@container (max-width: 760px) {
+  .pr-row { grid-template-columns: 1fr; }
+  .pr-row.pr-head { display: none; }
+  .pr-row > div + div { border-left: 0; border-top: 1px dashed var(--rule); }
+  .pr-tier { background: var(--paper); }
+  .pr-cname { display: block; }
+}

@@ -197,6 +197,7 @@ FOOTER_LINKS = lambda: (
     f'<a href="{href("")}">트래커</a>'
     f'<a href="{href("news/")}">AI 소식 모음</a>'
     f'<a href="{href("jobs/")}">직업별 AI 활용도</a>'
+    f'<a href="{href("pricing/")}">AI 요금제 비교</a>'
     f'<a href="{href("about/")}">소개</a>'
     f'<a href="{href("privacy/")}">개인정보 처리방침</a>'
     '</p>')
@@ -211,7 +212,7 @@ def footer():
 
 
 def nav(current):
-    tabs = [('', '트래커', 'home'), ('news/', '소식', 'news'), ('jobs/', '직업별 AI', 'jobs'), ('about/', '소개', 'about')]
+    tabs = [('', '트래커', 'home'), ('news/', '소식', 'news'), ('jobs/', '직업별 AI', 'jobs'), ('pricing/', '요금제', 'pricing'), ('about/', '소개', 'about')]
     t = ''.join(
         f'<a class="ait-tab" href="{href(p)}"{" aria-current=\"page\"" if k == current else ""}>{label}</a>'
         for p, label, k in tabs)
@@ -522,6 +523,57 @@ def build_jobs(data):
     return jobs, paths
 
 
+# ---------------------------------------------------------------- 요금제 비교
+def build_pricing():
+    f = BUILD / 'pricing.json'
+    if not f.exists():
+        return []
+    P = json.loads(f.read_text(encoding='utf-8'))
+    cos = P['companies']
+    head = '<div class="pr-row pr-head"><div></div>' + ''.join(
+        f'<div class="pr-co"><b>{e(c["name"])}</b><span>{e(c["maker"])}</span></div>' for c in cos) + '</div>'
+    rows = []
+    for t in P['tiers']:
+        cells = []
+        for c in cos:
+            pl = t['plans'].get(c['key'])
+            if not pl:
+                cells.append(f'<div class="pr-cell is-none"><span class="pr-cname">{e(c["name"])}</span><p class="ait-pen">이 단계 요금제는 없어요</p></div>')
+                continue
+            sub = f'<p class="pr-sub">{e(pl["sub"])}</p>' if pl.get('sub') else ''
+            pts = ''.join(f'<li>{e(x)}</li>' for x in pl.get('points', []))
+            cells.append(f'<div class="pr-cell"><span class="pr-cname">{e(c["name"])}</span><p class="pr-plan">{e(pl["plan"])}</p>'
+                         f'<p class="pr-price">{rich(pl["price"])}</p>{sub}<ul>{pts}</ul></div>')
+        rows.append(f'<div class="pr-row"><div class="pr-tier"><b>{e(t["name"])}</b><span>{e(t["hint"])}</span></div>{"".join(cells)}</div>')
+    srcs = ''.join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(l)}</a></li>' for l, u in P['sources'])
+    body = f'''  <header class="ait-vh pg-head">
+    <h1 class="ait-h2">ChatGPT, Claude, Gemini 요금제 한눈에 비교</h1>
+    <p class="ait-lede">세 회사 AI의 무료·유료 요금제를 가격대별로 나란히 놓았어요. 같은 줄끼리 비교하면 돼요.</p>
+    <p class="pg-sub">{kdate(P["checked"])}에 각 회사 공식 페이지에서 확인한 미국 달러 가격이에요. 나라마다 가격이 다를 수 있다고 OpenAI와 Google이 밝히고 있어서, 결제 전에 공식 페이지를 꼭 다시 보세요.</p>
+  </header>
+  <section class="ait-block pr-table" aria-label="요금제 비교표">
+    {head}
+    {"".join(rows)}
+  </section>
+  <section class="ait-block ait-career">
+    <h2 class="pg-h3">이렇게 고르면 돼요</h2>
+    <ul>
+      <li>궁금한 걸 묻고 공부한 걸 정리하는 정도면 무료부터 써 보세요. 같은 질문을 세 곳에 해 보고 답이 마음에 드는 쪽을 고르면 돼요.</li>
+      <li>무료가 자주 막힐 때만 한 단계 올려요. 기본 유료 요금제는 세 곳 다 한 달 20달러 안팎이에요.</li>
+      <li>요금제마다 쓸 수 있는 모델이 달라요. 어떤 모델이 실력이 좋은지는 <a href="{href("")}">트래커의 종합 점수</a>에서 볼 수 있어요.</li>
+      <li>가격과 사용량은 자주 바뀌어요. 이 표는 확인한 날짜 기준이에요.</li>
+    </ul>
+  </section>
+  <section class="ait-block ait-career">
+    <h2 class="pg-h3">출처</h2>
+    <ul class="pr-src">{srcs}</ul>
+  </section>'''
+    page('pricing/', f'ChatGPT, Claude, Gemini 요금제 비교 | {NAME}',
+         'ChatGPT, Claude, Gemini의 무료·유료 AI 요금제를 가격대별로 비교했어요. 각 회사 공식 페이지에서 확인한 가격과 사용량을 날짜와 함께 정리했어요.',
+         body, 'pricing', crumbs=[(NAME, ''), ('요금제 비교', 'pricing/')])
+    return [('pricing/', P['checked'])]
+
+
 # ---------------------------------------------------------------- 소개, 개인정보
 def build_static():
     about = f'''  <header class="ait-vh pg-head">
@@ -626,6 +678,7 @@ def build_home(data, items, jobs):
     inject = '<script>window.AIT_WEB = ' + json.dumps(web, ensure_ascii=False).replace('</', '<\\/') + ';</script>\n'
     src = src.replace('<script src="app.js"></script>', inject + f'<script src="app.js?v={ASSET_V}"></script>', 1)
     src = src.replace('<script src="data.js"></script>', f'<script src="data.js?v={ASSET_V}"></script>', 1)
+    src = re.sub(r'\s*<p class="ait-art-only">.*?</p>', '', src, count=1, flags=re.S)  # 아티팩트 전용 줄은 웹사이트에서 뺀다
     # 4) 바닥글에 사이트 메뉴
     src = src.replace('  </footer>', '    ' + FOOTER_LINKS() + '\n  </footer>', 1)
     (ROOT / 'index.html').write_text(src, encoding='utf-8')
@@ -657,7 +710,7 @@ def main():
     data = load_data()
     items, news_paths = build_news(data)
     jobs, job_paths = build_jobs(data)
-    static_paths = build_static()
+    static_paths = build_pricing() + build_static()
     home = build_home(data, items, jobs)
     build_meta(home + news_paths + job_paths + static_paths)
     print(f'완료: 소식 {len(items)}개, 직업 {len(jobs)}개, 주소 {SITE}{BASE}')
