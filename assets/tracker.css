@@ -198,6 +198,15 @@ body {
 .ait-tile-more { margin-top: auto; align-self: flex-start; padding: 20px 0 0; background: none; border: 0; cursor: pointer; font-weight: 700; color: var(--pen); text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
 .ait-tile:hover .ait-tile-more { text-decoration-thickness: 2px; }
 .ait-home-actions { margin-top: 0; }
+/* 홈: 다른 페이지로 가는 카드 */
+.ait-more { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+@container (max-width: 680px) { .ait-more { grid-template-columns: 1fr; } }
+.ait .ait-more-card { display: flex; flex-direction: column; gap: 6px; padding: 20px 22px; background: var(--sheet); border: 1.5px solid var(--ink); border-radius: var(--cds-radius); box-shadow: 4px 4px 0 var(--grid); color: var(--ink); text-decoration: none; }
+.ait .ait-more-card:hover { box-shadow: 4px 4px 0 var(--pen); }
+.ait-more-card b { font-size: 19px; font-weight: 800; letter-spacing: -0.02em; }
+.ait-more-card b::after { content: " →"; color: var(--pen); }
+.ait-more-card span { color: var(--pencil); line-height: 1.6; }
+.ait .ait-tab-link { text-decoration: none; color: var(--pen); }
 
 /* 홈: 최신 소식 쪽지 */
 .ait-latest { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 24px 24px 22px; background: var(--sheet); border: 1.5px solid var(--ink); border-radius: var(--cds-radius); box-shadow: 4px 4px 0 var(--grid); cursor: pointer; }

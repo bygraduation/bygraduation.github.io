@@ -211,6 +211,15 @@ body {
 .ait-tile-more { margin-top: auto; align-self: flex-start; padding: 20px 0 0; background: none; border: 0; cursor: pointer; font-weight: 700; color: var(--pen); text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
 .ait-tile:hover .ait-tile-more { text-decoration-thickness: 2px; }
 .ait-home-actions { margin-top: 0; }
+/* 홈: 다른 페이지로 가는 카드 */
+.ait-more { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+@container (max-width: 680px) { .ait-more { grid-template-columns: 1fr; } }
+.ait .ait-more-card { display: flex; flex-direction: column; gap: 6px; padding: 20px 22px; background: var(--sheet); border: 1.5px solid var(--ink); border-radius: var(--cds-radius); box-shadow: 4px 4px 0 var(--grid); color: var(--ink); text-decoration: none; }
+.ait .ait-more-card:hover { box-shadow: 4px 4px 0 var(--pen); }
+.ait-more-card b { font-size: 19px; font-weight: 800; letter-spacing: -0.02em; }
+.ait-more-card b::after { content: " →"; color: var(--pen); }
+.ait-more-card span { color: var(--pencil); line-height: 1.6; }
+.ait .ait-tab-link { text-decoration: none; color: var(--pen); }
 
 /* 홈: 최신 소식 쪽지 */
 .ait-latest { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 24px 24px 22px; background: var(--sheet); border: 1.5px solid var(--ink); border-radius: var(--cds-radius); box-shadow: 4px 4px 0 var(--grid); cursor: pointer; }
@@ -482,6 +491,7 @@ body {
       <button type="button" class="ait-tab" role="tab" id="tab-jobs" data-goto="jobs-view" aria-controls="jobs-view" aria-selected="false" tabindex="-1">직업 찾기</button>
       <button type="button" class="ait-tab" role="tab" id="tab-metrics" data-goto="metrics" aria-controls="metrics" aria-selected="false" tabindex="-1">지표</button>
       <button type="button" class="ait-tab" role="tab" id="tab-sources" data-goto="sources" aria-controls="sources" aria-selected="false" tabindex="-1">자료와 방법</button>
+      <a class="ait-tab ait-tab-link" href="https://bygraduation.github.io/pricing/" target="_blank" rel="noopener">요금제 비교</a>
     </div>
   </nav>
 
@@ -537,6 +547,11 @@ body {
       <button type="button" class="ait-btn" data-goto="metrics">지표 확인하기</button>
       <button type="button" class="ait-btn is-quiet" data-goto="jobs-view">내 희망 직업 찾아보기</button>
     </div>
+    <nav class="ait-more" aria-label="더 볼 수 있는 페이지">
+      <a class="ait-more-card" href="https://bygraduation.github.io/pricing/" target="_blank" rel="noopener"><b>AI 요금제 비교</b><span>ChatGPT, Claude, Gemini 무료·유료 요금제를 가격대별로 나란히</span></a>
+      <a class="ait-more-card" href="https://bygraduation.github.io/jobs/" target="_blank" rel="noopener"><b>직업별 AI 활용도</b><span>직업 43개, AI가 실제로 얼마나 쓰이는지와 대체 가능성 설명</span></a>
+      <a class="ait-more-card" href="https://bygraduation.github.io/news/" target="_blank" rel="noopener"><b>AI 소식 모음</b><span>원문으로 확인한 AI 소식을 날짜순으로</span></a>
+    </nav>
   </section>
 
   <!-- ============ 소식 ============ -->

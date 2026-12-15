@@ -530,31 +530,35 @@ def build_pricing():
         return []
     P = json.loads(f.read_text(encoding='utf-8'))
     cos = P['companies']
-    head = '<div class="pr-row pr-head"><div></div>' + ''.join(
-        f'<div class="pr-co"><b>{e(c["name"])}</b><span>{e(c["maker"])}</span></div>' for c in cos) + '</div>'
-    rows = []
+    blocks = []
     for t in P['tiers']:
-        cells = []
+        cards = []
         for c in cos:
             pl = t['plans'].get(c['key'])
+            co = f'<p class="pr-co"><b>{e(c["name"])}</b> <span>{e(c["maker"])}</span></p>'
             if not pl:
-                cells.append(f'<div class="pr-cell is-none"><span class="pr-cname">{e(c["name"])}</span><p class="ait-pen">이 단계 요금제는 없어요</p></div>')
+                cards.append(f'<div class="pr-card is-none">{co}<p class="pr-none">이 가격대 요금제는 없어요</p></div>')
                 continue
             sub = f'<p class="pr-sub">{e(pl["sub"])}</p>' if pl.get('sub') else ''
             pts = ''.join(f'<li>{e(x)}</li>' for x in pl.get('points', []))
-            cells.append(f'<div class="pr-cell"><span class="pr-cname">{e(c["name"])}</span><p class="pr-plan">{e(pl["plan"])}</p>'
-                         f'<p class="pr-price">{rich(pl["price"])}</p>{sub}<ul>{pts}</ul></div>')
-        rows.append(f'<div class="pr-row"><div class="pr-tier"><b>{e(t["name"])}</b><span>{e(t["hint"])}</span></div>{"".join(cells)}</div>')
+            cards.append(f'<div class="pr-card">{co}<p class="pr-plan">{e(pl["plan"])}</p>'
+                         f'<p class="pr-price">{e(pl["price"])}</p>{sub}<ul>{pts}</ul></div>')
+        blocks.append(f'''  <section class="pr-tier">
+    <h2 class="pr-tier-h">{e(t["name"])} <span>{e(t["hint"])}</span></h2>
+    <div class="pr-cards">{"".join(cards)}</div>
+  </section>''')
+    summary = ''.join(f'<li>{rich(x)}</li>' for x in P.get('summary', []))
     srcs = ''.join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(l)}</a></li>' for l, u in P['sources'])
     body = f'''  <header class="ait-vh pg-head">
     <h1 class="ait-h2">ChatGPT, Claude, Gemini 요금제 한눈에 비교</h1>
-    <p class="ait-lede">세 회사 AI의 무료·유료 요금제를 가격대별로 나란히 놓았어요. 같은 줄끼리 비교하면 돼요.</p>
+    <p class="ait-lede">세 회사 AI의 무료·유료 요금제를 가격대별로 나란히 놓았어요. 같은 가격대끼리 비교하면 돼요.</p>
     <p class="pg-sub">{kdate(P["checked"])}에 각 회사 공식 페이지에서 확인한 미국 달러 가격이에요. 나라마다 가격이 다를 수 있다고 OpenAI와 Google이 밝히고 있어서, 결제 전에 공식 페이지를 꼭 다시 보세요.</p>
   </header>
-  <section class="ait-block pr-table" aria-label="요금제 비교표">
-    {head}
-    {"".join(rows)}
+  <section class="ait-block ait-career pr-summary">
+    <h2 class="pg-h3">한눈에 보면</h2>
+    <ul>{summary}</ul>
   </section>
+{chr(10).join(blocks)}
   <section class="ait-block ait-career">
     <h2 class="pg-h3">이렇게 고르면 돼요</h2>
     <ul>
@@ -679,6 +683,8 @@ def build_home(data, items, jobs):
     src = src.replace('<script src="app.js"></script>', inject + f'<script src="app.js?v={ASSET_V}"></script>', 1)
     src = src.replace('<script src="data.js"></script>', f'<script src="data.js?v={ASSET_V}"></script>', 1)
     src = re.sub(r'\s*<p class="ait-art-only">.*?</p>', '', src, count=1, flags=re.S)  # 아티팩트 전용 줄은 웹사이트에서 뺀다
+    # 아티팩트에서 웹사이트로 가는 절대 주소는 웹사이트에서는 같은 창 상대 주소로 바꾼다
+    src = re.sub(r'href="https://bygraduation\.github\.io/([^"]*)" target="_blank" rel="noopener"', lambda m: f'href="{href(m.group(1))}"', src)
     # 4) 바닥글에 사이트 메뉴
     src = src.replace('  </footer>', '    ' + FOOTER_LINKS() + '\n  </footer>', 1)
     (ROOT / 'index.html').write_text(src, encoding='utf-8')
