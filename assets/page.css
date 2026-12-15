@@ -1,0 +1,77 @@
+/* 하위 페이지(소식, 직업, 소개)용. 색과 글꼴은 tracker.css의 공책 토큰을 그대로 쓴다. */
+.pg .ait-brand { text-decoration: none; color: var(--ink); }
+.pg a.ait-tab { text-decoration: none; }
+.pg .ait-tab[aria-current="page"] { background: var(--sheet); color: var(--ink); border-color: var(--ink); font-weight: 700; padding-bottom: 12.5px; }
+@container (max-width: 620px) { .pg .ait-tab[aria-current="page"] { padding-bottom: 11.5px; } }
+.pg a.ait-btn { text-decoration: none; }
+.pg a.ait-btn:not(.is-quiet) { color: var(--sheet); }
+.pg a.ait-btn.is-quiet { color: var(--ink); }
+
+.pg-main { display: flex; flex-direction: column; gap: var(--cds-gap-xl); padding-top: clamp(24px, 4cqi, 44px); }
+.pg-crumbs { margin: 0 0 -18px; font-size: 14px; color: var(--pencil); }
+.pg-crumbs a { color: var(--pencil); }
+.pg-head { gap: 12px; }
+.pg-h3 { margin: 0; font-size: clamp(20px, 3cqi, 25px); font-weight: 800; line-height: 1.35; letter-spacing: -0.02em; }
+.pg-h4 { margin: 0 0 8px; font-size: 14px; font-weight: 800; color: var(--ink); }
+.ait-log-read .pg-h4 { color: var(--pencil); }
+.pg-sub { margin: 0; font-size: 14px; color: var(--pencil); }
+
+/* 소식 한 개 */
+.pg-article .ait-log-date { font-size: 15px; }
+.pg-news-h { margin: 0 0 22px; font-size: clamp(25px, 3.6cqi, 34px); font-weight: 800; line-height: 1.3; letter-spacing: -0.03em; }
+.ait-log-facts + .ait-log-read { margin-top: 22px; }
+.pg-pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@container (max-width: 620px) { .pg-pager { grid-template-columns: 1fr; } }
+.pg-pager a { display: flex; flex-direction: column; gap: 4px; padding: 14px 18px; border: 1.5px solid var(--ink); border-radius: var(--cds-radius); background: var(--sheet); color: var(--ink); text-decoration: none; font-weight: 700; line-height: 1.45; }
+.pg-pager a span { font-size: 13px; font-weight: 600; color: var(--pencil); }
+.pg-pager a:hover { background: var(--pen-soft); }
+.pg-next { text-align: right; }
+.pg-cta p { margin: 0; }
+
+/* 소식 모음 */
+.pg-news-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 18px; }
+.pg-news-row { display: grid; grid-template-columns: minmax(0, 8.5rem) minmax(0, 1fr); gap: 0 28px; }
+.pg-news-row > div { background: var(--sheet); border: 1.5px solid var(--ink); border-radius: var(--cds-radius); box-shadow: 4px 4px 0 var(--grid); padding: 20px 24px; }
+.pg-news-row .ait-log-date { padding-top: 22px; }
+.pg-news-row h2 a { color: var(--ink); text-decoration: none; }
+.pg-news-row h2 a:hover { color: var(--pen); text-decoration: underline; }
+.pg-news-row p { margin: 8px 0 0; }
+@container (max-width: 680px) {
+  .pg-news-row { grid-template-columns: 1fr; gap: 8px; }
+  .pg-news-row .ait-log-date { padding-top: 0; }
+}
+
+/* 직업 */
+.pg-job { display: flex; flex-direction: column; gap: var(--cds-gap-xl); }
+.pg-job .ait-job-k { margin: 0; }
+.pg-job .ait-career p { margin: 0; }
+.pg-peers { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.pg .pg-peers li { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr) 3.2rem; align-items: center; gap: 14px; padding: 7px 0; border-bottom: 1px solid var(--rule); }
+.pg .pg-peers li::before { content: none; }
+.pg-peers li b { text-align: right; font-variant-numeric: tabular-nums; }
+.pg-peers li.is-me a { font-weight: 800; color: var(--ink); background: linear-gradient(transparent 52%, var(--hl) 52%, var(--hl) 92%, transparent 92%); text-decoration: none; }
+.pg-mini { display: block; height: 10px; border: 1.5px solid var(--ink); border-radius: 2px; overflow: hidden; background: var(--sheet); }
+.pg-mini i { display: block; height: 100%; background: var(--pen); }
+.pg-job-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 26px 40px; }
+.pg-job-group .ait-job-gname { margin-bottom: 0; }
+
+/* 소개, 개인정보 */
+.pg-prose { max-width: none; }
+.pg-prose > * { max-width: 66ch; }
+.pg-prose .pg-h3 { margin-top: 14px; font-size: 20px; }
+.pg-prose .pg-h3:first-child { margin-top: 0; }
+.pg-prose p, .pg-prose ul { margin: 0; }
+.pg-prose ul { padding-left: 1.2em; }
+.pg-prose li + li { margin-top: 6px; }
+
+/* 바닥글 메뉴 (트래커 홈도 같이 씀) */
+.ait-footer-links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.ait .ait-footer-links a { color: var(--pencil); }
+
+/* 트래커 홈(웹사이트판): 소식, 직업에서 따로 열리는 페이지로 */
+.ait-log-perma, .ait-job-more { display: inline-block; margin-top: 16px; font-weight: 700; font-size: 15px; color: var(--pen); }
+.ait-job-more { margin-top: 0; }
+.pg a.ait-tab { color: var(--pencil); }
+.pg a.ait-tab:hover { color: var(--ink); }
+.pg a.ait-tab[aria-current="page"] { color: var(--ink); }
+.pg-peers li a { justify-self: start; }

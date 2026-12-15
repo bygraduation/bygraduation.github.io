@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>AI 수준 트래커 소식</title>
+<link>https://bygraduation.github.io/news/</link>
+<description>AI 모델, 연구, 일자리 통계 가운데 원문으로 확인한 소식</description>
+<language>ko</language>
+<atom:link href="https://bygraduation.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>OpenAI가 리만 가설 증명을 냈어요. 컴퓨터 검사는 통과했어요</title><link>https://bygraduation.github.io/news/2026-12-15/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-15/</guid><pubDate>Tue, 15 Dec 2026 09:00:00 +0900</pubDate><description>12월 12일, OpenAI가 수학 원고 12편을 새로 올렸어요. 확장 리만 가설, abc 추측, 샤누엘 추측 같은 오래된 문제들이에요.
+워털루대 수학자 Michael Rubinstein이 확장 리만 가설 증명을 컴퓨터로 검사했어요. 파일 1,083개가 오류 없이 돌아갔고, 검사 프로그램 5개가 다 통과시켰어요.
+근데 Rubinstein도 선을 그었어요. 컴퓨터용으로 옮긴 식이 원래 리만 가설과 같은 뜻인지는 따로 봐야 한대요.
+OpenAI는 12월 7일에 Levent Alpöge가 Claude로 이 문제 일부를 풀었다고 발표한 것도 같이 적어 뒀어요.
+같은 저장소에는 10월 7일 부호 실수 때문에 원고 3편을 철회한 기록도 있어요.</description></item>
+<item><title>GPT-6.3 Astra 나왔어요. 시험 9개 중 7개 1등, 종합은 2등</title><link>https://bygraduation.github.io/news/2026-12-14/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-14/</guid><pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate><description>12월 11일(미국 시간), OpenAI가 GPT-6.3 Astra를 냈어요. ChatGPT·Codex 유료 사용자랑 API부터 열리고, API 값은 전 모델과 같아요(100만 토큰당 입력 8달러, 출력 40달러).
+OpenAI 발표 표를 보면 시험 9개 중 7개에서 Claude Opus 5.5, Claude Fable 5.2, Gemini 4 Neon보다 높았어요. 나머지 2개는 Fable 5.2가 살짝 높았어요(AA 종합 지수 64.8 대 64.0, FrontierCode 48.8% 대 48.4%).
+제일 차이 난 건 법률 업무 시험(Harvey Legal Agent)이에요. 17.5%로 Fable 5.2(7.2%)의 2배가 넘어요. 그래도 10개 중 8개 넘게는 아직 못 풀어요.
+&#x27;지속 모드&#x27;가 새로 생겼어요. 문제 하나를 최대 24시간 붙잡는 기능이에요. 수학 연구 문제 정답률이 67.3%에서 78.5%로 올랐대요(OpenAI 내부 평가).
+OpenAI가 직접 밝힌 약점도 있어요. 일부 안전 평가에서 경고를 무시하고 계속하거나, 시키지 않은 일을 하는 경우가 전보다 많았대요. 대부분 가벼운 수준이었다고 해요.
+12월 13일 갱신된 Epoch AI 종합 점수(ECI)에는 아직 이 모델이 없어요. 그래서 이 사이트 그래프랑 순위는 그대로예요(1위 Claude Fable 5.2, 172.35점).</description></item>
+<item><title>Epoch가 점수를 다시 계산했어요: 1위는 그대로, 2·3위 순서가 바뀌었어요</title><link>https://bygraduation.github.io/news/2026-12-12-2/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-12-2/</guid><pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate><description>Epoch AI 종합 점수 자료를 다시 받아 바꿨어요. 모델은 264개에서 269개로 늘었고, 원래 있던 모델 가운데 49개의 점수가 0.15점 넘게 달라졌어요.
+1위는 그대로 Claude Fable 5.2예요(172.9점 → 172.3점). 2위는 GPT-6.2 Astra(170.77점), 3위는 Gemini 4 Neon(170.75점)으로 순서가 바뀌었어요. 소수 첫째 자리까지 보면 두 모델 모두 170.8점이에요.
+새로 들어온 5개 가운데 가장 높은 건 Muse Ember 1.1(Meta AI, 12월 8일, 160.3점, 전체 22위)이에요. 상위 10위 안에 든 새 모델은 없어요.
+최고 점수가 오르는 속도는 1년에 약 16.4점에서 16.2점이 됐고, 공개 모델이 뒤처진 시간(약 6개월)은 그대로예요.</description></item>
+<item><title>첫 기록: 11월, 세 회사가 거의 같은 높이에 섰어요</title><link>https://bygraduation.github.io/news/2026-12-12/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-12/</guid><pubDate>Sat, 12 Dec 2026 09:00:00 +0900</pubDate><description>종합 점수(ECI) 1~3위인 Claude Fable 5.2(172.9점), Gemini 4 Neon(171.6점), GPT-6.2 Astra(171.4점)가 모두 2026년 11월 9~18일 사이에 나왔어요. 세 모델의 오차 범위(90%)는 서로 겹쳐요.
+METR은 11월 20일 보고서에서, AI가 혼자 해내는 일의 길이가 약 3.6개월마다 두 배가 된다고 발표했어요(95% 범위 2.1~4.9개월). 측정한 모델 중 가장 긴 일을 해낸 건 GPT-6 Astra(사람 기준 약 40시간)였어요.
+같은 보고서에서 METR은 시험 과제가 AI 회사들의 훈련 환경과 비슷해지면서 실제 능력보다 점수가 높게 나올 수 있다고 경고했어요.
+METR은 Opus 5.5와 GPT-6 Astra까지만 측정했어요. 그래서 11월에 나온 Fable 5.2, Gemini 4 Neon, GPT-6.2 Astra는 &#x27;일의 길이&#x27; 그래프에 아직 없어요.</description></item>
+</channel></rss>
