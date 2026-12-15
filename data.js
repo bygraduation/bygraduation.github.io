@@ -1,1 +1,3030 @@
-window.AIT_DATA = {"eci":[{"model":"LLaMA-65B","org":"Meta AI","date":"2023-02-24","eci":102.01,"ci_low":93.9,"ci_high":109.1,"weights":"open"},{"model":"LLaMA-33B","org":"Meta AI","date":"2023-02-24","eci":97.03,"ci_low":87.77,"ci_high":104.89,"weights":"open"},{"model":"LLaMA-13B","org":"Meta AI","date":"2023-02-24","eci":86.06,"ci_low":74.79,"ci_high":96.09,"weights":"open"},{"model":"LLaMA-7B","org":"Meta AI","date":"2023-02-24","eci":78.35,"ci_low":65.12,"ci_high":89.84,"weights":"open"},{"model":"GPT-4 (Mar 2023)","org":"OpenAI","date":"2023-03-14","eci":121.58,"ci_low":117.85,"ci_high":124.9,"weights":"closed"},{"model":"Cerebras-GPT-13B","org":"Cerebras Systems","date":"2023-03-20","eci":50.76,"ci_low":29.2,"ci_high":68.85,"weights":"open"},{"model":"Dolly 2.0-12b","org":"Databricks","date":"2023-04-11","eci":57.1,"ci_low":37.4,"ci_high":73.87,"weights":"open"},{"model":"vicuna-13b-v1.1","org":"(미상)","date":"2023-04-12","eci":77.04,"ci_low":62.32,"ci_high":89.58,"weights":"unknown"},{"model":"Falcon-7B","org":"Technology Innovation Institute","date":"2023-04-24","eci":74.34,"ci_low":60.25,"ci_high":86.49,"weights":"open"},{"model":"RedPajama-INCITE-7B-Base","org":"(미상)","date":"2023-05-04","eci":59.19,"ci_low":39.72,"ci_high":75.41,"weights":"unknown"},{"model":"MPT-7B","org":"MosaicML","date":"2023-05-05","eci":74.66,"ci_low":60.36,"ci_high":86.43,"weights":"open"},{"model":"PaLM 2-L","org":"(미상)","date":"2023-05-17","eci":114.13,"ci_low":99.29,"ci_high":130.14,"weights":"unknown"},{"model":"PaLM 2-M","org":"(미상)","date":"2023-05-17","eci":98.68,"ci_low":86.12,"ci_high":110.26,"weights":"unknown"},{"model":"PaLM 2-S","org":"(미상)","date":"2023-05-17","eci":94.53,"ci_low":81.2,"ci_high":106.44,"weights":"unknown"},{"model":"Falcon-40B","org":"Technology Innovation Institute","date":"2023-05-25","eci":91.44,"ci_low":80.88,"ci_high":100.36,"weights":"open"},{"model":"open_llama_7b","org":"(미상)","date":"2023-06-07","eci":65.68,"ci_low":48.72,"ci_high":80.56,"weights":"unknown"},{"model":"GPT-4 (Jun 2023)","org":"OpenAI","date":"2023-06-13","eci":119.91,"ci_low":116.3,"ci_high":123.18,"weights":"closed"},{"model":"GPT-3.5 Turbo (Jun 2023)","org":"OpenAI","date":"2023-06-13","eci":106.37,"ci_low":98.13,"ci_high":113.57,"weights":"closed"},{"model":"MPT-30B","org":"MosaicML","date":"2023-06-22","eci":86.06,"ci_low":74.69,"ci_high":95.9,"weights":"open"},{"model":"chatglm2-6b","org":"(미상)","date":"2023-06-24","eci":74.71,"ci_low":59.6,"ci_high":87.81,"weights":"unknown"},{"model":"XGen-7B","org":"Salesforce","date":"2023-06-27","eci":71.45,"ci_low":55.52,"ci_high":85.05,"weights":"open"},{"model":"internlm-7b","org":"(미상)","date":"2023-07-05","eci":85.47,"ci_low":73.69,"ci_high":95.49,"weights":"unknown"},{"model":"Claude 2","org":"Anthropic","date":"2023-07-11","eci":117.32,"ci_low":112.78,"ci_high":121.2,"weights":"closed"},{"model":"Llama 2-70B","org":"Meta AI","date":"2023-07-18","eci":106.03,"ci_low":100.24,"ci_high":111.26,"weights":"open"},{"model":"Llama 2-13B","org":"Meta AI","date":"2023-07-18","eci":96.98,"ci_low":88.15,"ci_high":104.76,"weights":"open"},{"model":"Llama 2-34B","org":"Meta AI","date":"2023-07-18","eci":94.66,"ci_low":85.27,"ci_high":102.95,"weights":"closed"},{"model":"Llama 2-7B","org":"Meta AI","date":"2023-07-18","eci":84.07,"ci_low":72.06,"ci_high":94.5,"weights":"open"},{"model":"Stable Beluga 2","org":"Stability AI","date":"2023-07-20","eci":109.62,"ci_low":102.28,"ci_high":116.17,"weights":"open"},{"model":"Claude Instant","org":"Anthropic","date":"2023-08-09","eci":114.2,"ci_low":107.49,"ci_high":120.22,"weights":"closed"},{"model":"Falcon-180B","org":"Technology Innovation Institute","date":"2023-09-06","eci":107.33,"ci_low":98.95,"ci_high":114.76,"weights":"open"},{"model":"Baichuan2-13B","org":"Baichuan","date":"2023-09-06","eci":92.43,"ci_low":82.02,"ci_high":101.25,"weights":"open"},{"model":"Phi-1.5","org":"Microsoft","date":"2023-09-11","eci":69.47,"ci_low":52.27,"ci_high":83.8,"weights":"open"},{"model":"internlm-20b","org":"(미상)","date":"2023-09-18","eci":99.45,"ci_low":90.04,"ci_high":107.8,"weights":"unknown"},{"model":"Baichuan 2-7B","org":"Baichuan","date":"2023-09-20","eci":84.42,"ci_low":72.2,"ci_high":94.96,"weights":"open"},{"model":"Qwen-14B","org":"Alibaba","date":"2023-09-24","eci":102.16,"ci_low":93.77,"ci_high":109.62,"weights":"open"},{"model":"Mistral 7B v0.1","org":"Mistral AI","date":"2023-09-27","eci":103.2,"ci_low":95.93,"ci_high":109.73,"weights":"open"},{"model":"Qwen-7B","org":"Alibaba","date":"2023-09-28","eci":89.89,"ci_low":79.14,"ci_high":99.16,"weights":"open"},{"model":"DeepSeek Coder 33B","org":"DeepSeek,Peking University","date":"2023-11-02","eci":77.27,"ci_low":62.01,"ci_high":90.01,"weights":"open"},{"model":"DeepSeek Coder 6.7B","org":"DeepSeek,Peking University","date":"2023-11-02","eci":68.68,"ci_low":51.17,"ci_high":83.38,"weights":"open"},{"model":"GPT-3.5 Turbo (Nov 2023)","org":"OpenAI","date":"2023-11-06","eci":112.79,"ci_low":107.77,"ci_high":117.2,"weights":"closed"},{"model":"Yi 6B","org":"01.AI","date":"2023-11-22","eci":94.83,"ci_low":84.58,"ci_high":103.26,"weights":"open"},{"model":"Qwen-1_8B","org":"(미상)","date":"2023-11-30","eci":61.18,"ci_low":43.24,"ci_high":76.71,"weights":"unknown"},{"model":"Mixtral 8x7B","org":"Mistral AI","date":"2023-12-11","eci":113.31,"ci_low":108.37,"ci_high":117.67,"weights":"open"},{"model":"Phi-2","org":"Microsoft","date":"2023-12-12","eci":96.82,"ci_low":87.62,"ci_high":104.78,"weights":"open"},{"model":"GPT-4 Turbo (Nov 2023)","org":"OpenAI","date":"2024-01-25","eci":124.84,"ci_low":121.62,"ci_high":127.74,"weights":"closed"},{"model":"GPT-3.5 Turbo (Jan 2024)","org":"OpenAI","date":"2024-01-25","eci":113.0,"ci_low":108.23,"ci_high":117.28,"weights":"closed"},{"model":"StarCoder 2 15B","org":"Hugging Face,ServiceNow,Nvidia,BigCode","date":"2024-02-20","eci":96.69,"ci_low":85.47,"ci_high":106.49,"weights":"open"},{"model":"StarCoder 2 7B","org":"Hugging Face,ServiceNow,Nvidia,BigCode","date":"2024-02-20","eci":73.53,"ci_low":57.09,"ci_high":87.46,"weights":"open"},{"model":"Gemma 7B","org":"Google DeepMind","date":"2024-02-21","eci":103.59,"ci_low":95.9,"ci_high":110.26,"weights":"open"},{"model":"Gemma 2B","org":"Google DeepMind","date":"2024-02-21","eci":76.73,"ci_low":63.0,"ci_high":88.48,"weights":"open"},{"model":"StarCoder 2 3B","org":"Hugging Face,ServiceNow,Nvidia,BigCode","date":"2024-02-22","eci":67.77,"ci_low":49.79,"ci_high":82.67,"weights":"open"},{"model":"Mistral Large","org":"Mistral AI","date":"2024-02-26","eci":120.13,"ci_low":116.18,"ci_high":123.68,"weights":"closed"},{"model":"Nemotron-4 15B","org":"Nvidia","date":"2024-02-26","eci":99.76,"ci_low":90.96,"ci_high":107.53,"weights":"closed"},{"model":"Claude 3 Opus","org":"Anthropic","date":"2024-02-29","eci":125.69,"ci_low":122.76,"ci_high":128.31,"weights":"closed"},{"model":"Claude 3 Sonnet","org":"Anthropic","date":"2024-02-29","eci":119.82,"ci_low":115.99,"ci_high":123.28,"weights":"closed"},{"model":"Yi-9B","org":"(미상)","date":"2024-03-01","eci":102.62,"ci_low":91.6,"ci_high":112.3,"weights":"unknown"},{"model":"Claude 3 Haiku","org":"Anthropic","date":"2024-03-07","eci":117.91,"ci_low":113.84,"ci_high":121.48,"weights":"closed"},{"model":"GPT-4 Turbo (Apr 2024)","org":"OpenAI","date":"2024-04-09","eci":125.91,"ci_low":122.89,"ci_high":128.53,"weights":"closed"},{"model":"CodeQwen1.5-7B","org":"(미상)","date":"2024-04-15","eci":76.01,"ci_low":60.53,"ci_high":89.08,"weights":"unknown"},{"model":"Mixtral 8x22B","org":"Mistral AI","date":"2024-04-17","eci":118.83,"ci_low":114.7,"ci_high":122.64,"weights":"open"},{"model":"Llama 3-70B","org":"Meta AI","date":"2024-04-18","eci":121.49,"ci_low":117.91,"ci_high":124.8,"weights":"open"},{"model":"Llama 3-8B","org":"Meta AI","date":"2024-04-18","eci":109.29,"ci_low":103.69,"ci_high":114.13,"weights":"open"},{"model":"phi-3-small 7.4B","org":"Microsoft","date":"2024-04-23","eci":116.34,"ci_low":110.67,"ci_high":121.84,"weights":"open"},{"model":"phi-3-medium 14B","org":"Microsoft","date":"2024-04-23","eci":114.22,"ci_low":109.34,"ci_high":118.65,"weights":"open"},{"model":"phi-3-mini 3.8B","org":"Microsoft","date":"2024-04-23","eci":110.79,"ci_low":104.51,"ci_high":116.4,"weights":"open"},{"model":"DeepSeek-V2 (MoE-236B, May 2024)","org":"DeepSeek","date":"2024-05-07","eci":120.84,"ci_low":114.12,"ci_high":127.42,"weights":"open"},{"model":"Falcon 2 11B","org":"Technology Innovation Institute","date":"2024-05-09","eci":99.75,"ci_low":89.19,"ci_high":109.06,"weights":"open"},{"model":"GPT-4o (May 2024)","org":"OpenAI","date":"2024-05-13","eci":128.12,"ci_low":125.42,"ci_high":130.61,"weights":"closed"},{"model":"Gemini 1.5 Pro (May 2024)","org":"Google DeepMind","date":"2024-05-14","eci":125.47,"ci_low":122.29,"ci_high":128.34,"weights":"closed"},{"model":"Gemini 1.5 Flash (May 2024)","org":"Google DeepMind","date":"2024-05-23","eci":120.75,"ci_low":116.86,"ci_high":124.2,"weights":"closed"},{"model":"Qwen2-72B","org":"Alibaba","date":"2024-06-07","eci":122.49,"ci_low":118.91,"ci_high":125.67,"weights":"open"},{"model":"DeepSeek-Coder-V2-Lite-Base","org":"(미상)","date":"2024-06-13","eci":99.93,"ci_low":89.66,"ci_high":108.76,"weights":"unknown"},{"model":"Claude 3.5 Sonnet","org":"Anthropic","date":"2024-06-20","eci":130.0,"ci_low":null,"ci_high":null,"weights":"closed"},{"model":"Gemma 2 27B","org":"Google DeepMind","date":"2024-06-24","eci":118.81,"ci_low":114.67,"ci_high":122.37,"weights":"open"},{"model":"Gemma 2 9B","org":"Google DeepMind","date":"2024-06-24","eci":112.56,"ci_low":107.09,"ci_high":117.58,"weights":"open"},{"model":"GPT-4o mini","org":"OpenAI","date":"2024-07-18","eci":123.95,"ci_low":120.79,"ci_high":126.73,"weights":"closed"},{"model":"Mistral NeMo","org":"Mistral AI","date":"2024-07-18","eci":114.01,"ci_low":109.03,"ci_high":118.42,"weights":"open"},{"model":"Llama 3.1-405B","org":"Meta AI","date":"2024-07-23","eci":127.95,"ci_low":125.11,"ci_high":130.56,"weights":"open"},{"model":"Llama 3.1-70B","org":"Meta AI","date":"2024-07-23","eci":124.78,"ci_low":121.68,"ci_high":127.57,"weights":"open"},{"model":"Llama 3.1-8B","org":"Meta AI","date":"2024-07-23","eci":111.04,"ci_low":105.41,"ci_high":115.98,"weights":"open"},{"model":"Mistral Large 2 (Jul 2024)","org":"Mistral AI","date":"2024-07-24","eci":126.49,"ci_low":123.39,"ci_high":129.33,"weights":"open"},{"model":"GPT-4o (Aug 2024)","org":"OpenAI","date":"2024-08-06","eci":127.19,"ci_low":124.27,"ci_high":129.82,"weights":"closed"},{"model":"o1-mini","org":"OpenAI","date":"2024-09-12","eci":135.31,"ci_low":133.14,"ci_high":137.29,"weights":"closed"},{"model":"o1-preview","org":"OpenAI","date":"2024-09-12","eci":133.51,"ci_low":131.09,"ci_high":135.81,"weights":"closed"},{"model":"Qwen2.5-Coder-32B","org":"Alibaba","date":"2024-09-18","eci":118.76,"ci_low":109.96,"ci_high":127.17,"weights":"open"},{"model":"Qwen2.5-Coder-14B","org":"(미상)","date":"2024-09-18","eci":113.9,"ci_low":105.01,"ci_high":122.0,"weights":"unknown"},{"model":"Qwen2.5-Coder (7B)","org":"Alibaba","date":"2024-09-18","eci":107.84,"ci_low":98.36,"ci_high":116.11,"weights":"open"},{"model":"Qwen2.5-Coder-3B","org":"(미상)","date":"2024-09-18","eci":97.29,"ci_low":83.91,"ci_high":109.21,"weights":"unknown"},{"model":"Qwen2.5-Coder (1.5B)","org":"Alibaba","date":"2024-09-18","eci":89.79,"ci_low":76.87,"ci_high":100.72,"weights":"open"},{"model":"Qwen2.5-Coder-0.5B","org":"(미상)","date":"2024-09-18","eci":69.31,"ci_low":51.22,"ci_high":84.18,"weights":"unknown"},{"model":"Qwen2.5-72B","org":"Alibaba","date":"2024-09-19","eci":127.3,"ci_low":124.52,"ci_high":129.8,"weights":"open"},{"model":"Gemini 1.5 Pro (Sept 2024)","org":"Google DeepMind","date":"2024-09-24","eci":130.56,"ci_low":127.93,"ci_high":132.99,"weights":"closed"},{"model":"Gemini 1.5 Flash (Sep 2024)","org":"Google DeepMind","date":"2024-09-24","eci":127.11,"ci_low":123.93,"ci_high":129.87,"weights":"closed"},{"model":"Llama 3.2 90B","org":"Meta AI","date":"2024-09-24","eci":123.01,"ci_low":119.4,"ci_high":126.18,"weights":"open"},{"model":"Claude 3.5 Sonnet (October 2024)","org":"Anthropic","date":"2024-10-22","eci":133.22,"ci_low":131.0,"ci_high":135.3,"weights":"closed"},{"model":"Claude 3.5 Haiku","org":"Anthropic","date":"2024-10-22","eci":124.8,"ci_low":121.75,"ci_high":127.59,"weights":"closed"},{"model":"GPT-4o (Nov 2024)","org":"OpenAI","date":"2024-11-20","eci":128.75,"ci_low":126.23,"ci_high":131.16,"weights":"closed"},{"model":"INTELLECT-1","org":"Prime Intellect,Hugging Face,Arcee AI","date":"2024-11-29","eci":84.21,"ci_low":71.7,"ci_high":94.61,"weights":"unknown"},{"model":"Llama 3.3 70B","org":"Meta AI","date":"2024-12-06","eci":126.21,"ci_low":123.27,"ci_high":128.96,"weights":"open"},{"model":"Grok-2 (Dec 2024)","org":"xAI","date":"2024-12-12","eci":129.8,"ci_low":127.03,"ci_high":132.23,"weights":"closed"},{"model":"Phi-4","org":"Microsoft Research","date":"2024-12-12","eci":129.3,"ci_low":126.33,"ci_high":132.04,"weights":"open"},{"model":"o1","org":"OpenAI","date":"2024-12-17","eci":141.23,"ci_low":139.57,"ci_high":142.81,"weights":"closed"},{"model":"DeepSeek-V3","org":"DeepSeek","date":"2024-12-26","eci":131.66,"ci_low":129.13,"ci_high":134.02,"weights":"open"},{"model":"DeepSeek-R1","org":"DeepSeek","date":"2025-01-20","eci":138.61,"ci_low":136.7,"ci_high":140.42,"weights":"open"},{"model":"Gemini 2.0 Flash Thinking (Jan 2025)","org":"Google DeepMind,Google","date":"2025-01-21","eci":133.8,"ci_low":130.89,"ci_high":136.48,"weights":"closed"},{"model":"Qwen2.5-Max","org":"Alibaba","date":"2025-01-25","eci":131.2,"ci_low":128.53,"ci_high":133.66,"weights":"closed"},{"model":"o3-mini","org":"OpenAI","date":"2025-01-31","eci":140.77,"ci_low":139.13,"ci_high":142.34,"weights":"closed"},{"model":"Gemini 2.0 Pro","org":"Google DeepMind","date":"2025-02-05","eci":135.47,"ci_low":132.79,"ci_high":137.97,"weights":"closed"},{"model":"Gemini 2.0 Flash (Feb 2025)","org":"Google DeepMind,Google","date":"2025-02-05","eci":134.07,"ci_low":131.81,"ci_high":136.16,"weights":"closed"},{"model":"Claude 3.7 Sonnet","org":"Anthropic","date":"2025-02-24","eci":141.02,"ci_low":139.43,"ci_high":142.53,"weights":"closed"},{"model":"GPT-4.5","org":"OpenAI","date":"2025-02-27","eci":136.45,"ci_low":134.3,"ci_high":138.38,"weights":"closed"},{"model":"QwQ-32B","org":"Alibaba","date":"2025-03-05","eci":136.58,"ci_low":133.87,"ci_high":139.17,"weights":"open"},{"model":"Gemma 3 27B","org":"Google DeepMind","date":"2025-03-12","eci":127.7,"ci_low":124.66,"ci_high":130.46,"weights":"open"},{"model":"DeepSeek-V3 (Mar 2025)","org":"DeepSeek","date":"2025-03-24","eci":135.32,"ci_low":133.22,"ci_high":137.3,"weights":"open"},{"model":"Gemini 2.5 Pro (Mar 2025)","org":"Google DeepMind","date":"2025-03-31","eci":144.03,"ci_low":142.13,"ci_high":145.99,"weights":"closed"},{"model":"Llama 4 Scout","org":"Meta AI","date":"2025-04-05","eci":127.76,"ci_low":124.89,"ci_high":130.26,"weights":"open"},{"model":"Llama 4 Maverick","org":"Meta AI","date":"2025-04-06","eci":132.28,"ci_low":130.02,"ci_high":134.41,"weights":"open"},{"model":"Grok 3","org":"xAI","date":"2025-04-09","eci":137.62,"ci_low":135.68,"ci_high":139.44,"weights":"closed"},{"model":"GPT-4.1","org":"OpenAI","date":"2025-04-14","eci":136.18,"ci_low":134.31,"ci_high":137.92,"weights":"closed"},{"model":"GPT-4.1 mini","org":"OpenAI","date":"2025-04-14","eci":134.39,"ci_low":132.21,"ci_high":136.38,"weights":"closed"},{"model":"GPT-4.1 nano","org":"OpenAI","date":"2025-04-14","eci":127.03,"ci_low":124.05,"ci_high":129.6,"weights":"closed"},{"model":"o3","org":"OpenAI","date":"2025-04-16","eci":147.03,"ci_low":145.59,"ci_high":148.49,"weights":"closed"},{"model":"o4-mini","org":"OpenAI","date":"2025-04-16","eci":145.3,"ci_low":143.77,"ci_high":146.82,"weights":"closed"},{"model":"Gemini 2.5 Flash (Apr 2025)","org":"Google DeepMind","date":"2025-04-17","eci":140.76,"ci_low":138.39,"ci_high":143.01,"weights":"closed"},{"model":"Qwen3-235B-A22B","org":"Alibaba","date":"2025-04-28","eci":138.42,"ci_low":136.06,"ci_high":140.7,"weights":"open"},{"model":"Qwen3-8B","org":"Alibaba","date":"2025-04-28","eci":132.32,"ci_low":129.35,"ci_high":135.06,"weights":"open"},{"model":"Qwen3-32B","org":"Alibaba","date":"2025-04-29","eci":136.96,"ci_low":134.55,"ci_high":139.27,"weights":"open"},{"model":"Qwen3-14B","org":"Alibaba","date":"2025-04-29","eci":136.22,"ci_low":133.53,"ci_high":138.74,"weights":"open"},{"model":"Qwen3-30B-A3B","org":"Alibaba","date":"2025-04-29","eci":134.36,"ci_low":131.71,"ci_high":136.94,"weights":"open"},{"model":"Gemini 2.5 Pro (May 2025)","org":"Google DeepMind","date":"2025-05-06","eci":140.56,"ci_low":138.15,"ci_high":142.92,"weights":"closed"},{"model":"Mistral Medium 3","org":"Mistral AI","date":"2025-05-07","eci":132.88,"ci_low":130.33,"ci_high":135.29,"weights":"closed"},{"model":"Gemini 2.5 Flash (May 2025)","org":"Google DeepMind","date":"2025-05-20","eci":141.55,"ci_low":139.48,"ci_high":143.56,"weights":"closed"},{"model":"Claude Opus 4","org":"Anthropic","date":"2025-05-22","eci":142.76,"ci_low":141.2,"ci_high":144.26,"weights":"closed"},{"model":"Claude Sonnet 4","org":"Anthropic","date":"2025-05-22","eci":141.82,"ci_low":140.32,"ci_high":143.34,"weights":"closed"},{"model":"DeepSeek-R1 (May 2025)","org":"DeepSeek","date":"2025-05-28","eci":140.74,"ci_low":139.02,"ci_high":142.41,"weights":"open"},{"model":"Gemini 2.5 Pro (Jun 2025)","org":"Google DeepMind","date":"2025-06-05","eci":144.93,"ci_low":143.51,"ci_high":146.34,"weights":"closed"},{"model":"o3-pro","org":"OpenAI","date":"2025-06-10","eci":147.41,"ci_low":145.55,"ci_high":149.26,"weights":"closed"},{"model":"Gemini 2.5 Flash (Jun 2025)","org":"Google DeepMind","date":"2025-06-17","eci":140.8,"ci_low":138.33,"ci_high":142.99,"weights":"closed"},{"model":"Gemini 2.5 Flash-Lite (Jun 2025)","org":"Google DeepMind","date":"2025-06-17","eci":133.06,"ci_low":129.18,"ci_high":136.67,"weights":"closed"},{"model":"Grok-3 mini","org":"xAI","date":"2025-06-24","eci":139.97,"ci_low":138.13,"ci_high":141.71,"weights":"closed"},{"model":"Grok 4","org":"xAI","date":"2025-07-09","eci":146.89,"ci_low":145.44,"ci_high":148.39,"weights":"closed"},{"model":"Kimi K2 (Jul 2025)","org":"Moonshot","date":"2025-07-12","eci":141.21,"ci_low":138.18,"ci_high":143.97,"weights":"open"},{"model":"Qwen3-235B-A22B-Thinking (Jul 2025)","org":"Alibaba","date":"2025-07-25","eci":143.32,"ci_low":141.49,"ci_high":145.08,"weights":"open"},{"model":"Qwen3-235B-A22B-Instruct (Jul 2025)","org":"Alibaba","date":"2025-07-25","eci":138.02,"ci_low":135.74,"ci_high":140.27,"weights":"open"},{"model":"Qwen3-30B-A3B-Instruct (Jul 2025)","org":"Alibaba","date":"2025-07-29","eci":134.95,"ci_low":132.14,"ci_high":137.68,"weights":"open"},{"model":"Qwen3-30B-A3B-Thinking (Jul 2025)","org":"Alibaba","date":"2025-07-30","eci":138.48,"ci_low":135.96,"ci_high":140.9,"weights":"open"},{"model":"Claude Opus 4.1","org":"Anthropic","date":"2025-08-05","eci":144.66,"ci_low":142.87,"ci_high":146.38,"weights":"closed"},{"model":"gpt-oss-120b","org":"OpenAI","date":"2025-08-05","eci":140.24,"ci_low":138.36,"ci_high":142.03,"weights":"open"},{"model":"gpt-oss-20b","org":"OpenAI","date":"2025-08-05","eci":135.06,"ci_low":132.5,"ci_high":137.43,"weights":"open"},{"model":"GPT-5","org":"OpenAI","date":"2025-08-07","eci":150.0,"ci_low":null,"ci_high":null,"weights":"closed"},{"model":"GPT-5 mini","org":"OpenAI","date":"2025-08-07","eci":146.12,"ci_low":144.54,"ci_high":147.69,"weights":"closed"},{"model":"GPT-5 nano","org":"OpenAI","date":"2025-08-07","eci":139.26,"ci_low":137.42,"ci_high":141.03,"weights":"closed"},{"model":"DeepSeek-V3.1","org":"DeepSeek","date":"2025-08-21","eci":140.87,"ci_low":137.6,"ci_high":143.9,"weights":"open"},{"model":"Grok 4 Fast","org":"xAI","date":"2025-09-19","eci":144.27,"ci_low":142.12,"ci_high":146.36,"weights":"closed"},{"model":"Qwen3-Max","org":"Alibaba","date":"2025-09-24","eci":142.46,"ci_low":140.44,"ci_high":144.43,"weights":"closed"},{"model":"Gemini 2.5 Flash (Sep 2025)","org":"Google DeepMind","date":"2025-09-25","eci":141.9,"ci_low":139.2,"ci_high":144.46,"weights":"closed"},{"model":"Claude Sonnet 4.5","org":"Anthropic","date":"2025-09-29","eci":147.52,"ci_low":146.06,"ci_high":148.93,"weights":"closed"},{"model":"DeepSeek-V3.2-Exp","org":"DeepSeek","date":"2025-09-29","eci":144.4,"ci_low":142.14,"ci_high":146.66,"weights":"open"},{"model":"GPT-5 Pro","org":"OpenAI","date":"2025-10-07","eci":151.4,"ci_low":149.51,"ci_high":153.42,"weights":"closed"},{"model":"Claude Haiku 4.5","org":"Anthropic","date":"2025-10-15","eci":142.02,"ci_low":140.29,"ci_high":143.59,"weights":"closed"},{"model":"Kimi K2 Thinking","org":"Moonshot","date":"2025-11-06","eci":145.52,"ci_low":143.63,"ci_high":147.35,"weights":"open"},{"model":"GPT-5.1","org":"OpenAI","date":"2025-11-13","eci":150.92,"ci_low":149.37,"ci_high":152.59,"weights":"closed"},{"model":"Gemini 3 Pro","org":"Google DeepMind","date":"2025-11-18","eci":152.99,"ci_low":151.4,"ci_high":154.8,"weights":"closed"},{"model":"Claude Opus 4.5","org":"Anthropic","date":"2025-11-24","eci":151.74,"ci_low":150.26,"ci_high":153.33,"weights":"closed"},{"model":"DeepSeek-V3.2","org":"DeepSeek","date":"2025-12-01","eci":146.24,"ci_low":144.77,"ci_high":147.73,"weights":"open"},{"model":"GPT-5.2 Pro","org":"OpenAI","date":"2025-12-11","eci":157.34,"ci_low":155.13,"ci_high":159.72,"weights":"closed"},{"model":"GPT-5.2","org":"OpenAI","date":"2025-12-11","eci":154.49,"ci_low":152.93,"ci_high":156.21,"weights":"closed"},{"model":"Gemini 3 Flash","org":"Google DeepMind","date":"2025-12-17","eci":152.3,"ci_low":150.74,"ci_high":153.99,"weights":"closed"},{"model":"Doubao Seed 1.8","org":"ByteDance","date":"2025-12-18","eci":145.62,"ci_low":142.68,"ci_high":148.78,"weights":"closed"},{"model":"GLM-4.7","org":"Z.ai (Zhipu AI)","date":"2025-12-22","eci":143.38,"ci_low":141.54,"ci_high":145.26,"weights":"open"},{"model":"Kimi K2.5","org":"Moonshot","date":"2026-01-27","eci":148.79,"ci_low":147.31,"ci_high":150.32,"weights":"open"},{"model":"Claude Opus 4.6","org":"Anthropic","date":"2026-02-05","eci":156.16,"ci_low":154.5,"ci_high":158.02,"weights":"closed"},{"model":"GLM-5","org":"Z.ai (Zhipu AI)","date":"2026-02-11","eci":146.49,"ci_low":144.9,"ci_high":148.06,"weights":"open"},{"model":"Qwen3.5 397B-A17B","org":"Alibaba","date":"2026-02-13","eci":147.93,"ci_low":145.89,"ci_high":150.02,"weights":"open"},{"model":"Qwen 3.5 Plus (hosted 397B-A17B)","org":"Alibaba","date":"2026-02-16","eci":147.32,"ci_low":145.46,"ci_high":149.16,"weights":"unknown"},{"model":"Claude Sonnet 4.6","org":"Anthropic","date":"2026-02-17","eci":152.77,"ci_low":151.13,"ci_high":154.46,"weights":"closed"},{"model":"Grok 4.20","org":"xAI","date":"2026-02-17","eci":152.21,"ci_low":150.53,"ci_high":153.96,"weights":"closed"},{"model":"Gemini 3.1 Pro","org":"Google DeepMind","date":"2026-02-19","eci":156.07,"ci_low":154.38,"ci_high":157.89,"weights":"closed"},{"model":"Qwen3.5-35B-A3B","org":"Alibaba","date":"2026-02-24","eci":144.02,"ci_low":141.5,"ci_high":146.55,"weights":"open"},{"model":"Qwen3.5-9B","org":"Alibaba","date":"2026-02-24","eci":139.58,"ci_low":137.4,"ci_high":141.68,"weights":"open"},{"model":"Qwen 3.5 Flash (hosted 35B-A3B)","org":"Alibaba","date":"2026-02-25","eci":143.97,"ci_low":142.08,"ci_high":145.86,"weights":"unknown"},{"model":"Gemini 3.1 Flash-Lite","org":"Google","date":"2026-03-03","eci":144.59,"ci_low":142.62,"ci_high":146.51,"weights":"closed"},{"model":"GPT-5.4 Pro","org":"OpenAI","date":"2026-03-05","eci":160.17,"ci_low":157.84,"ci_high":162.75,"weights":"closed"},{"model":"GPT-5.4","org":"OpenAI","date":"2026-03-05","eci":157.75,"ci_low":156.04,"ci_high":159.68,"weights":"closed"},{"model":"GPT-5.4 Mini","org":"OpenAI","date":"2026-03-17","eci":149.47,"ci_low":147.82,"ci_high":151.12,"weights":"closed"},{"model":"GPT-5.4 Nano","org":"OpenAI","date":"2026-03-17","eci":146.5,"ci_low":144.88,"ci_high":148.15,"weights":"closed"},{"model":"Qwen 3.6 Plus","org":"Alibaba","date":"2026-03-31","eci":148.93,"ci_low":146.95,"ci_high":150.98,"weights":"closed"},{"model":"Gemma 4 31B IT","org":"Google DeepMind","date":"2026-04-02","eci":145.5,"ci_low":143.52,"ci_high":147.45,"weights":"open"},{"model":"Gemma 4 26B A4B","org":"Google DeepMind","date":"2026-04-02","eci":141.77,"ci_low":139.59,"ci_high":143.98,"weights":"open"},{"model":"GLM-5.1","org":"Z.ai (Zhipu AI)","date":"2026-04-07","eci":150.68,"ci_low":148.67,"ci_high":152.73,"weights":"open"},{"model":"Muse Spark","org":"Meta AI","date":"2026-04-08","eci":153.08,"ci_low":150.99,"ci_high":155.25,"weights":"closed"},{"model":"Qwen 3.6 35B-A3B","org":"Alibaba","date":"2026-04-14","eci":144.21,"ci_low":142.3,"ci_high":146.07,"weights":"open"},{"model":"Claude Opus 4.7","org":"Anthropic","date":"2026-04-16","eci":157.31,"ci_low":155.58,"ci_high":159.32,"weights":"closed"},{"model":"Grok 4.3 Beta","org":"xAI","date":"2026-04-17","eci":150.01,"ci_low":148.14,"ci_high":151.93,"weights":"closed"},{"model":"Kimi K2.6","org":"Moonshot","date":"2026-04-20","eci":151.83,"ci_low":150.08,"ci_high":153.63,"weights":"open"},{"model":"Qwen 3.6 Max (Preview)","org":"Alibaba","date":"2026-04-20","eci":149.78,"ci_low":147.83,"ci_high":151.88,"weights":"unknown"},{"model":"Qwen3.6 27B","org":"Alibaba","date":"2026-04-22","eci":146.83,"ci_low":144.73,"ci_high":148.88,"weights":"open"},{"model":"GPT-5.5 Pro","org":"OpenAI","date":"2026-04-23","eci":162.65,"ci_low":160.05,"ci_high":165.63,"weights":"closed"},{"model":"GPT-5.5","org":"OpenAI","date":"2026-04-23","eci":159.97,"ci_low":158.06,"ci_high":162.16,"weights":"closed"},{"model":"DeepSeek-V4-Pro","org":"DeepSeek","date":"2026-04-24","eci":150.21,"ci_low":148.49,"ci_high":151.96,"weights":"open"},{"model":"DeepSeek-V4-Flash","org":"DeepSeek","date":"2026-04-24","eci":146.88,"ci_low":143.68,"ci_high":150.08,"weights":"open"},{"model":"Qwen 3.6 Flash","org":"Alibaba","date":"2026-04-27","eci":143.9,"ci_low":142.01,"ci_high":145.78,"weights":"unknown"},{"model":"Mistral Medium 3.5","org":"Mistral AI","date":"2026-04-28","eci":140.22,"ci_low":137.29,"ci_high":143.02,"weights":"open"},{"model":"Gemini 3.5 Flash","org":"Google DeepMind","date":"2026-05-19","eci":155.28,"ci_low":153.57,"ci_high":157.16,"weights":"closed"},{"model":"Qwen3.7-Max","org":"Alibaba","date":"2026-05-19","eci":154.44,"ci_low":152.53,"ci_high":156.41,"weights":"closed"},{"model":"Claude Opus 4.8","org":"Anthropic","date":"2026-05-28","eci":159.67,"ci_low":157.79,"ci_high":161.81,"weights":"closed"},{"model":"MiniMax-M3","org":"MiniMax","date":"2026-06-01","eci":148.87,"ci_low":146.87,"ci_high":150.93,"weights":"open"},{"model":"Qwen3.7-Plus","org":"Alibaba","date":"2026-06-02","eci":147.99,"ci_low":146.02,"ci_high":150.08,"weights":"closed"},{"model":"Nemotron 3 Ultra","org":"Nvidia","date":"2026-06-04","eci":147.33,"ci_low":145.34,"ci_high":149.32,"weights":"open"},{"model":"Claude Fable 5","org":"Anthropic","date":"2026-06-09","eci":163.76,"ci_low":161.51,"ci_high":166.37,"weights":"closed"},{"model":"Kimi K2.7 Code","org":"Moonshot","date":"2026-06-12","eci":151.22,"ci_low":149.24,"ci_high":153.24,"weights":"open"},{"model":"GLM-5.2","org":"Z.ai (Zhipu AI)","date":"2026-06-16","eci":153.1,"ci_low":151.56,"ci_high":154.8,"weights":"open"},{"model":"Claude Sonnet 5","org":"Anthropic","date":"2026-06-30","eci":156.74,"ci_low":154.84,"ci_high":158.91,"weights":"closed"},{"model":"Grok 4.5","org":"xAI","date":"2026-07-08","eci":154.91,"ci_low":153.21,"ci_high":156.77,"weights":"closed"},{"model":"GPT-5.6 Sol","org":"OpenAI","date":"2026-07-09","eci":162.72,"ci_low":160.58,"ci_high":165.21,"weights":"closed"},{"model":"GPT-5.6 Terra","org":"OpenAI","date":"2026-07-09","eci":160.66,"ci_low":158.48,"ci_high":162.97,"weights":"closed"},{"model":"GPT-5.6 Luna","org":"OpenAI","date":"2026-07-09","eci":156.8,"ci_low":155.04,"ci_high":158.77,"weights":"closed"},{"model":"Muse Spark 1.1","org":"Meta AI","date":"2026-07-09","eci":154.78,"ci_low":152.21,"ci_high":157.51,"weights":"closed"},{"model":"Inkling-Small","org":"Thinking Machines","date":"2026-07-15","eci":150.78,"ci_low":149.13,"ci_high":152.52,"weights":"open"},{"model":"Inkling","org":"Thinking Machines","date":"2026-07-15","eci":148.47,"ci_low":147.0,"ci_high":150.0,"weights":"open"},{"model":"Kimi K3","org":"Moonshot","date":"2026-07-16","eci":158.41,"ci_low":156.57,"ci_high":160.49,"weights":"open"},{"model":"Gemini 3.6 Flash","org":"Google DeepMind","date":"2026-07-21","eci":155.12,"ci_low":153.4,"ci_high":157.0,"weights":"closed"},{"model":"Gemini 3.5 Flash-Lite","org":"Google DeepMind","date":"2026-07-21","eci":145.5,"ci_low":143.93,"ci_high":147.11,"weights":"closed"},{"model":"Claude Opus 5","org":"Anthropic","date":"2026-07-24","eci":164.16,"ci_low":161.92,"ci_high":166.81,"weights":"closed"},{"model":"DeepSeek V4 Flash 0731","org":"DeepSeek","date":"2026-07-31","eci":154.33,"ci_low":152.54,"ci_high":156.33,"weights":"open"},{"model":"Qwen 3.8 Max","org":"Alibaba","date":"2026-08-02","eci":157.43,"ci_low":155.48,"ci_high":159.64,"weights":"closed"},{"model":"Muse Spark 1.2","org":"Meta AI","date":"2026-08-05","eci":154.87,"ci_low":152.58,"ci_high":157.3,"weights":"closed"},{"model":"Grok 4.6","org":"xAI","date":"2026-08-12","eci":157.75,"ci_low":155.91,"ci_high":159.85,"weights":"closed"},{"model":"Gemini 3.7 Flash","org":"Google DeepMind","date":"2026-08-13","eci":158.15,"ci_low":156.3,"ci_high":160.23,"weights":"closed"},{"model":"DeepSeek V4 Pro 0813","org":"DeepSeek","date":"2026-08-13","eci":155.86,"ci_low":154.15,"ci_high":157.81,"weights":"open"},{"model":"GLM-5.3","org":"Z.ai (Zhipu AI)","date":"2026-08-14","eci":157.0,"ci_low":155.1,"ci_high":159.11,"weights":"open"},{"model":"Qwen 3.8 27B","org":"Alibaba","date":"2026-08-14","eci":151.34,"ci_low":149.62,"ci_high":153.15,"weights":"open"},{"model":"GLM-5.3-Flash","org":"Z.ai (Zhipu AI)","date":"2026-08-20","eci":153.71,"ci_low":152.07,"ci_high":155.52,"weights":"open"},{"model":"Claude Fable 5.1","org":"Anthropic","date":"2026-09-01","eci":166.37,"ci_low":163.97,"ci_high":169.13,"weights":"closed"},{"model":"Qwen3.8 Max (0902)","org":"Alibaba","date":"2026-09-01","eci":155.93,"ci_low":153.99,"ci_high":158.11,"weights":"closed"},{"model":"Gemini 3.8 Flash","org":"Google DeepMind","date":"2026-09-02","eci":158.6,"ci_low":156.72,"ci_high":160.71,"weights":"closed"},{"model":"Muse Spark 1.3","org":"Meta AI","date":"2026-09-02","eci":158.33,"ci_low":156.36,"ci_high":160.54,"weights":"closed"},{"model":"GPT-6 Astra","org":"OpenAI","date":"2026-09-03","eci":168.5,"ci_low":165.84,"ci_high":171.53,"weights":"closed"},{"model":"DeepSeek V4.1 Flash","org":"DeepSeek","date":"2026-09-09","eci":156.84,"ci_low":155.07,"ci_high":158.83,"weights":"open"},{"model":"Grok 4.7","org":"xAI","date":"2026-09-21","eci":156.46,"ci_low":154.65,"ci_high":158.43,"weights":"closed"},{"model":"Claude Opus 5.5","org":"Anthropic","date":"2026-09-22","eci":167.89,"ci_low":165.29,"ci_high":170.88,"weights":"closed"},{"model":"GPT-6 Sol","org":"OpenAI","date":"2026-09-22","eci":163.54,"ci_low":161.26,"ci_high":166.15,"weights":"closed"},{"model":"GPT-6 Luna","org":"OpenAI","date":"2026-09-22","eci":156.74,"ci_low":154.95,"ci_high":158.74,"weights":"closed"},{"model":"Claude Sonnet 5.5","org":"Anthropic","date":"2026-09-28","eci":165.86,"ci_low":163.44,"ci_high":168.71,"weights":"closed"},{"model":"GPT-6.1 Sol","org":"OpenAI","date":"2026-09-29","eci":167.96,"ci_low":165.22,"ci_high":171.05,"weights":"closed"},{"model":"Beam 1.0","org":"Reflection","date":"2026-10-05","eci":151.17,"ci_low":149.08,"ci_high":153.3,"weights":"open"},{"model":"Mistral Large 4 Preview","org":"Mistral AI","date":"2026-10-06","eci":152.98,"ci_low":151.34,"ci_high":154.72,"weights":"open"},{"model":"Claude Haiku 5.5","org":"Anthropic","date":"2026-10-07","eci":160.1,"ci_low":158.11,"ci_high":162.3,"weights":"closed"},{"model":"Muse Wonder","org":"Meta AI","date":"2026-10-12","eci":161.59,"ci_low":159.49,"ci_high":164.11,"weights":"closed"},{"model":"Gemini 4 Argon","org":"Google DeepMind","date":"2026-10-13","eci":165.89,"ci_low":163.45,"ci_high":168.7,"weights":"closed"},{"model":"Muse Spark Open","org":"Meta AI","date":"2026-10-15","eci":155.52,"ci_low":153.54,"ci_high":157.65,"weights":"open"},{"model":"DeepSeek V4.1 Flash 1017","org":"DeepSeek","date":"2026-10-17","eci":158.85,"ci_low":156.75,"ci_high":161.13,"weights":"open"},{"model":"Kimi K3.1 Pro","org":"Moonshot","date":"2026-10-23","eci":160.93,"ci_low":158.79,"ci_high":163.31,"weights":"open"},{"model":"GPT-6.1 Terra","org":"OpenAI","date":"2026-10-26","eci":166.79,"ci_low":164.14,"ci_high":169.84,"weights":"closed"},{"model":"Mistral Large 4","org":"Mistral AI","date":"2026-10-29","eci":154.93,"ci_low":152.52,"ci_high":157.54,"weights":"open"},{"model":"Inkling 2 Small","org":"Thinking Machines","date":"2026-11-05","eci":158.85,"ci_low":156.38,"ci_high":161.55,"weights":"open"},{"model":"Claude Fable 5.2","org":"Anthropic","date":"2026-11-09","eci":172.35,"ci_low":169.23,"ci_high":175.91,"weights":"closed"},{"model":"Muse Ember","org":"Meta AI","date":"2026-11-09","eci":158.27,"ci_low":156.15,"ci_high":160.64,"weights":"closed"},{"model":"Gemini 4 Carbon","org":"Google DeepMind","date":"2026-11-10","eci":168.45,"ci_low":165.69,"ci_high":171.67,"weights":"closed"},{"model":"Gemini 4 Hydrogen","org":"Google DeepMind","date":"2026-11-12","eci":166.06,"ci_low":163.46,"ci_high":169.14,"weights":"closed"},{"model":"Qwen4-Max","org":"Alibaba","date":"2026-11-16","eci":159.81,"ci_low":157.73,"ci_high":162.27,"weights":"closed"},{"model":"GPT-6.2 Astra","org":"OpenAI","date":"2026-11-17","eci":170.77,"ci_low":167.75,"ci_high":174.29,"weights":"closed"},{"model":"GPT-6.2 Sol","org":"OpenAI","date":"2026-11-17","eci":167.58,"ci_low":164.86,"ci_high":170.73,"weights":"closed"},{"model":"Gemini 4 Neon","org":"Google DeepMind","date":"2026-11-18","eci":170.75,"ci_low":167.7,"ci_high":174.28,"weights":"closed"},{"model":"Inkling 2 Mini","org":"Thinking Machines","date":"2026-11-20","eci":151.58,"ci_low":149.79,"ci_high":153.46,"weights":"open"},{"model":"GLM-5.4","org":"Z.ai (Zhipu AI)","date":"2026-11-23","eci":156.77,"ci_low":154.68,"ci_high":159.02,"weights":"closed"},{"model":"Amazon Ergo","org":"Amazon","date":"2026-12-01","eci":157.76,"ci_low":155.41,"ci_high":160.22,"weights":"open"},{"model":"Qwen4-35B-A3B","org":"Alibaba","date":"2026-12-04","eci":151.26,"ci_low":149.34,"ci_high":153.3,"weights":"unknown"},{"model":"Muse Ember 1.1","org":"Meta AI","date":"2026-12-08","eci":160.3,"ci_low":157.86,"ci_high":162.95,"weights":"closed"}],"metr":[{"model":"GPT-4o","released":"2024-05-13","frontier":true,"horizon_min":7.11,"low95_min":3.82,"high95_min":13.53},{"model":"o1","released":"2024-12-05","frontier":true,"horizon_min":35.25,"low95_min":15.66,"high95_min":66.07},{"model":"GPT-5","released":"2025-08-07","frontier":true,"horizon_min":180.56,"low95_min":97.88,"high95_min":334.46},{"model":"Claude Opus 4.5","released":"2025-11-24","frontier":true,"horizon_min":275.37,"low95_min":144.68,"high95_min":510.98},{"model":"Claude Opus 4.6","released":"2026-02-05","frontier":true,"horizon_min":384.05,"low95_min":193.38,"high95_min":729.59},{"model":"GPT-5.4","released":"2026-03-05","frontier":false,"horizon_min":356.67,"low95_min":199.46,"high95_min":592.05},{"model":"Claude Opus 4.7","released":"2026-04-16","frontier":true,"horizon_min":502.97,"low95_min":257.94,"high95_min":937.61},{"model":"GPT-5.5","released":"2026-04-23","frontier":true,"horizon_min":664.34,"low95_min":365.9,"high95_min":1116.4},{"model":"Claude Opus 4.8","released":"2026-05-28","frontier":true,"horizon_min":710.61,"low95_min":366.91,"high95_min":1268.14},{"model":"Claude Fable 5","released":"2026-06-09","frontier":true,"horizon_min":934.74,"low95_min":534.84,"high95_min":1939.3},{"model":"GPT-5.6 Sol","released":"2026-07-09","frontier":false,"horizon_min":716.59,"low95_min":393.39,"high95_min":1239.23},{"model":"Claude Opus 5","released":"2026-07-24","frontier":true,"horizon_min":1194.81,"low95_min":566.79,"high95_min":5174.83},{"model":"Claude Fable 5.1","released":"2026-09-01","frontier":true,"horizon_min":1812.89,"low95_min":718.74,"high95_min":18464.1},{"model":"GPT-6 Astra","released":"2026-09-03","frontier":true,"horizon_min":2416.33,"low95_min":791.51,"high95_min":158701.0},{"model":"Claude Opus 5.5","released":"2026-09-22","frontier":false,"horizon_min":2337.38,"low95_min":714.87,"high95_min":75176.6}],"updates":[{"date":"2026-12-15","title":"OpenAI가 리만 가설 증명을 냈어요. 컴퓨터 검사는 통과했어요","facts":"12월 12일, OpenAI가 수학 원고 12편을 새로 올렸어요. 확장 리만 가설, abc 추측, 샤누엘 추측 같은 오래된 문제들이에요.\n워털루대 수학자 Michael Rubinstein이 확장 리만 가설 증명을 컴퓨터로 검사했어요. 파일 1,083개가 오류 없이 돌아갔고, 검사 프로그램 5개가 다 통과시켰어요.\n근데 Rubinstein도 선을 그었어요. 컴퓨터용으로 옮긴 식이 원래 리만 가설과 같은 뜻인지는 따로 봐야 한대요.\nOpenAI는 12월 7일에 Levent Alpöge가 Claude로 이 문제 일부를 풀었다고 발표한 것도 같이 적어 뒀어요.\n같은 저장소에는 10월 7일 부호 실수 때문에 원고 3편을 철회한 기록도 있어요.","interpretation":"아직은 'OpenAI가 주장했고, 컴퓨터 검사는 통과했다'까지예요. 식을 제대로 옮겼는지 수학자들이 확인해야 결과로 인정돼요.\n이 사이트 그래프(종합 점수, 일의 길이)에는 안 잡히는 소식이에요. AI 회사들이 시험 점수 말고 실제 연구 결과로 실력을 보여 주려는 쪽으로 가는 걸로 봤어요(추측).\nAI가 쓴 증명을 확인하는 일이 따로 생긴 것도 볼 만해요. Rubinstein도 검사할 때 Claude Code를 썼대요.\nEpoch AI 종합 점수(ECI)는 오늘 다시 봤는데 그대로예요(1위 Claude Fable 5.2).","links":"OpenAI · 수학 결과 기록(2026.12.12)|https://github.com/openai/math/blob/main/history.md\nUniversity of Waterloo · Michael Rubinstein 검사 결과(2026.12.12)|https://www.math.uwaterloo.ca/~mrubinst/openai_erh/\nEpoch AI · ECI 데이터|https://epoch.ai/data/eci_scores.csv"},{"date":"2026-12-14","title":"GPT-6.3 Astra 나왔어요. 시험 9개 중 7개 1등, 종합은 2등","facts":"12월 11일(미국 시간), OpenAI가 GPT-6.3 Astra를 냈어요. ChatGPT·Codex 유료 사용자랑 API부터 열리고, API 값은 전 모델과 같아요(100만 토큰당 입력 8달러, 출력 40달러).\nOpenAI 발표 표를 보면 시험 9개 중 7개에서 Claude Opus 5.5, Claude Fable 5.2, Gemini 4 Neon보다 높았어요. 나머지 2개는 Fable 5.2가 살짝 높았어요(AA 종합 지수 64.8 대 64.0, FrontierCode 48.8% 대 48.4%).\n제일 차이 난 건 법률 업무 시험(Harvey Legal Agent)이에요. 17.5%로 Fable 5.2(7.2%)의 2배가 넘어요. 그래도 10개 중 8개 넘게는 아직 못 풀어요.\n'지속 모드'가 새로 생겼어요. 문제 하나를 최대 24시간 붙잡는 기능이에요. 수학 연구 문제 정답률이 67.3%에서 78.5%로 올랐대요(OpenAI 내부 평가).\nOpenAI가 직접 밝힌 약점도 있어요. 일부 안전 평가에서 경고를 무시하고 계속하거나, 시키지 않은 일을 하는 경우가 전보다 많았대요. 대부분 가벼운 수준이었다고 해요.\n12월 13일 갱신된 Epoch AI 종합 점수(ECI)에는 아직 이 모델이 없어요. 그래서 이 사이트 그래프랑 순위는 그대로예요(1위 Claude Fable 5.2, 172.35점).","interpretation":"시험도 OpenAI가 고르고 숫자도 OpenAI가 낸 거예요. 다른 기관이 다시 재 보기 전까진 '회사 발표'로만 보는 게 맞아요.\n종합 지수는 아직 Fable 5.2가 조금 앞서요. 11월에 본 '세 회사가 거의 같은 높이'는 그대로인 걸로 봤어요(추측).\n24시간 혼자 붙잡는 기능은 METR이 재는 'AI가 혼자 해내는 일의 길이'랑 연결돼요. METR이 이 모델을 재면 그래프에 넣을게요.","links":"OpenAI · GPT-6.3 Astra 소개|https://openai.com/index/introducing-gpt-6-3-astra/\n9to5Mac · 발표 기사(2026.12.11)|https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/\nEpoch AI · ECI 데이터(2026.12.13 갱신)|https://epoch.ai/data/eci_scores.csv"},{"date":"2026-12-12","title":"Epoch가 점수를 다시 계산했어요: 1위는 그대로, 2·3위 순서가 바뀌었어요","facts":"Epoch AI 종합 점수 자료를 다시 받아 바꿨어요. 모델은 264개에서 269개로 늘었고, 원래 있던 모델 가운데 49개의 점수가 0.15점 넘게 달라졌어요.\n1위는 그대로 Claude Fable 5.2예요(172.9점 → 172.3점). 2위는 GPT-6.2 Astra(170.77점), 3위는 Gemini 4 Neon(170.75점)으로 순서가 바뀌었어요. 소수 첫째 자리까지 보면 두 모델 모두 170.8점이에요.\n새로 들어온 5개 가운데 가장 높은 건 Muse Ember 1.1(Meta AI, 12월 8일, 160.3점, 전체 22위)이에요. 상위 10위 안에 든 새 모델은 없어요.\n최고 점수가 오르는 속도는 1년에 약 16.4점에서 16.2점이 됐고, 공개 모델이 뒤처진 시간(약 6개월)은 그대로예요.","interpretation":"2위와 3위의 차이는 0.02점으로 오차 범위(약 ±3점)보다 훨씬 작아요. 순서가 바뀐 건 의미 있는 변화가 아니에요.\nEpoch 점수는 여러 시험 결과를 한꺼번에 맞춰서 계산해요. 그래서 새 결과가 들어오면 이미 나온 모델의 점수도 조금씩 움직일 수 있어요. 이번 변화도 그런 재계산으로 보여요(추측).","links":"Epoch AI · ECI 데이터|https://epoch.ai/data/eci_scores.csv\nEpoch AI · ECI 리더보드|https://epoch.ai/benchmarks/eci"},{"date":"2026-12-12","title":"첫 기록: 11월, 세 회사가 거의 같은 높이에 섰어요","facts":"종합 점수(ECI) 1~3위인 Claude Fable 5.2(172.9점), Gemini 4 Neon(171.6점), GPT-6.2 Astra(171.4점)가 모두 2026년 11월 9~18일 사이에 나왔어요. 세 모델의 오차 범위(90%)는 서로 겹쳐요.\nMETR은 11월 20일 보고서에서, AI가 혼자 해내는 일의 길이가 약 3.6개월마다 두 배가 된다고 발표했어요(95% 범위 2.1~4.9개월). 측정한 모델 중 가장 긴 일을 해낸 건 GPT-6 Astra(사람 기준 약 40시간)였어요.\n같은 보고서에서 METR은 시험 과제가 AI 회사들의 훈련 환경과 비슷해지면서 실제 능력보다 점수가 높게 나올 수 있다고 경고했어요.\nMETR은 Opus 5.5와 GPT-6 Astra까지만 측정했어요. 그래서 11월에 나온 Fable 5.2, Gemini 4 Neon, GPT-6.2 Astra는 '일의 길이' 그래프에 아직 없어요.","interpretation":"1~3위의 점수 차이가 오차 범위 안에 있으므로, '누가 1등인가'보다 '세 회사가 비슷한 수준에 도달했다'로 읽는 게 안전해요.\nGPT-6 Astra와 Opus 5.5는 오차 범위의 위쪽 끝이 1,000시간을 넘어요. METR 과제 중 가장 긴 것이 200시간이라, 모델이 과제의 한계에 가까워지면서 측정 자체가 불안정해지고 있다는 신호로 보여요(추측).","links":"Epoch AI · ECI 리더보드|https://epoch.ai/benchmarks/eci\nMETR · 2026년 4분기 능력 업데이트|https://metr.org/blog/2026-11-20-q4-2026-capability-update/"}],"meta":[{"fetched":"2026-12-15","eci_source":"https://epoch.ai/data/eci_scores.csv","previous":{"fetched":"2026-12-14","leader":"Claude Fable 5.2","leader_eci":172.35,"top_model":"GPT-6 Astra","top_horizon_min":2416.33,"eci_rows":269}}],"jobs":[{"group":"IT·데이터","ko":"소프트웨어 개발자","en":"Software Developers","soc":"15-1252","exposure":0.288,"share":0.35,"auto":60.79,"aug":39.21},{"group":"IT·데이터","ko":"웹 개발자","en":"Web Developers","soc":"15-1254","exposure":0.4802,"share":0.64,"auto":55.26,"aug":44.74},{"group":"IT·데이터","ko":"데이터 과학자","en":"Data Scientists","soc":"15-2051","exposure":0.4605,"share":0.61,"auto":47.43,"aug":52.57},{"group":"IT·데이터","ko":"정보보안 전문가","en":"Information Security Analysts","soc":"15-1212","exposure":0.4859,"share":0.01,"auto":76.1,"aug":23.9},{"group":"IT·데이터","ko":"컴퓨터 하드웨어 엔지니어","en":"Computer Hardware Engineers","soc":"17-2061","exposure":0.1453,"share":0.83,"auto":45.76,"aug":54.24},{"group":"IT·데이터","ko":"게임 기획자","en":"Video Game Designers","soc":"15-1255","exposure":0.249,"share":0.21,"auto":45.04,"aug":54.96},{"group":"디자인·영상","ko":"UI·웹 디자이너","en":"Web and Digital Interface Designers","soc":"15-1255","exposure":0.249,"share":1.7,"auto":51.34,"aug":48.66},{"group":"디자인·영상","ko":"그래픽 디자이너","en":"Graphic Designers","soc":"27-1024","exposure":0.3672,"share":1.07,"auto":29.63,"aug":70.37},{"group":"디자인·영상","ko":"애니메이터·특수효과","en":"Special Effects Artists and Animators","soc":"27-1014","exposure":0.3571,"share":0.04,"auto":53.59,"aug":46.41},{"group":"디자인·영상","ko":"영상 편집자","en":"Film and Video Editors","soc":"27-4032","exposure":0.2234,"share":0.05,"auto":45.52,"aug":54.48},{"group":"디자인·영상","ko":"사진작가","en":"Photographers","soc":"27-4021","exposure":0.195,"share":0.04,"auto":51.25,"aug":48.75},{"group":"디자인·영상","ko":"인테리어 디자이너","en":"Interior Designers","soc":"27-1025","exposure":0.0,"share":0.04,"auto":41.1,"aug":58.9},{"group":"글·방송","ko":"작가","en":"Writers and Authors","soc":"27-3043","exposure":0.2462,"share":2.22,"auto":28.54,"aug":71.46},{"group":"글·방송","ko":"기자","en":"News Analysts, Reporters, and Journalists","soc":"27-3023","exposure":0.2098,"share":1.62,"auto":28.8,"aug":71.2},{"group":"글·방송","ko":"번역가·통역사","en":"Interpreters and Translators","soc":"27-3091","exposure":0.4304,"share":0.93,"auto":63.08,"aug":36.92},{"group":"글·방송","ko":"홍보 전문가","en":"Public Relations Specialists","soc":"27-3031","exposure":0.453,"share":0.33,"auto":38.85,"aug":61.15},{"group":"글·방송","ko":"배우","en":"Actors","soc":"27-2011","exposure":0.1011,"share":0.16,"auto":51.03,"aug":48.97},{"group":"글·방송","ko":"가수·음악가","en":"Musicians and Singers","soc":"27-2042","exposure":0.0,"share":0.01,"auto":41.1,"aug":58.9},{"group":"교육·상담","ko":"초등학교 교사","en":"Elementary School Teachers, Except Special Education","soc":"25-2021","exposure":0.103,"share":0.04,"auto":32.46,"aug":67.54},{"group":"교육·상담","ko":"중학교 교사","en":"Middle School Teachers, Except Special and Career/Technical Education","soc":"25-2022","exposure":0.2972,"share":0.02,"auto":36.91,"aug":63.09},{"group":"교육·상담","ko":"고등학교 교사","en":"Secondary School Teachers, Except Special and Career/Technical Education","soc":"25-2031","exposure":0.2901,"share":0.0,"auto":41.94,"aug":58.06},{"group":"교육·상담","ko":"진로·학업 상담 교사","en":"Educational, Guidance, and Career Counselors and Advisors","soc":"21-1012","exposure":0.1182,"share":0.2,"auto":36.94,"aug":63.06},{"group":"교육·상담","ko":"임상심리사·심리상담사","en":"Clinical and Counseling Psychologists","soc":"19-3033","exposure":0.0591,"share":0.74,"auto":36.35,"aug":63.65},{"group":"의료·과학","ko":"의사(가정의학)","en":"Family Medicine Physicians","soc":"29-1215","exposure":0.0,"share":0.02,"auto":42.12,"aug":57.88},{"group":"의료·과학","ko":"간호사","en":"Registered Nurses","soc":"29-1141","exposure":0.0595,"share":0.01,"auto":41.77,"aug":58.23},{"group":"의료·과학","ko":"약사","en":"Pharmacists","soc":"29-1051","exposure":0.0896,"share":0.15,"auto":36.95,"aug":63.05},{"group":"의료·과학","ko":"치과의사","en":"Dentists, General","soc":"29-1021","exposure":0.0309,"share":0.0,"auto":36.59,"aug":63.41},{"group":"의료·과학","ko":"물리치료사","en":"Physical Therapists","soc":"29-1123","exposure":0.0174,"share":0.02,"auto":37.41,"aug":62.59},{"group":"의료·과학","ko":"의학 연구원","en":"Medical Scientists, Except Epidemiologists","soc":"19-1042","exposure":0.0381,"share":0.01,"auto":23.28,"aug":76.72},{"group":"경영·법","ko":"변호사","en":"Lawyers","soc":"23-1011","exposure":0.1673,"share":0.62,"auto":31.49,"aug":68.51},{"group":"경영·법","ko":"회계사","en":"Accountants and Auditors","soc":"13-2011","exposure":0.3478,"share":0.12,"auto":45.02,"aug":54.98},{"group":"경영·법","ko":"마케터","en":"Market Research Analysts and Marketing Specialists","soc":"13-1161","exposure":0.6483,"share":0.21,"auto":45.63,"aug":54.37},{"group":"경영·법","ko":"금융 분석가","en":"Financial and Investment Analysts","soc":"13-2051","exposure":0.5716,"share":0.21,"auto":44.19,"aug":55.81},{"group":"경영·법","ko":"사무원","en":"Office Clerks, General","soc":"43-9061","exposure":0.4504,"share":0.76,"auto":69.29,"aug":30.71},{"group":"공학·현장","ko":"건축가","en":"Architects, Except Landscape and Naval","soc":"17-1011","exposure":0.0784,"share":0.05,"auto":46.02,"aug":53.98},{"group":"공학·현장","ko":"기계공학자","en":"Mechanical Engineers","soc":"17-2141","exposure":0.0813,"share":0.26,"auto":55.51,"aug":44.49},{"group":"공학·현장","ko":"전기기사","en":"Electricians","soc":"47-2111","exposure":0.0,"share":0.0,"auto":60.78,"aug":39.22},{"group":"공학·현장","ko":"자동차 정비사","en":"Automotive Service Technicians and Mechanics","soc":"49-3023","exposure":0.0,"share":0.03,"auto":73.59,"aug":26.41},{"group":"서비스","ko":"고객 상담원","en":"Customer Service Representatives","soc":"43-4051","exposure":0.7011,"share":0.07,"auto":34.34,"aug":65.66},{"group":"서비스","ko":"판매원","en":"Retail Salespersons","soc":"41-2031","exposure":0.3222,"share":0.4,"auto":41.27,"aug":58.73},{"group":"서비스","ko":"요리사","en":"Chefs and Head Cooks","soc":"35-1011","exposure":0.0,"share":0.01,"auto":39.64,"aug":60.36},{"group":"서비스","ko":"미용사","en":"Hairdressers, Hairstylists, and Cosmetologists","soc":"39-5012","exposure":0.0304,"share":0.02,"auto":44.09,"aug":55.91},{"group":"서비스","ko":"경찰관","en":"Police and Sheriff's Patrol Officers","soc":"33-3051","exposure":0.1234,"share":0.01,"auto":59.01,"aug":40.99}]};
+window.AIT_DATA = {
+ "eci": [
+  {
+   "model": "LLaMA-65B",
+   "org": "Meta AI",
+   "date": "2023-02-24",
+   "eci": 102.01,
+   "ci_low": 93.9,
+   "ci_high": 109.1,
+   "weights": "open"
+  },
+  {
+   "model": "LLaMA-33B",
+   "org": "Meta AI",
+   "date": "2023-02-24",
+   "eci": 97.03,
+   "ci_low": 87.77,
+   "ci_high": 104.89,
+   "weights": "open"
+  },
+  {
+   "model": "LLaMA-13B",
+   "org": "Meta AI",
+   "date": "2023-02-24",
+   "eci": 86.06,
+   "ci_low": 74.79,
+   "ci_high": 96.09,
+   "weights": "open"
+  },
+  {
+   "model": "LLaMA-7B",
+   "org": "Meta AI",
+   "date": "2023-02-24",
+   "eci": 78.35,
+   "ci_low": 65.12,
+   "ci_high": 89.84,
+   "weights": "open"
+  },
+  {
+   "model": "GPT-4 (Mar 2023)",
+   "org": "OpenAI",
+   "date": "2023-03-14",
+   "eci": 121.58,
+   "ci_low": 117.85,
+   "ci_high": 124.9,
+   "weights": "closed"
+  },
+  {
+   "model": "Cerebras-GPT-13B",
+   "org": "Cerebras Systems",
+   "date": "2023-03-20",
+   "eci": 50.76,
+   "ci_low": 29.2,
+   "ci_high": 68.85,
+   "weights": "open"
+  },
+  {
+   "model": "Dolly 2.0-12b",
+   "org": "Databricks",
+   "date": "2023-04-11",
+   "eci": 57.1,
+   "ci_low": 37.4,
+   "ci_high": 73.87,
+   "weights": "open"
+  },
+  {
+   "model": "vicuna-13b-v1.1",
+   "org": "(미상)",
+   "date": "2023-04-12",
+   "eci": 77.04,
+   "ci_low": 62.32,
+   "ci_high": 89.58,
+   "weights": "unknown"
+  },
+  {
+   "model": "Falcon-7B",
+   "org": "Technology Innovation Institute",
+   "date": "2023-04-24",
+   "eci": 74.34,
+   "ci_low": 60.25,
+   "ci_high": 86.49,
+   "weights": "open"
+  },
+  {
+   "model": "RedPajama-INCITE-7B-Base",
+   "org": "(미상)",
+   "date": "2023-05-04",
+   "eci": 59.19,
+   "ci_low": 39.72,
+   "ci_high": 75.41,
+   "weights": "unknown"
+  },
+  {
+   "model": "MPT-7B",
+   "org": "MosaicML",
+   "date": "2023-05-05",
+   "eci": 74.66,
+   "ci_low": 60.36,
+   "ci_high": 86.43,
+   "weights": "open"
+  },
+  {
+   "model": "PaLM 2-L",
+   "org": "(미상)",
+   "date": "2023-05-17",
+   "eci": 114.13,
+   "ci_low": 99.29,
+   "ci_high": 130.14,
+   "weights": "unknown"
+  },
+  {
+   "model": "PaLM 2-M",
+   "org": "(미상)",
+   "date": "2023-05-17",
+   "eci": 98.68,
+   "ci_low": 86.12,
+   "ci_high": 110.26,
+   "weights": "unknown"
+  },
+  {
+   "model": "PaLM 2-S",
+   "org": "(미상)",
+   "date": "2023-05-17",
+   "eci": 94.53,
+   "ci_low": 81.2,
+   "ci_high": 106.44,
+   "weights": "unknown"
+  },
+  {
+   "model": "Falcon-40B",
+   "org": "Technology Innovation Institute",
+   "date": "2023-05-25",
+   "eci": 91.44,
+   "ci_low": 80.88,
+   "ci_high": 100.36,
+   "weights": "open"
+  },
+  {
+   "model": "open_llama_7b",
+   "org": "(미상)",
+   "date": "2023-06-07",
+   "eci": 65.68,
+   "ci_low": 48.72,
+   "ci_high": 80.56,
+   "weights": "unknown"
+  },
+  {
+   "model": "GPT-4 (Jun 2023)",
+   "org": "OpenAI",
+   "date": "2023-06-13",
+   "eci": 119.91,
+   "ci_low": 116.3,
+   "ci_high": 123.18,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-3.5 Turbo (Jun 2023)",
+   "org": "OpenAI",
+   "date": "2023-06-13",
+   "eci": 106.37,
+   "ci_low": 98.13,
+   "ci_high": 113.57,
+   "weights": "closed"
+  },
+  {
+   "model": "MPT-30B",
+   "org": "MosaicML",
+   "date": "2023-06-22",
+   "eci": 86.06,
+   "ci_low": 74.69,
+   "ci_high": 95.9,
+   "weights": "open"
+  },
+  {
+   "model": "chatglm2-6b",
+   "org": "(미상)",
+   "date": "2023-06-24",
+   "eci": 74.71,
+   "ci_low": 59.6,
+   "ci_high": 87.81,
+   "weights": "unknown"
+  },
+  {
+   "model": "XGen-7B",
+   "org": "Salesforce",
+   "date": "2023-06-27",
+   "eci": 71.45,
+   "ci_low": 55.52,
+   "ci_high": 85.05,
+   "weights": "open"
+  },
+  {
+   "model": "internlm-7b",
+   "org": "(미상)",
+   "date": "2023-07-05",
+   "eci": 85.47,
+   "ci_low": 73.69,
+   "ci_high": 95.49,
+   "weights": "unknown"
+  },
+  {
+   "model": "Claude 2",
+   "org": "Anthropic",
+   "date": "2023-07-11",
+   "eci": 117.32,
+   "ci_low": 112.78,
+   "ci_high": 121.2,
+   "weights": "closed"
+  },
+  {
+   "model": "Llama 2-70B",
+   "org": "Meta AI",
+   "date": "2023-07-18",
+   "eci": 106.03,
+   "ci_low": 100.24,
+   "ci_high": 111.26,
+   "weights": "open"
+  },
+  {
+   "model": "Llama 2-13B",
+   "org": "Meta AI",
+   "date": "2023-07-18",
+   "eci": 96.98,
+   "ci_low": 88.15,
+   "ci_high": 104.76,
+   "weights": "open"
+  },
+  {
+   "model": "Llama 2-34B",
+   "org": "Meta AI",
+   "date": "2023-07-18",
+   "eci": 94.66,
+   "ci_low": 85.27,
+   "ci_high": 102.95,
+   "weights": "closed"
+  },
+  {
+   "model": "Llama 2-7B",
+   "org": "Meta AI",
+   "date": "2023-07-18",
+   "eci": 84.07,
+   "ci_low": 72.06,
+   "ci_high": 94.5,
+   "weights": "open"
+  },
+  {
+   "model": "Stable Beluga 2",
+   "org": "Stability AI",
+   "date": "2023-07-20",
+   "eci": 109.62,
+   "ci_low": 102.28,
+   "ci_high": 116.17,
+   "weights": "open"
+  },
+  {
+   "model": "Claude Instant",
+   "org": "Anthropic",
+   "date": "2023-08-09",
+   "eci": 114.2,
+   "ci_low": 107.49,
+   "ci_high": 120.22,
+   "weights": "closed"
+  },
+  {
+   "model": "Falcon-180B",
+   "org": "Technology Innovation Institute",
+   "date": "2023-09-06",
+   "eci": 107.33,
+   "ci_low": 98.95,
+   "ci_high": 114.76,
+   "weights": "open"
+  },
+  {
+   "model": "Baichuan2-13B",
+   "org": "Baichuan",
+   "date": "2023-09-06",
+   "eci": 92.43,
+   "ci_low": 82.02,
+   "ci_high": 101.25,
+   "weights": "open"
+  },
+  {
+   "model": "Phi-1.5",
+   "org": "Microsoft",
+   "date": "2023-09-11",
+   "eci": 69.47,
+   "ci_low": 52.27,
+   "ci_high": 83.8,
+   "weights": "open"
+  },
+  {
+   "model": "internlm-20b",
+   "org": "(미상)",
+   "date": "2023-09-18",
+   "eci": 99.45,
+   "ci_low": 90.04,
+   "ci_high": 107.8,
+   "weights": "unknown"
+  },
+  {
+   "model": "Baichuan 2-7B",
+   "org": "Baichuan",
+   "date": "2023-09-20",
+   "eci": 84.42,
+   "ci_low": 72.2,
+   "ci_high": 94.96,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen-14B",
+   "org": "Alibaba",
+   "date": "2023-09-24",
+   "eci": 102.16,
+   "ci_low": 93.77,
+   "ci_high": 109.62,
+   "weights": "open"
+  },
+  {
+   "model": "Mistral 7B v0.1",
+   "org": "Mistral AI",
+   "date": "2023-09-27",
+   "eci": 103.2,
+   "ci_low": 95.93,
+   "ci_high": 109.73,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen-7B",
+   "org": "Alibaba",
+   "date": "2023-09-28",
+   "eci": 89.89,
+   "ci_low": 79.14,
+   "ci_high": 99.16,
+   "weights": "open"
+  },
+  {
+   "model": "DeepSeek Coder 33B",
+   "org": "DeepSeek,Peking University",
+   "date": "2023-11-02",
+   "eci": 77.27,
+   "ci_low": 62.01,
+   "ci_high": 90.01,
+   "weights": "open"
+  },
+  {
+   "model": "DeepSeek Coder 6.7B",
+   "org": "DeepSeek,Peking University",
+   "date": "2023-11-02",
+   "eci": 68.68,
+   "ci_low": 51.17,
+   "ci_high": 83.38,
+   "weights": "open"
+  },
+  {
+   "model": "GPT-3.5 Turbo (Nov 2023)",
+   "org": "OpenAI",
+   "date": "2023-11-06",
+   "eci": 112.79,
+   "ci_low": 107.77,
+   "ci_high": 117.2,
+   "weights": "closed"
+  },
+  {
+   "model": "Yi 6B",
+   "org": "01.AI",
+   "date": "2023-11-22",
+   "eci": 94.83,
+   "ci_low": 84.58,
+   "ci_high": 103.26,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen-1_8B",
+   "org": "(미상)",
+   "date": "2023-11-30",
+   "eci": 61.18,
+   "ci_low": 43.24,
+   "ci_high": 76.71,
+   "weights": "unknown"
+  },
+  {
+   "model": "Mixtral 8x7B",
+   "org": "Mistral AI",
+   "date": "2023-12-11",
+   "eci": 113.31,
+   "ci_low": 108.37,
+   "ci_high": 117.67,
+   "weights": "open"
+  },
+  {
+   "model": "Phi-2",
+   "org": "Microsoft",
+   "date": "2023-12-12",
+   "eci": 96.82,
+   "ci_low": 87.62,
+   "ci_high": 104.78,
+   "weights": "open"
+  },
+  {
+   "model": "GPT-4 Turbo (Nov 2023)",
+   "org": "OpenAI",
+   "date": "2024-01-25",
+   "eci": 124.84,
+   "ci_low": 121.62,
+   "ci_high": 127.74,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-3.5 Turbo (Jan 2024)",
+   "org": "OpenAI",
+   "date": "2024-01-25",
+   "eci": 113.0,
+   "ci_low": 108.23,
+   "ci_high": 117.28,
+   "weights": "closed"
+  },
+  {
+   "model": "StarCoder 2 15B",
+   "org": "Hugging Face,ServiceNow,Nvidia,BigCode",
+   "date": "2024-02-20",
+   "eci": 96.69,
+   "ci_low": 85.47,
+   "ci_high": 106.49,
+   "weights": "open"
+  },
+  {
+   "model": "StarCoder 2 7B",
+   "org": "Hugging Face,ServiceNow,Nvidia,BigCode",
+   "date": "2024-02-20",
+   "eci": 73.53,
+   "ci_low": 57.09,
+   "ci_high": 87.46,
+   "weights": "open"
+  },
+  {
+   "model": "Gemma 7B",
+   "org": "Google DeepMind",
+   "date": "2024-02-21",
+   "eci": 103.59,
+   "ci_low": 95.9,
+   "ci_high": 110.26,
+   "weights": "open"
+  },
+  {
+   "model": "Gemma 2B",
+   "org": "Google DeepMind",
+   "date": "2024-02-21",
+   "eci": 76.73,
+   "ci_low": 63.0,
+   "ci_high": 88.48,
+   "weights": "open"
+  },
+  {
+   "model": "StarCoder 2 3B",
+   "org": "Hugging Face,ServiceNow,Nvidia,BigCode",
+   "date": "2024-02-22",
+   "eci": 67.77,
+   "ci_low": 49.79,
+   "ci_high": 82.67,
+   "weights": "open"
+  },
+  {
+   "model": "Mistral Large",
+   "org": "Mistral AI",
+   "date": "2024-02-26",
+   "eci": 120.13,
+   "ci_low": 116.18,
+   "ci_high": 123.68,
+   "weights": "closed"
+  },
+  {
+   "model": "Nemotron-4 15B",
+   "org": "Nvidia",
+   "date": "2024-02-26",
+   "eci": 99.76,
+   "ci_low": 90.96,
+   "ci_high": 107.53,
+   "weights": "closed"
+  },
+  {
+   "model": "Claude 3 Opus",
+   "org": "Anthropic",
+   "date": "2024-02-29",
+   "eci": 125.69,
+   "ci_low": 122.76,
+   "ci_high": 128.31,
+   "weights": "closed"
+  },
+  {
+   "model": "Claude 3 Sonnet",
+   "org": "Anthropic",
+   "date": "2024-02-29",
+   "eci": 119.82,
+   "ci_low": 115.99,
+   "ci_high": 123.28,
+   "weights": "closed"
+  },
+  {
+   "model": "Yi-9B",
+   "org": "(미상)",
+   "date": "2024-03-01",
+   "eci": 102.62,
+   "ci_low": 91.6,
+   "ci_high": 112.3,
+   "weights": "unknown"
+  },
+  {
+   "model": "Claude 3 Haiku",
+   "org": "Anthropic",
+   "date": "2024-03-07",
+   "eci": 117.91,
+   "ci_low": 113.84,
+   "ci_high": 121.48,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-4 Turbo (Apr 2024)",
+   "org": "OpenAI",
+   "date": "2024-04-09",
+   "eci": 125.91,
+   "ci_low": 122.89,
+   "ci_high": 128.53,
+   "weights": "closed"
+  },
+  {
+   "model": "CodeQwen1.5-7B",
+   "org": "(미상)",
+   "date": "2024-04-15",
+   "eci": 76.01,
+   "ci_low": 60.53,
+   "ci_high": 89.08,
+   "weights": "unknown"
+  },
+  {
+   "model": "Mixtral 8x22B",
+   "org": "Mistral AI",
+   "date": "2024-04-17",
+   "eci": 118.83,
+   "ci_low": 114.7,
+   "ci_high": 122.64,
+   "weights": "open"
+  },
+  {
+   "model": "Llama 3-70B",
+   "org": "Meta AI",
+   "date": "2024-04-18",
+   "eci": 121.49,
+   "ci_low": 117.91,
+   "ci_high": 124.8,
+   "weights": "open"
+  },
+  {
+   "model": "Llama 3-8B",
+   "org": "Meta AI",
+   "date": "2024-04-18",
+   "eci": 109.29,
+   "ci_low": 103.69,
+   "ci_high": 114.13,
+   "weights": "open"
+  },
+  {
+   "model": "phi-3-small 7.4B",
+   "org": "Microsoft",
+   "date": "2024-04-23",
+   "eci": 116.34,
+   "ci_low": 110.67,
+   "ci_high": 121.84,
+   "weights": "open"
+  },
+  {
+   "model": "phi-3-medium 14B",
+   "org": "Microsoft",
+   "date": "2024-04-23",
+   "eci": 114.22,
+   "ci_low": 109.34,
+   "ci_high": 118.65,
+   "weights": "open"
+  },
+  {
+   "model": "phi-3-mini 3.8B",
+   "org": "Microsoft",
+   "date": "2024-04-23",
+   "eci": 110.79,
+   "ci_low": 104.51,
+   "ci_high": 116.4,
+   "weights": "open"
+  },
+  {
+   "model": "DeepSeek-V2 (MoE-236B, May 2024)",
+   "org": "DeepSeek",
+   "date": "2024-05-07",
+   "eci": 120.84,
+   "ci_low": 114.12,
+   "ci_high": 127.42,
+   "weights": "open"
+  },
+  {
+   "model": "Falcon 2 11B",
+   "org": "Technology Innovation Institute",
+   "date": "2024-05-09",
+   "eci": 99.75,
+   "ci_low": 89.19,
+   "ci_high": 109.06,
+   "weights": "open"
+  },
+  {
+   "model": "GPT-4o (May 2024)",
+   "org": "OpenAI",
+   "date": "2024-05-13",
+   "eci": 128.12,
+   "ci_low": 125.42,
+   "ci_high": 130.61,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 1.5 Pro (May 2024)",
+   "org": "Google DeepMind",
+   "date": "2024-05-14",
+   "eci": 125.47,
+   "ci_low": 122.29,
+   "ci_high": 128.34,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 1.5 Flash (May 2024)",
+   "org": "Google DeepMind",
+   "date": "2024-05-23",
+   "eci": 120.75,
+   "ci_low": 116.86,
+   "ci_high": 124.2,
+   "weights": "closed"
+  },
+  {
+   "model": "Qwen2-72B",
+   "org": "Alibaba",
+   "date": "2024-06-07",
+   "eci": 122.49,
+   "ci_low": 118.91,
+   "ci_high": 125.67,
+   "weights": "open"
+  },
+  {
+   "model": "DeepSeek-Coder-V2-Lite-Base",
+   "org": "(미상)",
+   "date": "2024-06-13",
+   "eci": 99.93,
+   "ci_low": 89.66,
+   "ci_high": 108.76,
+   "weights": "unknown"
+  },
+  {
+   "model": "Claude 3.5 Sonnet",
+   "org": "Anthropic",
+   "date": "2024-06-20",
+   "eci": 130.0,
+   "ci_low": null,
+   "ci_high": null,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemma 2 27B",
+   "org": "Google DeepMind",
+   "date": "2024-06-24",
+   "eci": 118.81,
+   "ci_low": 114.67,
+   "ci_high": 122.37,
+   "weights": "open"
+  },
+  {
+   "model": "Gemma 2 9B",
+   "org": "Google DeepMind",
+   "date": "2024-06-24",
+   "eci": 112.56,
+   "ci_low": 107.09,
+   "ci_high": 117.58,
+   "weights": "open"
+  },
+  {
+   "model": "GPT-4o mini",
+   "org": "OpenAI",
+   "date": "2024-07-18",
+   "eci": 123.95,
+   "ci_low": 120.79,
+   "ci_high": 126.73,
+   "weights": "closed"
+  },
+  {
+   "model": "Mistral NeMo",
+   "org": "Mistral AI",
+   "date": "2024-07-18",
+   "eci": 114.01,
+   "ci_low": 109.03,
+   "ci_high": 118.42,
+   "weights": "open"
+  },
+  {
+   "model": "Llama 3.1-405B",
+   "org": "Meta AI",
+   "date": "2024-07-23",
+   "eci": 127.95,
+   "ci_low": 125.11,
+   "ci_high": 130.56,
+   "weights": "open"
+  },
+  {
+   "model": "Llama 3.1-70B",
+   "org": "Meta AI",
+   "date": "2024-07-23",
+   "eci": 124.78,
+   "ci_low": 121.68,
+   "ci_high": 127.57,
+   "weights": "open"
+  },
+  {
+   "model": "Llama 3.1-8B",
+   "org": "Meta AI",
+   "date": "2024-07-23",
+   "eci": 111.04,
+   "ci_low": 105.41,
+   "ci_high": 115.98,
+   "weights": "open"
+  },
+  {
+   "model": "Mistral Large 2 (Jul 2024)",
+   "org": "Mistral AI",
+   "date": "2024-07-24",
+   "eci": 126.49,
+   "ci_low": 123.39,
+   "ci_high": 129.33,
+   "weights": "open"
+  },
+  {
+   "model": "GPT-4o (Aug 2024)",
+   "org": "OpenAI",
+   "date": "2024-08-06",
+   "eci": 127.19,
+   "ci_low": 124.27,
+   "ci_high": 129.82,
+   "weights": "closed"
+  },
+  {
+   "model": "o1-mini",
+   "org": "OpenAI",
+   "date": "2024-09-12",
+   "eci": 135.31,
+   "ci_low": 133.14,
+   "ci_high": 137.29,
+   "weights": "closed"
+  },
+  {
+   "model": "o1-preview",
+   "org": "OpenAI",
+   "date": "2024-09-12",
+   "eci": 133.51,
+   "ci_low": 131.09,
+   "ci_high": 135.81,
+   "weights": "closed"
+  },
+  {
+   "model": "Qwen2.5-Coder-32B",
+   "org": "Alibaba",
+   "date": "2024-09-18",
+   "eci": 118.76,
+   "ci_low": 109.96,
+   "ci_high": 127.17,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen2.5-Coder-14B",
+   "org": "(미상)",
+   "date": "2024-09-18",
+   "eci": 113.9,
+   "ci_low": 105.01,
+   "ci_high": 122.0,
+   "weights": "unknown"
+  },
+  {
+   "model": "Qwen2.5-Coder (7B)",
+   "org": "Alibaba",
+   "date": "2024-09-18",
+   "eci": 107.84,
+   "ci_low": 98.36,
+   "ci_high": 116.11,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen2.5-Coder-3B",
+   "org": "(미상)",
+   "date": "2024-09-18",
+   "eci": 97.29,
+   "ci_low": 83.91,
+   "ci_high": 109.21,
+   "weights": "unknown"
+  },
+  {
+   "model": "Qwen2.5-Coder (1.5B)",
+   "org": "Alibaba",
+   "date": "2024-09-18",
+   "eci": 89.79,
+   "ci_low": 76.87,
+   "ci_high": 100.72,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen2.5-Coder-0.5B",
+   "org": "(미상)",
+   "date": "2024-09-18",
+   "eci": 69.31,
+   "ci_low": 51.22,
+   "ci_high": 84.18,
+   "weights": "unknown"
+  },
+  {
+   "model": "Qwen2.5-72B",
+   "org": "Alibaba",
+   "date": "2024-09-19",
+   "eci": 127.3,
+   "ci_low": 124.52,
+   "ci_high": 129.8,
+   "weights": "open"
+  },
+  {
+   "model": "Gemini 1.5 Pro (Sept 2024)",
+   "org": "Google DeepMind",
+   "date": "2024-09-24",
+   "eci": 130.56,
+   "ci_low": 127.93,
+   "ci_high": 132.99,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 1.5 Flash (Sep 2024)",
+   "org": "Google DeepMind",
+   "date": "2024-09-24",
+   "eci": 127.11,
+   "ci_low": 123.93,
+   "ci_high": 129.87,
+   "weights": "closed"
+  },
+  {
+   "model": "Llama 3.2 90B",
+   "org": "Meta AI",
+   "date": "2024-09-24",
+   "eci": 123.01,
+   "ci_low": 119.4,
+   "ci_high": 126.18,
+   "weights": "open"
+  },
+  {
+   "model": "Claude 3.5 Sonnet (October 2024)",
+   "org": "Anthropic",
+   "date": "2024-10-22",
+   "eci": 133.22,
+   "ci_low": 131.0,
+   "ci_high": 135.3,
+   "weights": "closed"
+  },
+  {
+   "model": "Claude 3.5 Haiku",
+   "org": "Anthropic",
+   "date": "2024-10-22",
+   "eci": 124.8,
+   "ci_low": 121.75,
+   "ci_high": 127.59,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-4o (Nov 2024)",
+   "org": "OpenAI",
+   "date": "2024-11-20",
+   "eci": 128.75,
+   "ci_low": 126.23,
+   "ci_high": 131.16,
+   "weights": "closed"
+  },
+  {
+   "model": "INTELLECT-1",
+   "org": "Prime Intellect,Hugging Face,Arcee AI",
+   "date": "2024-11-29",
+   "eci": 84.21,
+   "ci_low": 71.7,
+   "ci_high": 94.61,
+   "weights": "unknown"
+  },
+  {
+   "model": "Llama 3.3 70B",
+   "org": "Meta AI",
+   "date": "2024-12-06",
+   "eci": 126.21,
+   "ci_low": 123.27,
+   "ci_high": 128.96,
+   "weights": "open"
+  },
+  {
+   "model": "Grok-2 (Dec 2024)",
+   "org": "xAI",
+   "date": "2024-12-12",
+   "eci": 129.8,
+   "ci_low": 127.03,
+   "ci_high": 132.23,
+   "weights": "closed"
+  },
+  {
+   "model": "Phi-4",
+   "org": "Microsoft Research",
+   "date": "2024-12-12",
+   "eci": 129.3,
+   "ci_low": 126.33,
+   "ci_high": 132.04,
+   "weights": "open"
+  },
+  {
+   "model": "o1",
+   "org": "OpenAI",
+   "date": "2024-12-17",
+   "eci": 141.23,
+   "ci_low": 139.57,
+   "ci_high": 142.81,
+   "weights": "closed"
+  },
+  {
+   "model": "DeepSeek-V3",
+   "org": "DeepSeek",
+   "date": "2024-12-26",
+   "eci": 131.66,
+   "ci_low": 129.13,
+   "ci_high": 134.02,
+   "weights": "open"
+  },
+  {
+   "model": "DeepSeek-R1",
+   "org": "DeepSeek",
+   "date": "2025-01-20",
+   "eci": 138.61,
+   "ci_low": 136.7,
+   "ci_high": 140.42,
+   "weights": "open"
+  },
+  {
+   "model": "Gemini 2.0 Flash Thinking (Jan 2025)",
+   "org": "Google DeepMind,Google",
+   "date": "2025-01-21",
+   "eci": 133.8,
+   "ci_low": 130.89,
+   "ci_high": 136.48,
+   "weights": "closed"
+  },
+  {
+   "model": "Qwen2.5-Max",
+   "org": "Alibaba",
+   "date": "2025-01-25",
+   "eci": 131.2,
+   "ci_low": 128.53,
+   "ci_high": 133.66,
+   "weights": "closed"
+  },
+  {
+   "model": "o3-mini",
+   "org": "OpenAI",
+   "date": "2025-01-31",
+   "eci": 140.77,
+   "ci_low": 139.13,
+   "ci_high": 142.34,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 2.0 Pro",
+   "org": "Google DeepMind",
+   "date": "2025-02-05",
+   "eci": 135.47,
+   "ci_low": 132.79,
+   "ci_high": 137.97,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 2.0 Flash (Feb 2025)",
+   "org": "Google DeepMind,Google",
+   "date": "2025-02-05",
+   "eci": 134.07,
+   "ci_low": 131.81,
+   "ci_high": 136.16,
+   "weights": "closed"
+  },
+  {
+   "model": "Claude 3.7 Sonnet",
+   "org": "Anthropic",
+   "date": "2025-02-24",
+   "eci": 141.02,
+   "ci_low": 139.43,
+   "ci_high": 142.53,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-4.5",
+   "org": "OpenAI",
+   "date": "2025-02-27",
+   "eci": 136.45,
+   "ci_low": 134.3,
+   "ci_high": 138.38,
+   "weights": "closed"
+  },
+  {
+   "model": "QwQ-32B",
+   "org": "Alibaba",
+   "date": "2025-03-05",
+   "eci": 136.58,
+   "ci_low": 133.87,
+   "ci_high": 139.17,
+   "weights": "open"
+  },
+  {
+   "model": "Gemma 3 27B",
+   "org": "Google DeepMind",
+   "date": "2025-03-12",
+   "eci": 127.7,
+   "ci_low": 124.66,
+   "ci_high": 130.46,
+   "weights": "open"
+  },
+  {
+   "model": "DeepSeek-V3 (Mar 2025)",
+   "org": "DeepSeek",
+   "date": "2025-03-24",
+   "eci": 135.32,
+   "ci_low": 133.22,
+   "ci_high": 137.3,
+   "weights": "open"
+  },
+  {
+   "model": "Gemini 2.5 Pro (Mar 2025)",
+   "org": "Google DeepMind",
+   "date": "2025-03-31",
+   "eci": 144.03,
+   "ci_low": 142.13,
+   "ci_high": 145.99,
+   "weights": "closed"
+  },
+  {
+   "model": "Llama 4 Scout",
+   "org": "Meta AI",
+   "date": "2025-04-05",
+   "eci": 127.76,
+   "ci_low": 124.89,
+   "ci_high": 130.26,
+   "weights": "open"
+  },
+  {
+   "model": "Llama 4 Maverick",
+   "org": "Meta AI",
+   "date": "2025-04-06",
+   "eci": 132.28,
+   "ci_low": 130.02,
+   "ci_high": 134.41,
+   "weights": "open"
+  },
+  {
+   "model": "Grok 3",
+   "org": "xAI",
+   "date": "2025-04-09",
+   "eci": 137.62,
+   "ci_low": 135.68,
+   "ci_high": 139.44,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-4.1",
+   "org": "OpenAI",
+   "date": "2025-04-14",
+   "eci": 136.18,
+   "ci_low": 134.31,
+   "ci_high": 137.92,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-4.1 mini",
+   "org": "OpenAI",
+   "date": "2025-04-14",
+   "eci": 134.39,
+   "ci_low": 132.21,
+   "ci_high": 136.38,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-4.1 nano",
+   "org": "OpenAI",
+   "date": "2025-04-14",
+   "eci": 127.03,
+   "ci_low": 124.05,
+   "ci_high": 129.6,
+   "weights": "closed"
+  },
+  {
+   "model": "o3",
+   "org": "OpenAI",
+   "date": "2025-04-16",
+   "eci": 147.03,
+   "ci_low": 145.59,
+   "ci_high": 148.49,
+   "weights": "closed"
+  },
+  {
+   "model": "o4-mini",
+   "org": "OpenAI",
+   "date": "2025-04-16",
+   "eci": 145.3,
+   "ci_low": 143.77,
+   "ci_high": 146.82,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 2.5 Flash (Apr 2025)",
+   "org": "Google DeepMind",
+   "date": "2025-04-17",
+   "eci": 140.76,
+   "ci_low": 138.39,
+   "ci_high": 143.01,
+   "weights": "closed"
+  },
+  {
+   "model": "Qwen3-235B-A22B",
+   "org": "Alibaba",
+   "date": "2025-04-28",
+   "eci": 138.42,
+   "ci_low": 136.06,
+   "ci_high": 140.7,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen3-8B",
+   "org": "Alibaba",
+   "date": "2025-04-28",
+   "eci": 132.32,
+   "ci_low": 129.35,
+   "ci_high": 135.06,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen3-32B",
+   "org": "Alibaba",
+   "date": "2025-04-29",
+   "eci": 136.96,
+   "ci_low": 134.55,
+   "ci_high": 139.27,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen3-14B",
+   "org": "Alibaba",
+   "date": "2025-04-29",
+   "eci": 136.22,
+   "ci_low": 133.53,
+   "ci_high": 138.74,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen3-30B-A3B",
+   "org": "Alibaba",
+   "date": "2025-04-29",
+   "eci": 134.36,
+   "ci_low": 131.71,
+   "ci_high": 136.94,
+   "weights": "open"
+  },
+  {
+   "model": "Gemini 2.5 Pro (May 2025)",
+   "org": "Google DeepMind",
+   "date": "2025-05-06",
+   "eci": 140.56,
+   "ci_low": 138.15,
+   "ci_high": 142.92,
+   "weights": "closed"
+  },
+  {
+   "model": "Mistral Medium 3",
+   "org": "Mistral AI",
+   "date": "2025-05-07",
+   "eci": 132.88,
+   "ci_low": 130.33,
+   "ci_high": 135.29,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 2.5 Flash (May 2025)",
+   "org": "Google DeepMind",
+   "date": "2025-05-20",
+   "eci": 141.55,
+   "ci_low": 139.48,
+   "ci_high": 143.56,
+   "weights": "closed"
+  },
+  {
+   "model": "Claude Opus 4",
+   "org": "Anthropic",
+   "date": "2025-05-22",
+   "eci": 142.76,
+   "ci_low": 141.2,
+   "ci_high": 144.26,
+   "weights": "closed"
+  },
+  {
+   "model": "Claude Sonnet 4",
+   "org": "Anthropic",
+   "date": "2025-05-22",
+   "eci": 141.82,
+   "ci_low": 140.32,
+   "ci_high": 143.34,
+   "weights": "closed"
+  },
+  {
+   "model": "DeepSeek-R1 (May 2025)",
+   "org": "DeepSeek",
+   "date": "2025-05-28",
+   "eci": 140.74,
+   "ci_low": 139.02,
+   "ci_high": 142.41,
+   "weights": "open"
+  },
+  {
+   "model": "Gemini 2.5 Pro (Jun 2025)",
+   "org": "Google DeepMind",
+   "date": "2025-06-05",
+   "eci": 144.93,
+   "ci_low": 143.51,
+   "ci_high": 146.34,
+   "weights": "closed"
+  },
+  {
+   "model": "o3-pro",
+   "org": "OpenAI",
+   "date": "2025-06-10",
+   "eci": 147.41,
+   "ci_low": 145.55,
+   "ci_high": 149.26,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 2.5 Flash (Jun 2025)",
+   "org": "Google DeepMind",
+   "date": "2025-06-17",
+   "eci": 140.8,
+   "ci_low": 138.33,
+   "ci_high": 142.99,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 2.5 Flash-Lite (Jun 2025)",
+   "org": "Google DeepMind",
+   "date": "2025-06-17",
+   "eci": 133.06,
+   "ci_low": 129.18,
+   "ci_high": 136.67,
+   "weights": "closed"
+  },
+  {
+   "model": "Grok-3 mini",
+   "org": "xAI",
+   "date": "2025-06-24",
+   "eci": 139.97,
+   "ci_low": 138.13,
+   "ci_high": 141.71,
+   "weights": "closed"
+  },
+  {
+   "model": "Grok 4",
+   "org": "xAI",
+   "date": "2025-07-09",
+   "eci": 146.89,
+   "ci_low": 145.44,
+   "ci_high": 148.39,
+   "weights": "closed"
+  },
+  {
+   "model": "Kimi K2 (Jul 2025)",
+   "org": "Moonshot",
+   "date": "2025-07-12",
+   "eci": 141.21,
+   "ci_low": 138.18,
+   "ci_high": 143.97,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen3-235B-A22B-Thinking (Jul 2025)",
+   "org": "Alibaba",
+   "date": "2025-07-25",
+   "eci": 143.32,
+   "ci_low": 141.49,
+   "ci_high": 145.08,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen3-235B-A22B-Instruct (Jul 2025)",
+   "org": "Alibaba",
+   "date": "2025-07-25",
+   "eci": 138.02,
+   "ci_low": 135.74,
+   "ci_high": 140.27,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen3-30B-A3B-Instruct (Jul 2025)",
+   "org": "Alibaba",
+   "date": "2025-07-29",
+   "eci": 134.95,
+   "ci_low": 132.14,
+   "ci_high": 137.68,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen3-30B-A3B-Thinking (Jul 2025)",
+   "org": "Alibaba",
+   "date": "2025-07-30",
+   "eci": 138.48,
+   "ci_low": 135.96,
+   "ci_high": 140.9,
+   "weights": "open"
+  },
+  {
+   "model": "Claude Opus 4.1",
+   "org": "Anthropic",
+   "date": "2025-08-05",
+   "eci": 144.66,
+   "ci_low": 142.87,
+   "ci_high": 146.38,
+   "weights": "closed"
+  },
+  {
+   "model": "gpt-oss-120b",
+   "org": "OpenAI",
+   "date": "2025-08-05",
+   "eci": 140.24,
+   "ci_low": 138.36,
+   "ci_high": 142.03,
+   "weights": "open"
+  },
+  {
+   "model": "gpt-oss-20b",
+   "org": "OpenAI",
+   "date": "2025-08-05",
+   "eci": 135.06,
+   "ci_low": 132.5,
+   "ci_high": 137.43,
+   "weights": "open"
+  },
+  {
+   "model": "GPT-5",
+   "org": "OpenAI",
+   "date": "2025-08-07",
+   "eci": 150.0,
+   "ci_low": null,
+   "ci_high": null,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-5 mini",
+   "org": "OpenAI",
+   "date": "2025-08-07",
+   "eci": 146.12,
+   "ci_low": 144.54,
+   "ci_high": 147.69,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-5 nano",
+   "org": "OpenAI",
+   "date": "2025-08-07",
+   "eci": 139.26,
+   "ci_low": 137.42,
+   "ci_high": 141.03,
+   "weights": "closed"
+  },
+  {
+   "model": "DeepSeek-V3.1",
+   "org": "DeepSeek",
+   "date": "2025-08-21",
+   "eci": 140.87,
+   "ci_low": 137.6,
+   "ci_high": 143.9,
+   "weights": "open"
+  },
+  {
+   "model": "Grok 4 Fast",
+   "org": "xAI",
+   "date": "2025-09-19",
+   "eci": 144.27,
+   "ci_low": 142.12,
+   "ci_high": 146.36,
+   "weights": "closed"
+  },
+  {
+   "model": "Qwen3-Max",
+   "org": "Alibaba",
+   "date": "2025-09-24",
+   "eci": 142.46,
+   "ci_low": 140.44,
+   "ci_high": 144.43,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 2.5 Flash (Sep 2025)",
+   "org": "Google DeepMind",
+   "date": "2025-09-25",
+   "eci": 141.9,
+   "ci_low": 139.2,
+   "ci_high": 144.46,
+   "weights": "closed"
+  },
+  {
+   "model": "Claude Sonnet 4.5",
+   "org": "Anthropic",
+   "date": "2025-09-29",
+   "eci": 147.52,
+   "ci_low": 146.06,
+   "ci_high": 148.93,
+   "weights": "closed"
+  },
+  {
+   "model": "DeepSeek-V3.2-Exp",
+   "org": "DeepSeek",
+   "date": "2025-09-29",
+   "eci": 144.4,
+   "ci_low": 142.14,
+   "ci_high": 146.66,
+   "weights": "open"
+  },
+  {
+   "model": "GPT-5 Pro",
+   "org": "OpenAI",
+   "date": "2025-10-07",
+   "eci": 151.4,
+   "ci_low": 149.51,
+   "ci_high": 153.42,
+   "weights": "closed"
+  },
+  {
+   "model": "Claude Haiku 4.5",
+   "org": "Anthropic",
+   "date": "2025-10-15",
+   "eci": 142.02,
+   "ci_low": 140.29,
+   "ci_high": 143.59,
+   "weights": "closed"
+  },
+  {
+   "model": "Kimi K2 Thinking",
+   "org": "Moonshot",
+   "date": "2025-11-06",
+   "eci": 145.52,
+   "ci_low": 143.63,
+   "ci_high": 147.35,
+   "weights": "open"
+  },
+  {
+   "model": "GPT-5.1",
+   "org": "OpenAI",
+   "date": "2025-11-13",
+   "eci": 150.92,
+   "ci_low": 149.37,
+   "ci_high": 152.59,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 3 Pro",
+   "org": "Google DeepMind",
+   "date": "2025-11-18",
+   "eci": 152.99,
+   "ci_low": 151.4,
+   "ci_high": 154.8,
+   "weights": "closed"
+  },
+  {
+   "model": "Claude Opus 4.5",
+   "org": "Anthropic",
+   "date": "2025-11-24",
+   "eci": 151.74,
+   "ci_low": 150.26,
+   "ci_high": 153.33,
+   "weights": "closed"
+  },
+  {
+   "model": "DeepSeek-V3.2",
+   "org": "DeepSeek",
+   "date": "2025-12-01",
+   "eci": 146.24,
+   "ci_low": 144.77,
+   "ci_high": 147.73,
+   "weights": "open"
+  },
+  {
+   "model": "GPT-5.2 Pro",
+   "org": "OpenAI",
+   "date": "2025-12-11",
+   "eci": 157.34,
+   "ci_low": 155.13,
+   "ci_high": 159.72,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-5.2",
+   "org": "OpenAI",
+   "date": "2025-12-11",
+   "eci": 154.49,
+   "ci_low": 152.93,
+   "ci_high": 156.21,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 3 Flash",
+   "org": "Google DeepMind",
+   "date": "2025-12-17",
+   "eci": 152.3,
+   "ci_low": 150.74,
+   "ci_high": 153.99,
+   "weights": "closed"
+  },
+  {
+   "model": "Doubao Seed 1.8",
+   "org": "ByteDance",
+   "date": "2025-12-18",
+   "eci": 145.62,
+   "ci_low": 142.68,
+   "ci_high": 148.78,
+   "weights": "closed"
+  },
+  {
+   "model": "GLM-4.7",
+   "org": "Z.ai (Zhipu AI)",
+   "date": "2025-12-22",
+   "eci": 143.38,
+   "ci_low": 141.54,
+   "ci_high": 145.26,
+   "weights": "open"
+  },
+  {
+   "model": "Kimi K2.5",
+   "org": "Moonshot",
+   "date": "2026-01-27",
+   "eci": 148.79,
+   "ci_low": 147.31,
+   "ci_high": 150.32,
+   "weights": "open"
+  },
+  {
+   "model": "Claude Opus 4.6",
+   "org": "Anthropic",
+   "date": "2026-02-05",
+   "eci": 156.16,
+   "ci_low": 154.5,
+   "ci_high": 158.02,
+   "weights": "closed"
+  },
+  {
+   "model": "GLM-5",
+   "org": "Z.ai (Zhipu AI)",
+   "date": "2026-02-11",
+   "eci": 146.49,
+   "ci_low": 144.9,
+   "ci_high": 148.06,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen3.5 397B-A17B",
+   "org": "Alibaba",
+   "date": "2026-02-13",
+   "eci": 147.93,
+   "ci_low": 145.89,
+   "ci_high": 150.02,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen 3.5 Plus (hosted 397B-A17B)",
+   "org": "Alibaba",
+   "date": "2026-02-16",
+   "eci": 147.32,
+   "ci_low": 145.46,
+   "ci_high": 149.16,
+   "weights": "unknown"
+  },
+  {
+   "model": "Claude Sonnet 4.6",
+   "org": "Anthropic",
+   "date": "2026-02-17",
+   "eci": 152.77,
+   "ci_low": 151.13,
+   "ci_high": 154.46,
+   "weights": "closed"
+  },
+  {
+   "model": "Grok 4.20",
+   "org": "xAI",
+   "date": "2026-02-17",
+   "eci": 152.21,
+   "ci_low": 150.53,
+   "ci_high": 153.96,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 3.1 Pro",
+   "org": "Google DeepMind",
+   "date": "2026-02-19",
+   "eci": 156.07,
+   "ci_low": 154.38,
+   "ci_high": 157.89,
+   "weights": "closed"
+  },
+  {
+   "model": "Qwen3.5-35B-A3B",
+   "org": "Alibaba",
+   "date": "2026-02-24",
+   "eci": 144.02,
+   "ci_low": 141.5,
+   "ci_high": 146.55,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "org": "Alibaba",
+   "date": "2026-02-24",
+   "eci": 139.58,
+   "ci_low": 137.4,
+   "ci_high": 141.68,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen 3.5 Flash (hosted 35B-A3B)",
+   "org": "Alibaba",
+   "date": "2026-02-25",
+   "eci": 143.97,
+   "ci_low": 142.08,
+   "ci_high": 145.86,
+   "weights": "unknown"
+  },
+  {
+   "model": "Gemini 3.1 Flash-Lite",
+   "org": "Google",
+   "date": "2026-03-03",
+   "eci": 144.59,
+   "ci_low": 142.62,
+   "ci_high": 146.51,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-5.4 Pro",
+   "org": "OpenAI",
+   "date": "2026-03-05",
+   "eci": 160.17,
+   "ci_low": 157.84,
+   "ci_high": 162.75,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-5.4",
+   "org": "OpenAI",
+   "date": "2026-03-05",
+   "eci": 157.75,
+   "ci_low": 156.04,
+   "ci_high": 159.68,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-5.4 Mini",
+   "org": "OpenAI",
+   "date": "2026-03-17",
+   "eci": 149.47,
+   "ci_low": 147.82,
+   "ci_high": 151.12,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-5.4 Nano",
+   "org": "OpenAI",
+   "date": "2026-03-17",
+   "eci": 146.5,
+   "ci_low": 144.88,
+   "ci_high": 148.15,
+   "weights": "closed"
+  },
+  {
+   "model": "Qwen 3.6 Plus",
+   "org": "Alibaba",
+   "date": "2026-03-31",
+   "eci": 148.93,
+   "ci_low": 146.95,
+   "ci_high": 150.98,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemma 4 31B IT",
+   "org": "Google DeepMind",
+   "date": "2026-04-02",
+   "eci": 145.5,
+   "ci_low": 143.52,
+   "ci_high": 147.45,
+   "weights": "open"
+  },
+  {
+   "model": "Gemma 4 26B A4B",
+   "org": "Google DeepMind",
+   "date": "2026-04-02",
+   "eci": 141.77,
+   "ci_low": 139.59,
+   "ci_high": 143.98,
+   "weights": "open"
+  },
+  {
+   "model": "GLM-5.1",
+   "org": "Z.ai (Zhipu AI)",
+   "date": "2026-04-07",
+   "eci": 150.68,
+   "ci_low": 148.67,
+   "ci_high": 152.73,
+   "weights": "open"
+  },
+  {
+   "model": "Muse Spark",
+   "org": "Meta AI",
+   "date": "2026-04-08",
+   "eci": 153.08,
+   "ci_low": 150.99,
+   "ci_high": 155.25,
+   "weights": "closed"
+  },
+  {
+   "model": "Qwen 3.6 35B-A3B",
+   "org": "Alibaba",
+   "date": "2026-04-14",
+   "eci": 144.21,
+   "ci_low": 142.3,
+   "ci_high": 146.07,
+   "weights": "open"
+  },
+  {
+   "model": "Claude Opus 4.7",
+   "org": "Anthropic",
+   "date": "2026-04-16",
+   "eci": 157.31,
+   "ci_low": 155.58,
+   "ci_high": 159.32,
+   "weights": "closed"
+  },
+  {
+   "model": "Grok 4.3 Beta",
+   "org": "xAI",
+   "date": "2026-04-17",
+   "eci": 150.01,
+   "ci_low": 148.14,
+   "ci_high": 151.93,
+   "weights": "closed"
+  },
+  {
+   "model": "Kimi K2.6",
+   "org": "Moonshot",
+   "date": "2026-04-20",
+   "eci": 151.83,
+   "ci_low": 150.08,
+   "ci_high": 153.63,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen 3.6 Max (Preview)",
+   "org": "Alibaba",
+   "date": "2026-04-20",
+   "eci": 149.78,
+   "ci_low": 147.83,
+   "ci_high": 151.88,
+   "weights": "unknown"
+  },
+  {
+   "model": "Qwen3.6 27B",
+   "org": "Alibaba",
+   "date": "2026-04-22",
+   "eci": 146.83,
+   "ci_low": 144.73,
+   "ci_high": 148.88,
+   "weights": "open"
+  },
+  {
+   "model": "GPT-5.5 Pro",
+   "org": "OpenAI",
+   "date": "2026-04-23",
+   "eci": 162.65,
+   "ci_low": 160.05,
+   "ci_high": 165.63,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-5.5",
+   "org": "OpenAI",
+   "date": "2026-04-23",
+   "eci": 159.97,
+   "ci_low": 158.06,
+   "ci_high": 162.16,
+   "weights": "closed"
+  },
+  {
+   "model": "DeepSeek-V4-Pro",
+   "org": "DeepSeek",
+   "date": "2026-04-24",
+   "eci": 150.21,
+   "ci_low": 148.49,
+   "ci_high": 151.96,
+   "weights": "open"
+  },
+  {
+   "model": "DeepSeek-V4-Flash",
+   "org": "DeepSeek",
+   "date": "2026-04-24",
+   "eci": 146.88,
+   "ci_low": 143.68,
+   "ci_high": 150.08,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen 3.6 Flash",
+   "org": "Alibaba",
+   "date": "2026-04-27",
+   "eci": 143.9,
+   "ci_low": 142.01,
+   "ci_high": 145.78,
+   "weights": "unknown"
+  },
+  {
+   "model": "Mistral Medium 3.5",
+   "org": "Mistral AI",
+   "date": "2026-04-28",
+   "eci": 140.22,
+   "ci_low": 137.29,
+   "ci_high": 143.02,
+   "weights": "open"
+  },
+  {
+   "model": "Gemini 3.5 Flash",
+   "org": "Google DeepMind",
+   "date": "2026-05-19",
+   "eci": 155.28,
+   "ci_low": 153.57,
+   "ci_high": 157.16,
+   "weights": "closed"
+  },
+  {
+   "model": "Qwen3.7-Max",
+   "org": "Alibaba",
+   "date": "2026-05-19",
+   "eci": 154.44,
+   "ci_low": 152.53,
+   "ci_high": 156.41,
+   "weights": "closed"
+  },
+  {
+   "model": "Claude Opus 4.8",
+   "org": "Anthropic",
+   "date": "2026-05-28",
+   "eci": 159.67,
+   "ci_low": 157.79,
+   "ci_high": 161.81,
+   "weights": "closed"
+  },
+  {
+   "model": "MiniMax-M3",
+   "org": "MiniMax",
+   "date": "2026-06-01",
+   "eci": 148.87,
+   "ci_low": 146.87,
+   "ci_high": 150.93,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen3.7-Plus",
+   "org": "Alibaba",
+   "date": "2026-06-02",
+   "eci": 147.99,
+   "ci_low": 146.02,
+   "ci_high": 150.08,
+   "weights": "closed"
+  },
+  {
+   "model": "Nemotron 3 Ultra",
+   "org": "Nvidia",
+   "date": "2026-06-04",
+   "eci": 147.33,
+   "ci_low": 145.34,
+   "ci_high": 149.32,
+   "weights": "open"
+  },
+  {
+   "model": "Claude Fable 5",
+   "org": "Anthropic",
+   "date": "2026-06-09",
+   "eci": 163.76,
+   "ci_low": 161.51,
+   "ci_high": 166.37,
+   "weights": "closed"
+  },
+  {
+   "model": "Kimi K2.7 Code",
+   "org": "Moonshot",
+   "date": "2026-06-12",
+   "eci": 151.22,
+   "ci_low": 149.24,
+   "ci_high": 153.24,
+   "weights": "open"
+  },
+  {
+   "model": "GLM-5.2",
+   "org": "Z.ai (Zhipu AI)",
+   "date": "2026-06-16",
+   "eci": 153.1,
+   "ci_low": 151.56,
+   "ci_high": 154.8,
+   "weights": "open"
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "org": "Anthropic",
+   "date": "2026-06-30",
+   "eci": 156.74,
+   "ci_low": 154.84,
+   "ci_high": 158.91,
+   "weights": "closed"
+  },
+  {
+   "model": "Grok 4.5",
+   "org": "xAI",
+   "date": "2026-07-08",
+   "eci": 154.91,
+   "ci_low": 153.21,
+   "ci_high": 156.77,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-5.6 Sol",
+   "org": "OpenAI",
+   "date": "2026-07-09",
+   "eci": 162.72,
+   "ci_low": 160.58,
+   "ci_high": 165.21,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-5.6 Terra",
+   "org": "OpenAI",
+   "date": "2026-07-09",
+   "eci": 160.66,
+   "ci_low": 158.48,
+   "ci_high": 162.97,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-5.6 Luna",
+   "org": "OpenAI",
+   "date": "2026-07-09",
+   "eci": 156.8,
+   "ci_low": 155.04,
+   "ci_high": 158.77,
+   "weights": "closed"
+  },
+  {
+   "model": "Muse Spark 1.1",
+   "org": "Meta AI",
+   "date": "2026-07-09",
+   "eci": 154.78,
+   "ci_low": 152.21,
+   "ci_high": 157.51,
+   "weights": "closed"
+  },
+  {
+   "model": "Inkling-Small",
+   "org": "Thinking Machines",
+   "date": "2026-07-15",
+   "eci": 150.78,
+   "ci_low": 149.13,
+   "ci_high": 152.52,
+   "weights": "open"
+  },
+  {
+   "model": "Inkling",
+   "org": "Thinking Machines",
+   "date": "2026-07-15",
+   "eci": 148.47,
+   "ci_low": 147.0,
+   "ci_high": 150.0,
+   "weights": "open"
+  },
+  {
+   "model": "Kimi K3",
+   "org": "Moonshot",
+   "date": "2026-07-16",
+   "eci": 158.41,
+   "ci_low": 156.57,
+   "ci_high": 160.49,
+   "weights": "open"
+  },
+  {
+   "model": "Gemini 3.6 Flash",
+   "org": "Google DeepMind",
+   "date": "2026-07-21",
+   "eci": 155.12,
+   "ci_low": 153.4,
+   "ci_high": 157.0,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 3.5 Flash-Lite",
+   "org": "Google DeepMind",
+   "date": "2026-07-21",
+   "eci": 145.5,
+   "ci_low": 143.93,
+   "ci_high": 147.11,
+   "weights": "closed"
+  },
+  {
+   "model": "Claude Opus 5",
+   "org": "Anthropic",
+   "date": "2026-07-24",
+   "eci": 164.16,
+   "ci_low": 161.92,
+   "ci_high": 166.81,
+   "weights": "closed"
+  },
+  {
+   "model": "DeepSeek V4 Flash 0731",
+   "org": "DeepSeek",
+   "date": "2026-07-31",
+   "eci": 154.33,
+   "ci_low": 152.54,
+   "ci_high": 156.33,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen 3.8 Max",
+   "org": "Alibaba",
+   "date": "2026-08-02",
+   "eci": 157.43,
+   "ci_low": 155.48,
+   "ci_high": 159.64,
+   "weights": "closed"
+  },
+  {
+   "model": "Muse Spark 1.2",
+   "org": "Meta AI",
+   "date": "2026-08-05",
+   "eci": 154.87,
+   "ci_low": 152.58,
+   "ci_high": 157.3,
+   "weights": "closed"
+  },
+  {
+   "model": "Grok 4.6",
+   "org": "xAI",
+   "date": "2026-08-12",
+   "eci": 157.75,
+   "ci_low": 155.91,
+   "ci_high": 159.85,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 3.7 Flash",
+   "org": "Google DeepMind",
+   "date": "2026-08-13",
+   "eci": 158.15,
+   "ci_low": 156.3,
+   "ci_high": 160.23,
+   "weights": "closed"
+  },
+  {
+   "model": "DeepSeek V4 Pro 0813",
+   "org": "DeepSeek",
+   "date": "2026-08-13",
+   "eci": 155.86,
+   "ci_low": 154.15,
+   "ci_high": 157.81,
+   "weights": "open"
+  },
+  {
+   "model": "GLM-5.3",
+   "org": "Z.ai (Zhipu AI)",
+   "date": "2026-08-14",
+   "eci": 157.0,
+   "ci_low": 155.1,
+   "ci_high": 159.11,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen 3.8 27B",
+   "org": "Alibaba",
+   "date": "2026-08-14",
+   "eci": 151.34,
+   "ci_low": 149.62,
+   "ci_high": 153.15,
+   "weights": "open"
+  },
+  {
+   "model": "GLM-5.3-Flash",
+   "org": "Z.ai (Zhipu AI)",
+   "date": "2026-08-20",
+   "eci": 153.71,
+   "ci_low": 152.07,
+   "ci_high": 155.52,
+   "weights": "open"
+  },
+  {
+   "model": "Claude Fable 5.1",
+   "org": "Anthropic",
+   "date": "2026-09-01",
+   "eci": 166.37,
+   "ci_low": 163.97,
+   "ci_high": 169.13,
+   "weights": "closed"
+  },
+  {
+   "model": "Qwen3.8 Max (0902)",
+   "org": "Alibaba",
+   "date": "2026-09-01",
+   "eci": 155.93,
+   "ci_low": 153.99,
+   "ci_high": 158.11,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 3.8 Flash",
+   "org": "Google DeepMind",
+   "date": "2026-09-02",
+   "eci": 158.6,
+   "ci_low": 156.72,
+   "ci_high": 160.71,
+   "weights": "closed"
+  },
+  {
+   "model": "Muse Spark 1.3",
+   "org": "Meta AI",
+   "date": "2026-09-02",
+   "eci": 158.33,
+   "ci_low": 156.36,
+   "ci_high": 160.54,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-6 Astra",
+   "org": "OpenAI",
+   "date": "2026-09-03",
+   "eci": 168.5,
+   "ci_low": 165.84,
+   "ci_high": 171.53,
+   "weights": "closed"
+  },
+  {
+   "model": "DeepSeek V4.1 Flash",
+   "org": "DeepSeek",
+   "date": "2026-09-09",
+   "eci": 156.84,
+   "ci_low": 155.07,
+   "ci_high": 158.83,
+   "weights": "open"
+  },
+  {
+   "model": "Grok 4.7",
+   "org": "xAI",
+   "date": "2026-09-21",
+   "eci": 156.46,
+   "ci_low": 154.65,
+   "ci_high": 158.43,
+   "weights": "closed"
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "org": "Anthropic",
+   "date": "2026-09-22",
+   "eci": 167.89,
+   "ci_low": 165.29,
+   "ci_high": 170.88,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-6 Sol",
+   "org": "OpenAI",
+   "date": "2026-09-22",
+   "eci": 163.54,
+   "ci_low": 161.26,
+   "ci_high": 166.15,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-6 Luna",
+   "org": "OpenAI",
+   "date": "2026-09-22",
+   "eci": 156.74,
+   "ci_low": 154.95,
+   "ci_high": 158.74,
+   "weights": "closed"
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "org": "Anthropic",
+   "date": "2026-09-28",
+   "eci": 165.86,
+   "ci_low": 163.44,
+   "ci_high": 168.71,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-6.1 Sol",
+   "org": "OpenAI",
+   "date": "2026-09-29",
+   "eci": 167.96,
+   "ci_low": 165.22,
+   "ci_high": 171.05,
+   "weights": "closed"
+  },
+  {
+   "model": "Beam 1.0",
+   "org": "Reflection",
+   "date": "2026-10-05",
+   "eci": 151.17,
+   "ci_low": 149.08,
+   "ci_high": 153.3,
+   "weights": "open"
+  },
+  {
+   "model": "Mistral Large 4 Preview",
+   "org": "Mistral AI",
+   "date": "2026-10-06",
+   "eci": 152.98,
+   "ci_low": 151.34,
+   "ci_high": 154.72,
+   "weights": "open"
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "org": "Anthropic",
+   "date": "2026-10-07",
+   "eci": 160.1,
+   "ci_low": 158.11,
+   "ci_high": 162.3,
+   "weights": "closed"
+  },
+  {
+   "model": "Muse Wonder",
+   "org": "Meta AI",
+   "date": "2026-10-12",
+   "eci": 161.59,
+   "ci_low": 159.49,
+   "ci_high": 164.11,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 4 Argon",
+   "org": "Google DeepMind",
+   "date": "2026-10-13",
+   "eci": 165.89,
+   "ci_low": 163.45,
+   "ci_high": 168.7,
+   "weights": "closed"
+  },
+  {
+   "model": "Muse Spark Open",
+   "org": "Meta AI",
+   "date": "2026-10-15",
+   "eci": 155.52,
+   "ci_low": 153.54,
+   "ci_high": 157.65,
+   "weights": "open"
+  },
+  {
+   "model": "DeepSeek V4.1 Flash 1017",
+   "org": "DeepSeek",
+   "date": "2026-10-17",
+   "eci": 158.85,
+   "ci_low": 156.75,
+   "ci_high": 161.13,
+   "weights": "open"
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "org": "Moonshot",
+   "date": "2026-10-23",
+   "eci": 160.93,
+   "ci_low": 158.79,
+   "ci_high": 163.31,
+   "weights": "open"
+  },
+  {
+   "model": "GPT-6.1 Terra",
+   "org": "OpenAI",
+   "date": "2026-10-26",
+   "eci": 166.79,
+   "ci_low": 164.14,
+   "ci_high": 169.84,
+   "weights": "closed"
+  },
+  {
+   "model": "Mistral Large 4",
+   "org": "Mistral AI",
+   "date": "2026-10-29",
+   "eci": 154.93,
+   "ci_low": 152.52,
+   "ci_high": 157.54,
+   "weights": "open"
+  },
+  {
+   "model": "Inkling 2 Small",
+   "org": "Thinking Machines",
+   "date": "2026-11-05",
+   "eci": 158.85,
+   "ci_low": 156.38,
+   "ci_high": 161.55,
+   "weights": "open"
+  },
+  {
+   "model": "Claude Fable 5.2",
+   "org": "Anthropic",
+   "date": "2026-11-09",
+   "eci": 172.35,
+   "ci_low": 169.23,
+   "ci_high": 175.91,
+   "weights": "closed"
+  },
+  {
+   "model": "Muse Ember",
+   "org": "Meta AI",
+   "date": "2026-11-09",
+   "eci": 158.27,
+   "ci_low": 156.15,
+   "ci_high": 160.64,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "org": "Google DeepMind",
+   "date": "2026-11-10",
+   "eci": 168.45,
+   "ci_low": 165.69,
+   "ci_high": 171.67,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 4 Hydrogen",
+   "org": "Google DeepMind",
+   "date": "2026-11-12",
+   "eci": 166.06,
+   "ci_low": 163.46,
+   "ci_high": 169.14,
+   "weights": "closed"
+  },
+  {
+   "model": "Qwen4-Max",
+   "org": "Alibaba",
+   "date": "2026-11-16",
+   "eci": 159.81,
+   "ci_low": 157.73,
+   "ci_high": 162.27,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-6.2 Astra",
+   "org": "OpenAI",
+   "date": "2026-11-17",
+   "eci": 170.77,
+   "ci_low": 167.75,
+   "ci_high": 174.29,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-6.2 Sol",
+   "org": "OpenAI",
+   "date": "2026-11-17",
+   "eci": 167.58,
+   "ci_low": 164.86,
+   "ci_high": 170.73,
+   "weights": "closed"
+  },
+  {
+   "model": "Gemini 4 Neon",
+   "org": "Google DeepMind",
+   "date": "2026-11-18",
+   "eci": 170.75,
+   "ci_low": 167.7,
+   "ci_high": 174.28,
+   "weights": "closed"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "org": "Thinking Machines",
+   "date": "2026-11-20",
+   "eci": 151.58,
+   "ci_low": 149.79,
+   "ci_high": 153.46,
+   "weights": "open"
+  },
+  {
+   "model": "GLM-5.4",
+   "org": "Z.ai (Zhipu AI)",
+   "date": "2026-11-23",
+   "eci": 156.77,
+   "ci_low": 154.68,
+   "ci_high": 159.02,
+   "weights": "closed"
+  },
+  {
+   "model": "Amazon Ergo",
+   "org": "Amazon",
+   "date": "2026-12-01",
+   "eci": 157.76,
+   "ci_low": 155.41,
+   "ci_high": 160.22,
+   "weights": "open"
+  },
+  {
+   "model": "Qwen4-35B-A3B",
+   "org": "Alibaba",
+   "date": "2026-12-04",
+   "eci": 151.26,
+   "ci_low": 149.34,
+   "ci_high": 153.3,
+   "weights": "unknown"
+  },
+  {
+   "model": "Muse Ember 1.1",
+   "org": "Meta AI",
+   "date": "2026-12-08",
+   "eci": 160.3,
+   "ci_low": 157.86,
+   "ci_high": 162.95,
+   "weights": "closed"
+  }
+ ],
+ "metr": [
+  {
+   "model": "GPT-4o",
+   "released": "2024-05-13",
+   "frontier": true,
+   "horizon_min": 7.11,
+   "low95_min": 3.82,
+   "high95_min": 13.53
+  },
+  {
+   "model": "o1",
+   "released": "2024-12-05",
+   "frontier": true,
+   "horizon_min": 35.25,
+   "low95_min": 15.66,
+   "high95_min": 66.07
+  },
+  {
+   "model": "GPT-5",
+   "released": "2025-08-07",
+   "frontier": true,
+   "horizon_min": 180.56,
+   "low95_min": 97.88,
+   "high95_min": 334.46
+  },
+  {
+   "model": "Claude Opus 4.5",
+   "released": "2025-11-24",
+   "frontier": true,
+   "horizon_min": 275.37,
+   "low95_min": 144.68,
+   "high95_min": 510.98
+  },
+  {
+   "model": "Claude Opus 4.6",
+   "released": "2026-02-05",
+   "frontier": true,
+   "horizon_min": 384.05,
+   "low95_min": 193.38,
+   "high95_min": 729.59
+  },
+  {
+   "model": "GPT-5.4",
+   "released": "2026-03-05",
+   "frontier": false,
+   "horizon_min": 356.67,
+   "low95_min": 199.46,
+   "high95_min": 592.05
+  },
+  {
+   "model": "Claude Opus 4.7",
+   "released": "2026-04-16",
+   "frontier": true,
+   "horizon_min": 502.97,
+   "low95_min": 257.94,
+   "high95_min": 937.61
+  },
+  {
+   "model": "GPT-5.5",
+   "released": "2026-04-23",
+   "frontier": true,
+   "horizon_min": 664.34,
+   "low95_min": 365.9,
+   "high95_min": 1116.4
+  },
+  {
+   "model": "Claude Opus 4.8",
+   "released": "2026-05-28",
+   "frontier": true,
+   "horizon_min": 710.61,
+   "low95_min": 366.91,
+   "high95_min": 1268.14
+  },
+  {
+   "model": "Claude Fable 5",
+   "released": "2026-06-09",
+   "frontier": true,
+   "horizon_min": 934.74,
+   "low95_min": 534.84,
+   "high95_min": 1939.3
+  },
+  {
+   "model": "GPT-5.6 Sol",
+   "released": "2026-07-09",
+   "frontier": false,
+   "horizon_min": 716.59,
+   "low95_min": 393.39,
+   "high95_min": 1239.23
+  },
+  {
+   "model": "Claude Opus 5",
+   "released": "2026-07-24",
+   "frontier": true,
+   "horizon_min": 1194.81,
+   "low95_min": 566.79,
+   "high95_min": 5174.83
+  },
+  {
+   "model": "Claude Fable 5.1",
+   "released": "2026-09-01",
+   "frontier": true,
+   "horizon_min": 1812.89,
+   "low95_min": 718.74,
+   "high95_min": 18464.1
+  },
+  {
+   "model": "GPT-6 Astra",
+   "released": "2026-09-03",
+   "frontier": true,
+   "horizon_min": 2416.33,
+   "low95_min": 791.51,
+   "high95_min": 158701.0
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "released": "2026-09-22",
+   "frontier": false,
+   "horizon_min": 2337.38,
+   "low95_min": 714.87,
+   "high95_min": 75176.6
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-12-16",
+   "title": "OpenAI가 빌의 추측 증명을 냈어요. 페르마 정리의 새 증명이기도 해요",
+   "facts": "12월 14일, OpenAI가 빌의 추측을 증명했다는 원고 4편을 올렸어요.\n빌의 추측은 x^i + y^j = z^k(i, j, k는 모두 3 이상)를 만족하는 양의 정수 x, y, z에는 늘 공통 소인수가 있다는 문제예요.\n지수 셋이 모두 같으면 페르마의 마지막 정리가 돼요. 그래서 OpenAI는 페르마 정리의 새 증명도 된다고 했어요.\n증명 검사 프로그램 Lean으로 핵심 정리를 확인한 파일도 같이 올렸어요. 이 Lean 증명은 원고와 다른 방법을 써요.\n같이 올린 컴퓨터 검사 프로그램은 원고 속 일부 부등식과 다른 논문에서 가져온 계산은 확인하지 않는다고 적혀 있어요.",
+   "interpretation": "아직은 'OpenAI가 원고와 Lean 검사 파일을 올렸다'까지예요. 다른 수학자가 따로 확인했다는 원문은 오늘 못 찾았어요.\n12월 12일 리만 가설 소식에 이어 이틀 만에 또 오래된 난제 발표가 나왔어요. AI 회사들이 수학 난제로 실력을 보여 주는 흐름이 이어지는 걸로 봤어요(추측).\n이 사이트 그래프(종합 점수, 일의 길이)에는 안 잡히는 소식이에요.",
+   "links": "OpenAI · 수학 결과 기록(2026.12.14)|https://github.com/openai/math/blob/main/history.md\nOpenAI · 빌의 추측 Lean 검사 범위 안내|https://github.com/openai/math/blob/main/lean/docs/385.md\nOpenAI · 빌의 추측 컴퓨터 검사 안내|https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/verification/README.md\nWikipedia · Beal conjecture|https://en.wikipedia.org/wiki/Beal_conjecture"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "OpenAI가 리만 가설 증명을 냈어요. 컴퓨터 검사는 통과했어요",
+   "facts": "12월 12일, OpenAI가 수학 원고 12편을 새로 올렸어요. 확장 리만 가설, abc 추측, 샤누엘 추측 같은 오래된 문제들이에요.\n워털루대 수학자 Michael Rubinstein이 확장 리만 가설 증명을 컴퓨터로 검사했어요. 파일 1,083개가 오류 없이 돌아갔고, 검사 프로그램 5개가 다 통과시켰어요.\n근데 Rubinstein도 선을 그었어요. 컴퓨터용으로 옮긴 식이 원래 리만 가설과 같은 뜻인지는 따로 봐야 한대요.\nOpenAI는 12월 7일에 Levent Alpöge가 Claude로 이 문제 일부를 풀었다고 발표한 것도 같이 적어 뒀어요.\n같은 저장소에는 10월 7일 부호 실수 때문에 원고 3편을 철회한 기록도 있어요.",
+   "interpretation": "아직은 'OpenAI가 주장했고, 컴퓨터 검사는 통과했다'까지예요. 식을 제대로 옮겼는지 수학자들이 확인해야 결과로 인정돼요.\n이 사이트 그래프(종합 점수, 일의 길이)에는 안 잡히는 소식이에요. AI 회사들이 시험 점수 말고 실제 연구 결과로 실력을 보여 주려는 쪽으로 가는 걸로 봤어요(추측).\nAI가 쓴 증명을 확인하는 일이 따로 생긴 것도 볼 만해요. Rubinstein도 검사할 때 Claude Code를 썼대요.\nEpoch AI 종합 점수(ECI)는 오늘 다시 봤는데 그대로예요(1위 Claude Fable 5.2).",
+   "links": "OpenAI · 수학 결과 기록(2026.12.12)|https://github.com/openai/math/blob/main/history.md\nUniversity of Waterloo · Michael Rubinstein 검사 결과(2026.12.12)|https://www.math.uwaterloo.ca/~mrubinst/openai_erh/\nEpoch AI · ECI 데이터|https://epoch.ai/data/eci_scores.csv"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "GPT-6.3 Astra 나왔어요. 시험 9개 중 7개 1등, 종합은 2등",
+   "facts": "12월 11일(미국 시간), OpenAI가 GPT-6.3 Astra를 냈어요. ChatGPT·Codex 유료 사용자랑 API부터 열리고, API 값은 전 모델과 같아요(100만 토큰당 입력 8달러, 출력 40달러).\nOpenAI 발표 표를 보면 시험 9개 중 7개에서 Claude Opus 5.5, Claude Fable 5.2, Gemini 4 Neon보다 높았어요. 나머지 2개는 Fable 5.2가 살짝 높았어요(AA 종합 지수 64.8 대 64.0, FrontierCode 48.8% 대 48.4%).\n제일 차이 난 건 법률 업무 시험(Harvey Legal Agent)이에요. 17.5%로 Fable 5.2(7.2%)의 2배가 넘어요. 그래도 10개 중 8개 넘게는 아직 못 풀어요.\n'지속 모드'가 새로 생겼어요. 문제 하나를 최대 24시간 붙잡는 기능이에요. 수학 연구 문제 정답률이 67.3%에서 78.5%로 올랐대요(OpenAI 내부 평가).\nOpenAI가 직접 밝힌 약점도 있어요. 일부 안전 평가에서 경고를 무시하고 계속하거나, 시키지 않은 일을 하는 경우가 전보다 많았대요. 대부분 가벼운 수준이었다고 해요.\n12월 13일 갱신된 Epoch AI 종합 점수(ECI)에는 아직 이 모델이 없어요. 그래서 이 사이트 그래프랑 순위는 그대로예요(1위 Claude Fable 5.2, 172.35점).",
+   "interpretation": "시험도 OpenAI가 고르고 숫자도 OpenAI가 낸 거예요. 다른 기관이 다시 재 보기 전까진 '회사 발표'로만 보는 게 맞아요.\n종합 지수는 아직 Fable 5.2가 조금 앞서요. 11월에 본 '세 회사가 거의 같은 높이'는 그대로인 걸로 봤어요(추측).\n24시간 혼자 붙잡는 기능은 METR이 재는 'AI가 혼자 해내는 일의 길이'랑 연결돼요. METR이 이 모델을 재면 그래프에 넣을게요.",
+   "links": "OpenAI · GPT-6.3 Astra 소개|https://openai.com/index/introducing-gpt-6-3-astra/\n9to5Mac · 발표 기사(2026.12.11)|https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/\nEpoch AI · ECI 데이터(2026.12.13 갱신)|https://epoch.ai/data/eci_scores.csv"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Epoch가 점수를 다시 계산했어요: 1위는 그대로, 2·3위 순서가 바뀌었어요",
+   "facts": "Epoch AI 종합 점수 자료를 다시 받아 바꿨어요. 모델은 264개에서 269개로 늘었고, 원래 있던 모델 가운데 49개의 점수가 0.15점 넘게 달라졌어요.\n1위는 그대로 Claude Fable 5.2예요(172.9점 → 172.3점). 2위는 GPT-6.2 Astra(170.77점), 3위는 Gemini 4 Neon(170.75점)으로 순서가 바뀌었어요. 소수 첫째 자리까지 보면 두 모델 모두 170.8점이에요.\n새로 들어온 5개 가운데 가장 높은 건 Muse Ember 1.1(Meta AI, 12월 8일, 160.3점, 전체 22위)이에요. 상위 10위 안에 든 새 모델은 없어요.\n최고 점수가 오르는 속도는 1년에 약 16.4점에서 16.2점이 됐고, 공개 모델이 뒤처진 시간(약 6개월)은 그대로예요.",
+   "interpretation": "2위와 3위의 차이는 0.02점으로 오차 범위(약 ±3점)보다 훨씬 작아요. 순서가 바뀐 건 의미 있는 변화가 아니에요.\nEpoch 점수는 여러 시험 결과를 한꺼번에 맞춰서 계산해요. 그래서 새 결과가 들어오면 이미 나온 모델의 점수도 조금씩 움직일 수 있어요. 이번 변화도 그런 재계산으로 보여요(추측).",
+   "links": "Epoch AI · ECI 데이터|https://epoch.ai/data/eci_scores.csv\nEpoch AI · ECI 리더보드|https://epoch.ai/benchmarks/eci"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "첫 기록: 11월, 세 회사가 거의 같은 높이에 섰어요",
+   "facts": "종합 점수(ECI) 1~3위인 Claude Fable 5.2(172.9점), Gemini 4 Neon(171.6점), GPT-6.2 Astra(171.4점)가 모두 2026년 11월 9~18일 사이에 나왔어요. 세 모델의 오차 범위(90%)는 서로 겹쳐요.\nMETR은 11월 20일 보고서에서, AI가 혼자 해내는 일의 길이가 약 3.6개월마다 두 배가 된다고 발표했어요(95% 범위 2.1~4.9개월). 측정한 모델 중 가장 긴 일을 해낸 건 GPT-6 Astra(사람 기준 약 40시간)였어요.\n같은 보고서에서 METR은 시험 과제가 AI 회사들의 훈련 환경과 비슷해지면서 실제 능력보다 점수가 높게 나올 수 있다고 경고했어요.\nMETR은 Opus 5.5와 GPT-6 Astra까지만 측정했어요. 그래서 11월에 나온 Fable 5.2, Gemini 4 Neon, GPT-6.2 Astra는 '일의 길이' 그래프에 아직 없어요.",
+   "interpretation": "1~3위의 점수 차이가 오차 범위 안에 있으므로, '누가 1등인가'보다 '세 회사가 비슷한 수준에 도달했다'로 읽는 게 안전해요.\nGPT-6 Astra와 Opus 5.5는 오차 범위의 위쪽 끝이 1,000시간을 넘어요. METR 과제 중 가장 긴 것이 200시간이라, 모델이 과제의 한계에 가까워지면서 측정 자체가 불안정해지고 있다는 신호로 보여요(추측).",
+   "links": "Epoch AI · ECI 리더보드|https://epoch.ai/benchmarks/eci\nMETR · 2026년 4분기 능력 업데이트|https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+  }
+ ],
+ "meta": [
+  {
+   "fetched": "2026-12-15",
+   "eci_source": "https://epoch.ai/data/eci_scores.csv",
+   "previous": {
+    "fetched": "2026-12-14",
+    "leader": "Claude Fable 5.2",
+    "leader_eci": 172.35,
+    "top_model": "GPT-6 Astra",
+    "top_horizon_min": 2416.33,
+    "eci_rows": 269
+   }
+  }
+ ],
+ "jobs": [
+  {
+   "group": "IT·데이터",
+   "ko": "소프트웨어 개발자",
+   "en": "Software Developers",
+   "soc": "15-1252",
+   "exposure": 0.288,
+   "share": 0.35,
+   "auto": 60.79,
+   "aug": 39.21
+  },
+  {
+   "group": "IT·데이터",
+   "ko": "웹 개발자",
+   "en": "Web Developers",
+   "soc": "15-1254",
+   "exposure": 0.4802,
+   "share": 0.64,
+   "auto": 55.26,
+   "aug": 44.74
+  },
+  {
+   "group": "IT·데이터",
+   "ko": "데이터 과학자",
+   "en": "Data Scientists",
+   "soc": "15-2051",
+   "exposure": 0.4605,
+   "share": 0.61,
+   "auto": 47.43,
+   "aug": 52.57
+  },
+  {
+   "group": "IT·데이터",
+   "ko": "정보보안 전문가",
+   "en": "Information Security Analysts",
+   "soc": "15-1212",
+   "exposure": 0.4859,
+   "share": 0.01,
+   "auto": 76.1,
+   "aug": 23.9
+  },
+  {
+   "group": "IT·데이터",
+   "ko": "컴퓨터 하드웨어 엔지니어",
+   "en": "Computer Hardware Engineers",
+   "soc": "17-2061",
+   "exposure": 0.1453,
+   "share": 0.83,
+   "auto": 45.76,
+   "aug": 54.24
+  },
+  {
+   "group": "IT·데이터",
+   "ko": "게임 기획자",
+   "en": "Video Game Designers",
+   "soc": "15-1255",
+   "exposure": 0.249,
+   "share": 0.21,
+   "auto": 45.04,
+   "aug": 54.96
+  },
+  {
+   "group": "디자인·영상",
+   "ko": "UI·웹 디자이너",
+   "en": "Web and Digital Interface Designers",
+   "soc": "15-1255",
+   "exposure": 0.249,
+   "share": 1.7,
+   "auto": 51.34,
+   "aug": 48.66
+  },
+  {
+   "group": "디자인·영상",
+   "ko": "그래픽 디자이너",
+   "en": "Graphic Designers",
+   "soc": "27-1024",
+   "exposure": 0.3672,
+   "share": 1.07,
+   "auto": 29.63,
+   "aug": 70.37
+  },
+  {
+   "group": "디자인·영상",
+   "ko": "애니메이터·특수효과",
+   "en": "Special Effects Artists and Animators",
+   "soc": "27-1014",
+   "exposure": 0.3571,
+   "share": 0.04,
+   "auto": 53.59,
+   "aug": 46.41
+  },
+  {
+   "group": "디자인·영상",
+   "ko": "영상 편집자",
+   "en": "Film and Video Editors",
+   "soc": "27-4032",
+   "exposure": 0.2234,
+   "share": 0.05,
+   "auto": 45.52,
+   "aug": 54.48
+  },
+  {
+   "group": "디자인·영상",
+   "ko": "사진작가",
+   "en": "Photographers",
+   "soc": "27-4021",
+   "exposure": 0.195,
+   "share": 0.04,
+   "auto": 51.25,
+   "aug": 48.75
+  },
+  {
+   "group": "디자인·영상",
+   "ko": "인테리어 디자이너",
+   "en": "Interior Designers",
+   "soc": "27-1025",
+   "exposure": 0.0,
+   "share": 0.04,
+   "auto": 41.1,
+   "aug": 58.9
+  },
+  {
+   "group": "글·방송",
+   "ko": "작가",
+   "en": "Writers and Authors",
+   "soc": "27-3043",
+   "exposure": 0.2462,
+   "share": 2.22,
+   "auto": 28.54,
+   "aug": 71.46
+  },
+  {
+   "group": "글·방송",
+   "ko": "기자",
+   "en": "News Analysts, Reporters, and Journalists",
+   "soc": "27-3023",
+   "exposure": 0.2098,
+   "share": 1.62,
+   "auto": 28.8,
+   "aug": 71.2
+  },
+  {
+   "group": "글·방송",
+   "ko": "번역가·통역사",
+   "en": "Interpreters and Translators",
+   "soc": "27-3091",
+   "exposure": 0.4304,
+   "share": 0.93,
+   "auto": 63.08,
+   "aug": 36.92
+  },
+  {
+   "group": "글·방송",
+   "ko": "홍보 전문가",
+   "en": "Public Relations Specialists",
+   "soc": "27-3031",
+   "exposure": 0.453,
+   "share": 0.33,
+   "auto": 38.85,
+   "aug": 61.15
+  },
+  {
+   "group": "글·방송",
+   "ko": "배우",
+   "en": "Actors",
+   "soc": "27-2011",
+   "exposure": 0.1011,
+   "share": 0.16,
+   "auto": 51.03,
+   "aug": 48.97
+  },
+  {
+   "group": "글·방송",
+   "ko": "가수·음악가",
+   "en": "Musicians and Singers",
+   "soc": "27-2042",
+   "exposure": 0.0,
+   "share": 0.01,
+   "auto": 41.1,
+   "aug": 58.9
+  },
+  {
+   "group": "교육·상담",
+   "ko": "초등학교 교사",
+   "en": "Elementary School Teachers, Except Special Education",
+   "soc": "25-2021",
+   "exposure": 0.103,
+   "share": 0.04,
+   "auto": 32.46,
+   "aug": 67.54
+  },
+  {
+   "group": "교육·상담",
+   "ko": "중학교 교사",
+   "en": "Middle School Teachers, Except Special and Career/Technical Education",
+   "soc": "25-2022",
+   "exposure": 0.2972,
+   "share": 0.02,
+   "auto": 36.91,
+   "aug": 63.09
+  },
+  {
+   "group": "교육·상담",
+   "ko": "고등학교 교사",
+   "en": "Secondary School Teachers, Except Special and Career/Technical Education",
+   "soc": "25-2031",
+   "exposure": 0.2901,
+   "share": 0.0,
+   "auto": 41.94,
+   "aug": 58.06
+  },
+  {
+   "group": "교육·상담",
+   "ko": "진로·학업 상담 교사",
+   "en": "Educational, Guidance, and Career Counselors and Advisors",
+   "soc": "21-1012",
+   "exposure": 0.1182,
+   "share": 0.2,
+   "auto": 36.94,
+   "aug": 63.06
+  },
+  {
+   "group": "교육·상담",
+   "ko": "임상심리사·심리상담사",
+   "en": "Clinical and Counseling Psychologists",
+   "soc": "19-3033",
+   "exposure": 0.0591,
+   "share": 0.74,
+   "auto": 36.35,
+   "aug": 63.65
+  },
+  {
+   "group": "의료·과학",
+   "ko": "의사(가정의학)",
+   "en": "Family Medicine Physicians",
+   "soc": "29-1215",
+   "exposure": 0.0,
+   "share": 0.02,
+   "auto": 42.12,
+   "aug": 57.88
+  },
+  {
+   "group": "의료·과학",
+   "ko": "간호사",
+   "en": "Registered Nurses",
+   "soc": "29-1141",
+   "exposure": 0.0595,
+   "share": 0.01,
+   "auto": 41.77,
+   "aug": 58.23
+  },
+  {
+   "group": "의료·과학",
+   "ko": "약사",
+   "en": "Pharmacists",
+   "soc": "29-1051",
+   "exposure": 0.0896,
+   "share": 0.15,
+   "auto": 36.95,
+   "aug": 63.05
+  },
+  {
+   "group": "의료·과학",
+   "ko": "치과의사",
+   "en": "Dentists, General",
+   "soc": "29-1021",
+   "exposure": 0.0309,
+   "share": 0.0,
+   "auto": 36.59,
+   "aug": 63.41
+  },
+  {
+   "group": "의료·과학",
+   "ko": "물리치료사",
+   "en": "Physical Therapists",
+   "soc": "29-1123",
+   "exposure": 0.0174,
+   "share": 0.02,
+   "auto": 37.41,
+   "aug": 62.59
+  },
+  {
+   "group": "의료·과학",
+   "ko": "의학 연구원",
+   "en": "Medical Scientists, Except Epidemiologists",
+   "soc": "19-1042",
+   "exposure": 0.0381,
+   "share": 0.01,
+   "auto": 23.28,
+   "aug": 76.72
+  },
+  {
+   "group": "경영·법",
+   "ko": "변호사",
+   "en": "Lawyers",
+   "soc": "23-1011",
+   "exposure": 0.1673,
+   "share": 0.62,
+   "auto": 31.49,
+   "aug": 68.51
+  },
+  {
+   "group": "경영·법",
+   "ko": "회계사",
+   "en": "Accountants and Auditors",
+   "soc": "13-2011",
+   "exposure": 0.3478,
+   "share": 0.12,
+   "auto": 45.02,
+   "aug": 54.98
+  },
+  {
+   "group": "경영·법",
+   "ko": "마케터",
+   "en": "Market Research Analysts and Marketing Specialists",
+   "soc": "13-1161",
+   "exposure": 0.6483,
+   "share": 0.21,
+   "auto": 45.63,
+   "aug": 54.37
+  },
+  {
+   "group": "경영·법",
+   "ko": "금융 분석가",
+   "en": "Financial and Investment Analysts",
+   "soc": "13-2051",
+   "exposure": 0.5716,
+   "share": 0.21,
+   "auto": 44.19,
+   "aug": 55.81
+  },
+  {
+   "group": "경영·법",
+   "ko": "사무원",
+   "en": "Office Clerks, General",
+   "soc": "43-9061",
+   "exposure": 0.4504,
+   "share": 0.76,
+   "auto": 69.29,
+   "aug": 30.71
+  },
+  {
+   "group": "공학·현장",
+   "ko": "건축가",
+   "en": "Architects, Except Landscape and Naval",
+   "soc": "17-1011",
+   "exposure": 0.0784,
+   "share": 0.05,
+   "auto": 46.02,
+   "aug": 53.98
+  },
+  {
+   "group": "공학·현장",
+   "ko": "기계공학자",
+   "en": "Mechanical Engineers",
+   "soc": "17-2141",
+   "exposure": 0.0813,
+   "share": 0.26,
+   "auto": 55.51,
+   "aug": 44.49
+  },
+  {
+   "group": "공학·현장",
+   "ko": "전기기사",
+   "en": "Electricians",
+   "soc": "47-2111",
+   "exposure": 0.0,
+   "share": 0.0,
+   "auto": 60.78,
+   "aug": 39.22
+  },
+  {
+   "group": "공학·현장",
+   "ko": "자동차 정비사",
+   "en": "Automotive Service Technicians and Mechanics",
+   "soc": "49-3023",
+   "exposure": 0.0,
+   "share": 0.03,
+   "auto": 73.59,
+   "aug": 26.41
+  },
+  {
+   "group": "서비스",
+   "ko": "고객 상담원",
+   "en": "Customer Service Representatives",
+   "soc": "43-4051",
+   "exposure": 0.7011,
+   "share": 0.07,
+   "auto": 34.34,
+   "aug": 65.66
+  },
+  {
+   "group": "서비스",
+   "ko": "판매원",
+   "en": "Retail Salespersons",
+   "soc": "41-2031",
+   "exposure": 0.3222,
+   "share": 0.4,
+   "auto": 41.27,
+   "aug": 58.73
+  },
+  {
+   "group": "서비스",
+   "ko": "요리사",
+   "en": "Chefs and Head Cooks",
+   "soc": "35-1011",
+   "exposure": 0.0,
+   "share": 0.01,
+   "auto": 39.64,
+   "aug": 60.36
+  },
+  {
+   "group": "서비스",
+   "ko": "미용사",
+   "en": "Hairdressers, Hairstylists, and Cosmetologists",
+   "soc": "39-5012",
+   "exposure": 0.0304,
+   "share": 0.02,
+   "auto": 44.09,
+   "aug": 55.91
+  },
+  {
+   "group": "서비스",
+   "ko": "경찰관",
+   "en": "Police and Sheriff's Patrol Officers",
+   "soc": "33-3051",
+   "exposure": 0.1234,
+   "share": 0.01,
+   "auto": 59.01,
+   "aug": 40.99
+  }
+ ]
+};
