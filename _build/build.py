@@ -524,11 +524,13 @@ def build_jobs(data):
 
 
 # ---------------------------------------------------------------- 요금제 비교
-def build_pricing():
+def load_pricing():
     f = BUILD / 'pricing.json'
-    if not f.exists():
-        return []
-    P = json.loads(f.read_text(encoding='utf-8'))
+    return json.loads(f.read_text(encoding='utf-8')) if f.exists() else None
+
+
+def pricing_body(P, mode):
+    """요금제 비교 본문. mode='page'는 웹사이트 /pricing/, mode='view'는 트래커 안 화면(다른 사이트로 안 넘어감)."""
     cos = P['companies']
     blocks = []
     for t in P['tiers']:
@@ -544,37 +546,66 @@ def build_pricing():
             cards.append(f'<div class="pr-card">{co}<p class="pr-plan">{e(pl["plan"])}</p>'
                          f'<p class="pr-price">{e(pl["price"])}</p>{sub}<ul>{pts}</ul></div>')
         blocks.append(f'''  <section class="pr-tier">
-    <h2 class="pr-tier-h">{e(t["name"])} <span>{e(t["hint"])}</span></h2>
+    <h3 class="pr-tier-h">{e(t["name"])} <span>{e(t["hint"])}</span></h3>
     <div class="pr-cards">{"".join(cards)}</div>
   </section>''')
     summary = ''.join(f'<li>{rich(x)}</li>' for x in P.get('summary', []))
+    ana = []
+    for a in P.get('analysis', []):
+        items = ''.join(f'<li>{rich(x)}</li>' for x in a.get('items', []))
+        read = ''.join(f'<li>{rich(x)}</li>' for x in a.get('read', []))
+        src = e(a.get('src', ''))
+        if a.get('src_url'):
+            src = f'<a href="{e(a["src_url"])}" target="_blank" rel="noopener">{src}</a>'
+        ana.append(f'''  <article class="ait-log-body pr-ana">
+    <h3>{e(a["title"])}</h3>
+    <div class="ait-log-facts"><ul>{items}</ul></div>
+    <div class="ait-log-read"><h4>해석</h4><ul>{read}</ul></div>
+    <p class="pr-ana-src">출처: {src}</p>
+  </article>''')
+    picks = ''.join(f'<div class="pr-pick"><p class="pr-pick-k">{e(k)}</p><p class="pr-pick-v">{rich(v)}</p></div>' for k, v in P.get('picks', []))
     srcs = ''.join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(l)}</a></li>' for l, u in P['sources'])
-    body = f'''  <header class="ait-vh pg-head">
-    <h1 class="ait-h2">ChatGPT, Claude, Gemini 요금제 한눈에 비교</h1>
-    <p class="ait-lede">세 회사 AI의 무료·유료 요금제를 가격대별로 나란히 놓았어요. 같은 가격대끼리 비교하면 돼요.</p>
-    <p class="pg-sub">{kdate(P["checked"])}에 각 회사 공식 페이지에서 확인한 미국 달러 가격이에요. 나라마다 가격이 다를 수 있다고 OpenAI와 Google이 밝히고 있어서, 결제 전에 공식 페이지를 꼭 다시 보세요.</p>
+    hx = 'h1' if mode == 'page' else 'h2'
+    score_link = (f'<a href="{href("")}">트래커의 종합 점수</a>' if mode == 'page'
+                  else '<a href="#about-leader" data-goto="about-leader">종합 점수 화면</a>')
+    return f'''  <header class="ait-vh pg-head">
+    <{hx} class="ait-h2">ChatGPT, Claude, Gemini 요금제 비교</{hx}>
+    <p class="ait-lede">세 회사 AI 요금제를 가격대별로 나란히 놓고, 이 사이트의 종합 점수와 엮어서 어떤 요금제가 누구한테 맞는지 정리했어요.</p>
+    <p class="pg-sub">{kdate(P["checked"])}에 각 회사 공식 페이지에서 확인한 미국 달러 가격이에요. 나라마다 가격이 다를 수 있으니 결제 전에 공식 페이지를 꼭 다시 보세요.</p>
   </header>
   <section class="ait-block ait-career pr-summary">
-    <h2 class="pg-h3">한눈에 보면</h2>
+    <h3 class="pg-h3">한눈에 보면</h3>
     <ul>{summary}</ul>
   </section>
+  <section class="pr-group">
+    <h2 class="pr-group-h">요금제 표</h2>
 {chr(10).join(blocks)}
-  <section class="ait-block ait-career">
-    <h2 class="pg-h3">이렇게 고르면 돼요</h2>
-    <ul>
-      <li>궁금한 걸 묻고 공부한 걸 정리하는 정도면 무료부터 써 보세요. 같은 질문을 세 곳에 해 보고 답이 마음에 드는 쪽을 고르면 돼요.</li>
-      <li>무료가 자주 막힐 때만 한 단계 올려요. 기본 유료 요금제는 세 곳 다 한 달 20달러 안팎이에요.</li>
-      <li>요금제마다 쓸 수 있는 모델이 달라요. 어떤 모델이 실력이 좋은지는 <a href="{href("")}">트래커의 종합 점수</a>에서 볼 수 있어요.</li>
-      <li>가격과 사용량은 자주 바뀌어요. 이 표는 확인한 날짜 기준이에요.</li>
-    </ul>
+  </section>
+  <section class="pr-group">
+    <h2 class="pr-group-h">따져 보면</h2>
+    <div class="pr-anas">
+{chr(10).join(ana)}
+    </div>
+  </section>
+  <section class="ait-block pr-picks-box">
+    <h3 class="pg-h3">이런 사람에겐 이 요금제</h3>
+    <p class="pg-sub">위 분석을 바탕으로 한 제 정리예요. 정답이 아니라 출발점으로 봐 주세요.</p>
+    <div class="pr-picks">{picks}</div>
+    <p class="pg-sub">모델 실력은 {score_link}에서 더 자세히 볼 수 있어요.</p>
   </section>
   <section class="ait-block ait-career">
-    <h2 class="pg-h3">출처</h2>
+    <h3 class="pg-h3">출처</h3>
     <ul class="pr-src">{srcs}</ul>
   </section>'''
+
+
+def build_pricing():
+    P = load_pricing()
+    if not P:
+        return []
     page('pricing/', f'ChatGPT, Claude, Gemini 요금제 비교 | {NAME}',
-         'ChatGPT, Claude, Gemini의 무료·유료 AI 요금제를 가격대별로 비교했어요. 각 회사 공식 페이지에서 확인한 가격과 사용량을 날짜와 함께 정리했어요.',
-         body, 'pricing', crumbs=[(NAME, ''), ('요금제 비교', 'pricing/')])
+         'ChatGPT, Claude, Gemini의 무료·유료 AI 요금제를 가격대별로 비교하고, 모델 점수와 1년 비용, 학생 혜택까지 따져 상황별로 정리했어요.',
+         pricing_body(P, 'page'), 'pricing', crumbs=[(NAME, ''), ('요금제 비교', 'pricing/')])
     return [('pricing/', P['checked'])]
 
 
@@ -683,13 +714,16 @@ def build_home(data, items, jobs):
     src = src.replace('<script src="app.js"></script>', inject + f'<script src="app.js?v={ASSET_V}"></script>', 1)
     src = src.replace('<script src="data.js"></script>', f'<script src="data.js?v={ASSET_V}"></script>', 1)
     src = re.sub(r'\s*<p class="ait-art-only">.*?</p>', '', src, count=1, flags=re.S)  # 아티팩트 전용 줄은 웹사이트에서 뺀다
+    P = load_pricing()
+    pview = pricing_body(P, 'view') if P else ''
+    src = src.replace('<!-- PRICING -->', pview, 1)
     # 아티팩트에서 웹사이트로 가는 절대 주소는 웹사이트에서는 같은 창 상대 주소로 바꾼다
     src = re.sub(r'href="https://bygraduation\.github\.io/([^"]*)" target="_blank" rel="noopener"', lambda m: f'href="{href(m.group(1))}"', src)
     # 4) 바닥글에 사이트 메뉴
     src = src.replace('  </footer>', '    ' + FOOTER_LINKS() + '\n  </footer>', 1)
     (ROOT / 'index.html').write_text(src, encoding='utf-8')
     # 아티팩트용 index.html: data.js 주소에 내용 해시를 붙여, 새 소식이 올라가면 바로 보이게 한다.
-    art = (BUILD / 'src' / 'index.html').read_text(encoding='utf-8')
+    art = (BUILD / 'src' / 'index.html').read_text(encoding='utf-8').replace('<!-- PRICING -->', pview, 1)
     art = re.sub(r'<script src="data\.js(\?v=[0-9a-f]+)?"></script>', f'<script src="data.js?v={DATA_V}"></script>', art, count=1)
     (BUILD / 'artifact').mkdir(exist_ok=True)
     (BUILD / 'artifact' / 'index.html').write_text(art, encoding='utf-8')
