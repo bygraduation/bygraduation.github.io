@@ -31,7 +31,18 @@ BASE = (urllib.parse.urlparse(SITE).path.rstrip('/') or '') + '/'
 NAME = CFG.get('site_name', 'AI 수준 트래커')
 INSTA = CFG.get('instagram', 'https://www.instagram.com/by.graduation/')
 ADS = (CFG.get('adsense_client') or '').strip()
-ASSET_V = datetime.date.today().strftime('%Y%m%d')
+# 캐시 무효화: 파일 내용이 바뀌면 주소 뒤 ?v= 값도 바뀌어서 브라우저가 옛 data.js를 쓰지 않는다.
+# (날짜로 하면 같은 날 두 번 올리거나 서울과 UTC 날짜가 다를 때 옛 파일이 그대로 보인다.)
+import hashlib
+def _hash(*names):
+    h = hashlib.sha1()
+    for n in names:
+        f = ROOT / n
+        if f.exists():
+            h.update(f.read_bytes())
+    return h.hexdigest()[:10]
+ASSET_V = _hash('data.js', 'app.js', 'assets/page.css', '_build/src/index.html')
+DATA_V = _hash('data.js')
 
 # 직업 주소: SOC 코드 -> 짧은 영어 이름. 새 직업이 data.js에 생기면 여기 한 줄 넣는다(없으면 영어 직업명으로 만든다).
 JOB_SLUG = {
@@ -618,6 +629,11 @@ def build_home(data, items, jobs):
     # 4) 바닥글에 사이트 메뉴
     src = src.replace('  </footer>', '    ' + FOOTER_LINKS() + '\n  </footer>', 1)
     (ROOT / 'index.html').write_text(src, encoding='utf-8')
+    # 아티팩트용 index.html: data.js 주소에 내용 해시를 붙여, 새 소식이 올라가면 바로 보이게 한다.
+    art = (BUILD / 'src' / 'index.html').read_text(encoding='utf-8')
+    art = re.sub(r'<script src="data\.js(\?v=[0-9a-f]+)?"></script>', f'<script src="data.js?v={DATA_V}"></script>', art, count=1)
+    (BUILD / 'artifact').mkdir(exist_ok=True)
+    (BUILD / 'artifact' / 'index.html').write_text(art, encoding='utf-8')
     return [('', fetched)]
 
 
