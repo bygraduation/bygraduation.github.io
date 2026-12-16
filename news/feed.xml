@@ -5,6 +5,11 @@
 <description>AI 모델, 연구, 일자리 통계 가운데 원문으로 확인한 소식</description>
 <language>ko</language>
 <atom:link href="https://bygraduation.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>ChatGPT가 맥 화면을 직접 만져요. 일 하나에 11분 걸리던 게 2분</title><link>https://bygraduation.github.io/news/2026-12-16-2/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-16-2/</guid><pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate><description>12월 14일, OpenAI가 Skydive를 냈어요. ChatGPT 맥 앱이 화면을 보면서 직접 클릭하고 타자 치는 기능이에요.
+말로 시켜도 되고 글로 시켜도 돼요.
+OpenAI 발표로는 컴퓨터 사용 시험 OSWorld 2.1에서 일 하나에 걸린 시간이 11분에서 약 2분으로 줄었어요. 정확도는 예전 기능과 비슷했다고 해요.
+같은 글에 사람이 이 시험 일을 하는 데 걸린 시간은 중간값 1.6시간이라고 적혀 있어요.
+지금은 Pro와 Business Premium 요금제에서만 쓸 수 있고, 윈도우는 곧 나온다고 했어요.</description></item>
 <item><title>OpenAI가 빌의 추측 증명을 냈어요. 페르마 정리의 새 증명이기도 해요</title><link>https://bygraduation.github.io/news/2026-12-16/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-16/</guid><pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate><description>12월 14일, OpenAI가 빌의 추측을 증명했다는 원고 4편을 올렸어요.
 빌의 추측은 x^i + y^j = z^k(i, j, k는 모두 3 이상)를 만족하는 양의 정수 x, y, z에는 늘 공통 소인수가 있다는 문제예요.
 지수 셋이 모두 같으면 페르마의 마지막 정리가 돼요. 그래서 OpenAI는 페르마 정리의 새 증명도 된다고 했어요.
