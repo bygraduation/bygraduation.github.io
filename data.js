@@ -2546,6 +2546,13 @@ window.AIT_DATA = {
  ],
  "updates": [
   {
+   "date": "2026-12-17",
+   "title": "Anthropic이 AI와 일자리 보고서를 냈어요. 생산성은 올랐고 실업은 아직 그대로",
+   "facts": "12월 15일, Anthropic 경제팀이 미국 자료로 AI가 일과 일자리에 준 영향을 정리한 보고서를 냈어요.\nAI를 많이 쓰는 업종 상위 4분의 1은 2025년부터 1년 생산성 증가가 다른 업종보다 6%p 빨랐어요.\nAI를 많이 쓰는 일과 덜 쓰는 일 사이 실업률 차이는 코로나 이후 거의 그대로예요. 실질 시급도 두 쪽이 거의 같이 움직였어요.\n미국 4년제 대학 컴퓨터 계열 입학생은 2024년 정점보다 20% 가까이 줄었어요.\n설문에서 'AI가 내 업무 중 혼자 할 수 있는 비율'은 4월 36%에서 10월 44%로 올랐어요.",
+   "interpretation": "보고서는 생산성이 오른 걸 AI 하나 때문이라고 보기 어렵다고 적었어요. 재택근무, 금리 같은 다른 이유도 섞여 있어요.\n설문은 약 650명에게 다시 물어본 거고 가중치를 주지 않아서, 미국 전체 생각이라고 보긴 어려워요.\n전체 실업률에는 아직 큰 변화가 없지만 처음 일을 찾는 사람 쪽은 이 자료로 잘 안 잡힌다고 보고서가 적었어요. 신입 사다리가 좁아진다는 이야기와 같은 방향으로 봤어요(추측).",
+   "links": "Anthropic · Economic Index 2026년 12월 보고서(2026.12.15)|https://www.anthropic.com/research/economic-index-december-2026-report"
+  },
+  {
    "date": "2026-12-16",
    "title": "ChatGPT가 맥 화면을 직접 만져요. 일 하나에 11분 걸리던 게 2분",
    "facts": "12월 14일, OpenAI가 Skydive를 냈어요. ChatGPT 맥 앱이 화면을 보면서 직접 클릭하고 타자 치는 기능이에요.\n말로 시켜도 되고 글로 시켜도 돼요.\nOpenAI 발표로는 컴퓨터 사용 시험 OSWorld 2.1에서 일 하나에 걸린 시간이 11분에서 약 2분으로 줄었어요. 정확도는 예전 기능과 비슷했다고 해요.\n같은 글에 사람이 이 시험 일을 하는 데 걸린 시간은 중간값 1.6시간이라고 적혀 있어요.\n지금은 Pro와 Business Premium 요금제에서만 쓸 수 있고, 윈도우는 곧 나온다고 했어요.",
@@ -2555,9 +2562,9 @@ window.AIT_DATA = {
   {
    "date": "2026-12-16",
    "title": "OpenAI가 빌의 추측 증명을 냈어요. 페르마 정리의 새 증명이기도 해요",
-   "facts": "12월 14일, OpenAI가 빌의 추측을 증명했다는 원고 4편을 올렸어요.\n빌의 추측은 x^i + y^j = z^k(i, j, k는 모두 3 이상)를 만족하는 양의 정수 x, y, z에는 늘 공통 소인수가 있다는 문제예요.\n지수 셋이 모두 같으면 페르마의 마지막 정리가 돼요. 그래서 OpenAI는 페르마 정리의 새 증명도 된다고 했어요.\n증명 검사 프로그램 Lean으로 핵심 정리를 확인한 파일도 같이 올렸어요. 이 Lean 증명은 원고와 다른 방법을 써요.\n같이 올린 컴퓨터 검사 프로그램은 원고 속 일부 부등식과 다른 논문에서 가져온 계산은 확인하지 않는다고 적혀 있어요.",
-   "interpretation": "아직은 'OpenAI가 원고와 Lean 검사 파일을 올렸다'까지예요. 다른 수학자가 따로 확인했다는 원문은 오늘 못 찾았어요.\n12월 12일 리만 가설 소식에 이어 이틀 만에 또 오래된 난제 발표가 나왔어요. AI 회사들이 수학 난제로 실력을 보여 주는 흐름이 이어지는 걸로 봤어요(추측).\n이 사이트 그래프(종합 점수, 일의 길이)에는 안 잡히는 소식이에요.",
-   "links": "OpenAI · 수학 결과 기록(2026.12.14)|https://github.com/openai/math/blob/main/history.md\nOpenAI · 빌의 추측 Lean 검사 범위 안내|https://github.com/openai/math/blob/main/lean/docs/385.md\nOpenAI · 빌의 추측 컴퓨터 검사 안내|https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/verification/README.md\nWikipedia · Beal conjecture|https://en.wikipedia.org/wiki/Beal_conjecture"
+   "facts": "12월 14일, OpenAI가 빌의 추측을 증명했다는 원고 4편을 올렸어요.\n빌의 추측은 x^i + y^j = z^k(i, j, k는 모두 3 이상)를 만족하는 양의 정수 x, y, z에는 늘 공통 소인수가 있다는 문제예요.\n지수 셋이 모두 같으면 페르마의 마지막 정리가 돼요. 그래서 OpenAI는 페르마 정리의 새 증명도 된다고 했어요.\n증명 검사 프로그램 Lean으로 핵심 정리를 확인한 파일도 같이 올렸어요. 이 Lean 증명은 원고와 다른 방법을 써요.\n같이 올린 컴퓨터 검사 프로그램은 원고 속 일부 부등식과 다른 논문에서 가져온 계산은 확인하지 않는다고 적혀 있어요.\n(12월 17일 덧붙임) 12월 15일, MIT 수학자 앤드루 서덜랜드가 Lean 검사 파일을 따로 돌려 봤고 검사가 모두 통과했다고 올렸어요. 다만 Lean 문장이 원고 주장과 같은 뜻인지는 이 검사로 정해지지 않는다고 적었어요.",
+   "interpretation": "Lean 파일은 바깥 수학자가 따로 돌려서 통과했어요. 원고 자체를 수학자들이 검토한 결과는 아직 못 찾았어요.\n12월 12일 리만 가설 소식에 이어 이틀 만에 또 오래된 난제 발표가 나왔어요. AI 회사들이 수학 난제로 실력을 보여 주는 흐름이 이어지는 걸로 봤어요(추측).\n이 사이트 그래프(종합 점수, 일의 길이)에는 안 잡히는 소식이에요.",
+   "links": "OpenAI · 수학 결과 기록(2026.12.14)|https://github.com/openai/math/blob/main/history.md\nOpenAI · 빌의 추측 Lean 검사 범위 안내|https://github.com/openai/math/blob/main/lean/docs/385.md\nOpenAI · 빌의 추측 컴퓨터 검사 안내|https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/verification/README.md\nWikipedia · Beal conjecture|https://en.wikipedia.org/wiki/Beal_conjecture\nMIT 앤드루 서덜랜드 · 빌의 추측 Lean 검사 결과(2026.12.15)|https://math.mit.edu/~drew/beal/"
   },
   {
    "date": "2026-12-15",
