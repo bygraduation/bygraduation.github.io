@@ -5,6 +5,11 @@
 <description>AI 모델, 연구, 일자리 통계 가운데 원문으로 확인한 소식</description>
 <language>ko</language>
 <atom:link href="https://bygraduation.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Claude 수천 개가 생물학 가설을 찾았어요. 실험으로 확인된 건 아직 없어요</title><link>https://bygraduation.github.io/news/2026-12-19/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-19/</guid><pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate><description>12월 17일, Anthropic이 Claude Conjectures를 공개했어요. AI가 찾아낸 생물학 가설(추측) 목록이에요.
+두 달 동안 수천 개의 Claude가 팀으로 일하면서 후보 수만 개를 냈고, 그중 몇백 개를 골라 공개했어요.
+가설은 AI끼리 서로 검토하고, 기존 논문에 이미 있는지 찾아본 뒤, 과학자가 다듬었다고 해요.
+실험실 예비 결과가 뒷받침하는 가설은 4개예요.
+이 가설을 실험해 볼 대학·비영리 연구실에 최대 1억 달러를 지원한대요. 과제 하나에 현금 12만 달러와 Claude 사용권 10만 달러예요.</description></item>
 <item><title>구글이 10억 달러를 내기로 했어요. 학교가 검색 AI를 끌 수 있게 돼요</title><link>https://bygraduation.github.io/news/2026-12-18/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-18/</guid><pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate><description>12월 16일, 미국 공정거래위원회(FTC)가 구글과 10억 달러 합의를 발표했어요. 미국 어린이 개인정보 보호법 위반으로는 역대 가장 큰 금액이래요.
 FTC는 구글이 13세 미만 어린이에게 Gemini와 검색 AI 모드를 기본으로 켜 두고, 부모와 학교에 제대로 알리거나 동의를 받지 않았다고 봤어요.
 합의안에는 어린이가 Gemini로 남긴 개인정보 삭제, 부모가 Gemini를 켜고 끄는 기능이 들어 있어요.
