@@ -5,6 +5,10 @@
 <description>AI 모델, 연구, 일자리 통계 가운데 원문으로 확인한 소식</description>
 <language>ko</language>
 <atom:link href="https://bygraduation.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>미국 중고차 회사 전화는 AI가 다 받아요. 상담 직원은 3천 명대에서 900명</title><link>https://bygraduation.github.io/news/2026-12-20/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-20/</guid><pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate><description>12월 17일, 미국 중고차 회사 CarMax가 실적 발표 통화에서 AI 이야기를 했어요.
+CEO는 고객 상담 센터와 매장으로 걸려 오는 전화 100%를 AI가 먼저 받고 있다고 했어요. AI 상담 회사 Sierra와 같이 만든 거래요.
+CFO는 상담 센터 직원이 몇 년 전 가장 많을 때 3,000명이 넘었고, 이번 분기 끝에는 900명이라고 했어요.
+900명은 1년 전보다 30% 줄어든 숫자래요.</description></item>
 <item><title>Claude 수천 개가 생물학 가설을 찾았어요. 실험 확인은 이제부터예요</title><link>https://bygraduation.github.io/news/2026-12-19/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-19/</guid><pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate><description>12월 17일, Anthropic이 Claude Conjectures를 공개했어요. AI가 찾아낸 생물학 가설(추측) 목록이에요.
 두 달 동안 수천 개의 Claude가 팀으로 일하면서 후보 수만 개를 냈고, 그중 몇백 개를 골라 공개했어요.
 가설은 AI끼리 서로 검토하고, 기존 논문에 이미 있는지 찾아본 뒤, 과학자가 다듬었다고 해요.
