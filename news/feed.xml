@@ -5,6 +5,12 @@
 <description>AI 모델, 연구, 일자리 통계 가운데 원문으로 확인한 소식</description>
 <language>ko</language>
 <atom:link href="https://bygraduation.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>Claude Opus 5.6 나왔어요. 다른 회사와 비교한 시험 8개 중 7개 1등</title><link>https://bygraduation.github.io/news/2026-12-23/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-23/</guid><pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate><description>12월 21일, Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 냈어요. 무료 사용자는 Sonnet 5.6을 기본으로 써요.
+가격은 그대로예요. Opus 5.6은 입력 100만 토큰에 4달러, 출력 20달러예요.
+Anthropic 표에서 GPT-6.3 Astra, Gemini 4 Neon과 같이 비교한 시험은 8개예요. Opus 5.6은 그중 7개에서 1등이었어요.
+업무 자동화 시험(AutomationBench 1.5)만 Gemini 4 Neon이 71.0%로 Opus 5.6(63.0%)보다 높았어요.
+Artificial Analysis 종합 지수는 Opus 5.6이 65, GPT-6.3 Astra가 61, Gemini 4 Neon이 59예요.
+과학 연구 시험(Terminal-Bench-Science)은 79.3% 대 78.9%로 GPT-6.3 Astra와 거의 같았어요.</description></item>
 <item><title>처음 보는 3D 퍼즐을 AI가 98% 풀었어요. 6개월 전엔 26%였어요</title><link>https://bygraduation.github.io/news/2026-12-22/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-22/</guid><pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate><description>12월 17일, Apple과 Stanford 연구팀이 Flint라는 시험을 논문으로 냈어요. 처음 보는 3D 공간에서 화면만 보고 장치를 움직여 퍼즐을 푸는 시험이에요. 퍼즐은 283개고, 뭘 해야 하는지도 AI가 알아내야 해요.
 퍼즐 하나에 500달러까지 쓰게 했을 때, 2026년 5월 말에 나온 Claude Opus 4.8은 25.6%를 풀었어요.
 11월에 나온 Gemini 4 Neon은 98.1%를 풀었어요. 연구팀은 6개월 만에 실패율이 39분의 1로 줄었다고 했어요.

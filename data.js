@@ -2546,6 +2546,13 @@ window.AIT_DATA = {
  ],
  "updates": [
   {
+   "date": "2026-12-23",
+   "title": "Claude Opus 5.6 나왔어요. 다른 회사와 비교한 시험 8개 중 7개 1등",
+   "facts": "12월 21일, Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 냈어요. 무료 사용자는 Sonnet 5.6을 기본으로 써요.\n가격은 그대로예요. Opus 5.6은 입력 100만 토큰에 4달러, 출력 20달러예요.\nAnthropic 표에서 GPT-6.3 Astra, Gemini 4 Neon과 같이 비교한 시험은 8개예요. Opus 5.6은 그중 7개에서 1등이었어요.\n업무 자동화 시험(AutomationBench 1.5)만 Gemini 4 Neon이 71.0%로 Opus 5.6(63.0%)보다 높았어요.\nArtificial Analysis 종합 지수는 Opus 5.6이 65, GPT-6.3 Astra가 61, Gemini 4 Neon이 59예요.\n과학 연구 시험(Terminal-Bench-Science)은 79.3% 대 78.9%로 GPT-6.3 Astra와 거의 같았어요.",
+   "interpretation": "점수는 모두 Anthropic이 낸 발표 글의 표예요. 영국 AI 보안연구소와 METR이 출시 전에 시험해 봤다고 했지만, 그 결과는 발표 글이 아니라 따로 낸 문서(시스템 카드)에 있어요.\n이 사이트의 종합 점수(Epoch ECI)에는 아직 Opus 5.6이 안 들어갔어요. 들어오면 그래프에 반영할게요.\n12월 14일 GPT-6.3 Astra, 11월 Gemini 4 Neon에 이어 한 달 사이에 세 회사가 차례로 1등을 주고받는 흐름으로 봤어요(추측).\n참고로 이 트래커 정리는 Claude가 돕고 있어서, Anthropic 소식일수록 회사 발표와 바깥 평가를 더 나눠서 적었어요.",
+   "links": "Anthropic · Introducing Claude Opus 5.6 and Claude Sonnet 5.6(2026.12.21)|https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
    "date": "2026-12-22",
    "title": "처음 보는 3D 퍼즐을 AI가 98% 풀었어요. 6개월 전엔 26%였어요",
    "facts": "12월 17일, Apple과 Stanford 연구팀이 Flint라는 시험을 논문으로 냈어요. 처음 보는 3D 공간에서 화면만 보고 장치를 움직여 퍼즐을 푸는 시험이에요. 퍼즐은 283개고, 뭘 해야 하는지도 AI가 알아내야 해요.\n퍼즐 하나에 500달러까지 쓰게 했을 때, 2026년 5월 말에 나온 Claude Opus 4.8은 25.6%를 풀었어요.\n11월에 나온 Gemini 4 Neon은 98.1%를 풀었어요. 연구팀은 6개월 만에 실패율이 39분의 1로 줄었다고 했어요.\n같은 조건에서 GPT-6 Astra는 92.5%, Claude Opus 5.5는 85.7%였어요.\n사람 테스터 2명은 평균 92.9%를 풀었어요.",
