@@ -2546,6 +2546,13 @@ window.AIT_DATA = {
  ],
  "updates": [
   {
+   "date": "2026-12-24",
+   "title": "노트북용 공개 AI는 최고 AI보다 11개월 늦어요. 그 거리는 조금씩 벌어져요",
+   "facts": "12월 22일, AI 실력을 재는 기관 Epoch AI가 노트북용 공개 AI를 따로 분석했어요.\n여기서 노트북용은 400억 개 미만 파라미터에 누구나 내려받을 수 있는 모델이에요. 48GB 맥북 프로에서 돌아가요.\n이런 모델은 최고 수준 AI 점수에 평균 11.2개월 늦게 도착했어요(90% 범위 9.8~12.2개월).\n지금 노트북용 1등은 12월 18일 나온 Meta의 Muse Glimmer 1.5로, 종합 점수(ECI) 156.3이에요. 2026년 2월쯤 최고 모델과 비슷한 수준이래요.\n2024년 1월부터 노트북용은 1년에 13.5점, 최고 모델은 17.2점씩 올랐어요.",
+   "interpretation": "올라가는 속도가 최고 모델 쪽이 더 빨라서, 시간이 갈수록 거리가 조금씩 벌어진다고 Epoch 그래프에 나와요.\n시험마다 달라요. 코딩 시험에서는 5~7개월 차이지만, 외운 지식을 묻는 시험에서는 28개월 차이가 났어요.\nEpoch는 Claude Fable 5 수준의 노트북용 모델이 2027년 중반쯤(90% 범위 5~11월) 나올 거로 예상했어요. 예상이지 확정은 아니에요.\n인터넷 없이 내 컴퓨터에서 쓰는 AI도 1년 정도 늦게 비슷한 실력을 갖게 된다는 뜻으로 봤어요(추측).",
+   "links": "Epoch AI · 노트북용 공개 모델과 최고 수준의 차이(2026.12.22)|https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+  },
+  {
    "date": "2026-12-23",
    "title": "Claude Opus 5.6 나왔어요. 다른 회사와 비교한 시험 8개 중 7개 1등",
    "facts": "12월 21일, Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 냈어요. 무료 사용자는 Sonnet 5.6을 기본으로 써요.\n가격은 그대로예요. Opus 5.6은 입력 100만 토큰에 4달러, 출력 20달러예요.\nAnthropic 표에서 GPT-6.3 Astra, Gemini 4 Neon과 같이 비교한 시험은 8개예요. Opus 5.6은 그중 7개에서 1등이었어요.\n업무 자동화 시험(AutomationBench 1.5)만 Gemini 4 Neon이 71.0%로 Opus 5.6(63.0%)보다 높았어요.\nArtificial Analysis 종합 지수는 Opus 5.6이 65, GPT-6.3 Astra가 61, Gemini 4 Neon이 59예요.\n과학 연구 시험(Terminal-Bench-Science)은 79.3% 대 78.9%로 GPT-6.3 Astra와 거의 같았어요.",

@@ -5,6 +5,11 @@
 <description>AI 모델, 연구, 일자리 통계 가운데 원문으로 확인한 소식</description>
 <language>ko</language>
 <atom:link href="https://bygraduation.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>노트북용 공개 AI는 최고 AI보다 11개월 늦어요. 그 거리는 조금씩 벌어져요</title><link>https://bygraduation.github.io/news/2026-12-24/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-24/</guid><pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate><description>12월 22일, AI 실력을 재는 기관 Epoch AI가 노트북용 공개 AI를 따로 분석했어요.
+여기서 노트북용은 400억 개 미만 파라미터에 누구나 내려받을 수 있는 모델이에요. 48GB 맥북 프로에서 돌아가요.
+이런 모델은 최고 수준 AI 점수에 평균 11.2개월 늦게 도착했어요(90% 범위 9.8~12.2개월).
+지금 노트북용 1등은 12월 18일 나온 Meta의 Muse Glimmer 1.5로, 종합 점수(ECI) 156.3이에요. 2026년 2월쯤 최고 모델과 비슷한 수준이래요.
+2024년 1월부터 노트북용은 1년에 13.5점, 최고 모델은 17.2점씩 올랐어요.</description></item>
 <item><title>Claude Opus 5.6 나왔어요. 다른 회사와 비교한 시험 8개 중 7개 1등</title><link>https://bygraduation.github.io/news/2026-12-23/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-23/</guid><pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate><description>12월 21일, Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 냈어요. 무료 사용자는 Sonnet 5.6을 기본으로 써요.
 가격은 그대로예요. Opus 5.6은 입력 100만 토큰에 4달러, 출력 20달러예요.
 Anthropic 표에서 GPT-6.3 Astra, Gemini 4 Neon과 같이 비교한 시험은 8개예요. Opus 5.6은 그중 7개에서 1등이었어요.
