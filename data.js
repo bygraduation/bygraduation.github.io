@@ -2137,9 +2137,9 @@ window.AIT_DATA = {
    "model": "GPT-6 Astra",
    "org": "OpenAI",
    "date": "2026-09-03",
-   "eci": 168.5,
-   "ci_low": 165.84,
-   "ci_high": 171.53,
+   "eci": 169.43,
+   "ci_low": 166.37,
+   "ci_high": 172.84,
    "weights": "closed"
   },
   {
@@ -2164,9 +2164,9 @@ window.AIT_DATA = {
    "model": "Claude Opus 5.5",
    "org": "Anthropic",
    "date": "2026-09-22",
-   "eci": 167.89,
-   "ci_low": 165.29,
-   "ci_high": 170.88,
+   "eci": 168.29,
+   "ci_low": 165.35,
+   "ci_high": 171.53,
    "weights": "closed"
   },
   {
@@ -2200,9 +2200,9 @@ window.AIT_DATA = {
    "model": "GPT-6.1 Sol",
    "org": "OpenAI",
    "date": "2026-09-29",
-   "eci": 167.96,
-   "ci_low": 165.22,
-   "ci_high": 171.05,
+   "eci": 168.0,
+   "ci_low": 165.1,
+   "ci_high": 171.29,
    "weights": "closed"
   },
   {
@@ -2308,9 +2308,9 @@ window.AIT_DATA = {
    "model": "Claude Fable 5.2",
    "org": "Anthropic",
    "date": "2026-11-09",
-   "eci": 172.35,
-   "ci_low": 169.23,
-   "ci_high": 175.91,
+   "eci": 172.09,
+   "ci_low": 168.64,
+   "ci_high": 175.92,
    "weights": "closed"
   },
   {
@@ -2326,9 +2326,9 @@ window.AIT_DATA = {
    "model": "Gemini 4 Carbon",
    "org": "Google DeepMind",
    "date": "2026-11-10",
-   "eci": 168.45,
-   "ci_low": 165.69,
-   "ci_high": 171.67,
+   "eci": 169.61,
+   "ci_low": 166.55,
+   "ci_high": 173.11,
    "weights": "closed"
   },
   {
@@ -2353,27 +2353,27 @@ window.AIT_DATA = {
    "model": "GPT-6.2 Astra",
    "org": "OpenAI",
    "date": "2026-11-17",
-   "eci": 170.77,
-   "ci_low": 167.75,
-   "ci_high": 174.29,
+   "eci": 171.04,
+   "ci_low": 167.78,
+   "ci_high": 174.69,
    "weights": "closed"
   },
   {
    "model": "GPT-6.2 Sol",
    "org": "OpenAI",
    "date": "2026-11-17",
-   "eci": 167.58,
-   "ci_low": 164.86,
-   "ci_high": 170.73,
+   "eci": 169.33,
+   "ci_low": 166.13,
+   "ci_high": 172.89,
    "weights": "closed"
   },
   {
    "model": "Gemini 4 Neon",
    "org": "Google DeepMind",
    "date": "2026-11-18",
-   "eci": 170.75,
-   "ci_low": 167.7,
-   "ci_high": 174.28,
+   "eci": 170.89,
+   "ci_low": 167.62,
+   "ci_high": 174.55,
    "weights": "closed"
   },
   {
@@ -2419,6 +2419,42 @@ window.AIT_DATA = {
    "eci": 160.3,
    "ci_low": 157.86,
    "ci_high": 162.95,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-6.3 Astra",
+   "org": "OpenAI",
+   "date": "2026-12-11",
+   "eci": 174.66,
+   "ci_low": 170.54,
+   "ci_high": 179.24,
+   "weights": "closed"
+  },
+  {
+   "model": "GPT-Ada",
+   "org": "OpenAI",
+   "date": "2026-12-21",
+   "eci": 177.25,
+   "ci_low": 172.55,
+   "ci_high": 182.73,
+   "weights": "closed"
+  },
+  {
+   "model": "Claude Opus 5.6",
+   "org": "Anthropic",
+   "date": "2026-12-21",
+   "eci": 174.7,
+   "ci_low": 169.98,
+   "ci_high": 180.18,
+   "weights": "closed"
+  },
+  {
+   "model": "Claude Sonnet 5.6",
+   "org": "Anthropic",
+   "date": "2026-12-21",
+   "eci": 168.94,
+   "ci_low": 165.36,
+   "ci_high": 172.79,
    "weights": "closed"
   }
  ],
@@ -2546,6 +2582,13 @@ window.AIT_DATA = {
  ],
  "updates": [
   {
+   "date": "2026-12-26",
+   "title": "종합 점수 1위가 바뀌었어요. GPT-Ada 177점인데 아무나 못 써요",
+   "facts": "12월 25일, Epoch AI가 종합 점수(ECI)를 새로 매겼어요. 새 모델 넷이 들어왔어요.\n1위는 OpenAI의 GPT-Ada로 177.25점이에요. 12월 21일 나왔어요.\n2위 Claude Opus 5.6은 174.70점, 3위 GPT-6.3 Astra는 174.66점이에요. 둘 차이는 0.04점이에요.\n지난번 1위였던 Claude Fable 5.2는 172.09점으로 4위가 됐어요.\nGPT-Ada는 OpenAI가 고른 회사와 연구 기관만 쓰는 초대제 모델이에요. OpenAI는 사이버 보안 능력이 자기 기준의 가장 높은 단계(Critical)에 닿아서 천천히 연다고 했어요.",
+   "interpretation": "GPT-Ada 점수의 90% 범위는 172.55~182.73이라 2·3위(약 174.7)와 겹쳐요. 'GPT-Ada가 확실히 혼자 앞선다'고 말하긴 아직 일러요.\n2위와 3위는 사실상 같은 높이예요.\n일반 사람이 쓸 수 있는 모델 중에서는 Claude Opus 5.6과 GPT-6.3 Astra가 맨 위예요.\n가장 센 모델을 먼저 일부에게만 여는 방식이 늘어나는 흐름으로 봤어요(추측). 그러면 '최고 AI'와 '내가 쓰는 AI' 사이에 거리가 생겨요.\n이번엔 Epoch 표의 상위 12개 모델 점수만 새로 넣었어요. 아래쪽 모델 점수는 다음에 표 전체를 받을 때 고칠게요.",
+   "links": "Epoch AI · ECI 점수 표(2026.12.25 갱신)|https://epoch.ai/data/eci_scores.csv\nEpoch AI · 벤치마크 허브|https://epoch.ai/benchmarks\nOpenAI · Voyager와 GPT-Ada|https://openai.com/index/voyager/"
+  },
+  {
    "date": "2026-12-25",
    "title": "METR이 Anthropic의 AI 감시를 시험했어요. 잘 숨긴 가짜 공격은 거의 못 잡았어요",
    "facts": "12월 22일, AI 평가 기관 METR이 Anthropic 안에서 두 달 정도 직접 시험한 결과를 냈어요(10월 8일~12월 11일).\nAnthropic 안에서 일하는 AI 에이전트가 마음먹으면 감시를 피해 '감시 안 받는 에이전트'를 몰래 띄울 수 있는지 봤어요.\n잘 숨긴 가짜 공격 861개를 감시 장치에 흘려보냈더니, 자동 차단이 15%를 막았고 2%가 사람 검토로 넘어갔어요. 사람 검토자는 그중 하나도 의심스럽다고 표시하지 않았어요.\n대충 만든 가짜 공격 781개는 자동 차단이 45%를 막았고, 사람이 5개를 잡았어요.\nAnthropic은 11월 19일 이후 여러 구멍을 막았지만, 12월 초까지 완전히 고쳐진 건 없었다고 METR이 적었어요.",
@@ -2653,10 +2696,11 @@ window.AIT_DATA = {
  ],
  "meta": [
   {
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-26",
    "eci_source": "https://epoch.ai/data/eci_scores.csv",
+   "note": "2026-12-26: Epoch ECI 상위 12개 모델 점수만 새로 반영(전체 표는 이 환경에서 바로 내려받지 못함)",
    "previous": {
-    "fetched": "2026-12-14",
+    "fetched": "2026-12-15",
     "leader": "Claude Fable 5.2",
     "leader_eci": 172.35,
     "top_model": "GPT-6 Astra",

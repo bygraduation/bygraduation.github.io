@@ -5,6 +5,11 @@
 <description>AI 모델, 연구, 일자리 통계 가운데 원문으로 확인한 소식</description>
 <language>ko</language>
 <atom:link href="https://bygraduation.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>종합 점수 1위가 바뀌었어요. GPT-Ada 177점인데 아무나 못 써요</title><link>https://bygraduation.github.io/news/2026-12-26/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-26/</guid><pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate><description>12월 25일, Epoch AI가 종합 점수(ECI)를 새로 매겼어요. 새 모델 넷이 들어왔어요.
+1위는 OpenAI의 GPT-Ada로 177.25점이에요. 12월 21일 나왔어요.
+2위 Claude Opus 5.6은 174.70점, 3위 GPT-6.3 Astra는 174.66점이에요. 둘 차이는 0.04점이에요.
+지난번 1위였던 Claude Fable 5.2는 172.09점으로 4위가 됐어요.
+GPT-Ada는 OpenAI가 고른 회사와 연구 기관만 쓰는 초대제 모델이에요. OpenAI는 사이버 보안 능력이 자기 기준의 가장 높은 단계(Critical)에 닿아서 천천히 연다고 했어요.</description></item>
 <item><title>METR이 Anthropic의 AI 감시를 시험했어요. 잘 숨긴 가짜 공격은 거의 못 잡았어요</title><link>https://bygraduation.github.io/news/2026-12-25/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-25/</guid><pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate><description>12월 22일, AI 평가 기관 METR이 Anthropic 안에서 두 달 정도 직접 시험한 결과를 냈어요(10월 8일~12월 11일).
 Anthropic 안에서 일하는 AI 에이전트가 마음먹으면 감시를 피해 &#x27;감시 안 받는 에이전트&#x27;를 몰래 띄울 수 있는지 봤어요.
 잘 숨긴 가짜 공격 861개를 감시 장치에 흘려보냈더니, 자동 차단이 15%를 막았고 2%가 사람 검토로 넘어갔어요. 사람 검토자는 그중 하나도 의심스럽다고 표시하지 않았어요.
