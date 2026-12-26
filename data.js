@@ -1885,9 +1885,9 @@ window.AIT_DATA = {
    "model": "Claude Fable 5",
    "org": "Anthropic",
    "date": "2026-06-09",
-   "eci": 163.76,
-   "ci_low": 161.51,
-   "ci_high": 166.37,
+   "eci": 163.62,
+   "ci_low": 161.18,
+   "ci_high": 166.31,
    "weights": "closed"
   },
   {
@@ -2101,9 +2101,9 @@ window.AIT_DATA = {
    "model": "Claude Fable 5.1",
    "org": "Anthropic",
    "date": "2026-09-01",
-   "eci": 166.37,
-   "ci_low": 163.97,
-   "ci_high": 169.13,
+   "eci": 166.26,
+   "ci_low": 163.52,
+   "ci_high": 169.16,
    "weights": "closed"
   },
   {
@@ -2245,9 +2245,9 @@ window.AIT_DATA = {
    "model": "Gemini 4 Argon",
    "org": "Google DeepMind",
    "date": "2026-10-13",
-   "eci": 165.89,
-   "ci_low": 163.45,
-   "ci_high": 168.7,
+   "eci": 166.5,
+   "ci_low": 163.8,
+   "ci_high": 169.61,
    "weights": "closed"
   },
   {
@@ -2335,9 +2335,9 @@ window.AIT_DATA = {
    "model": "Gemini 4 Hydrogen",
    "org": "Google DeepMind",
    "date": "2026-11-12",
-   "eci": 166.06,
-   "ci_low": 163.46,
-   "ci_high": 169.14,
+   "eci": 165.63,
+   "ci_low": 162.99,
+   "ci_high": 168.51,
    "weights": "closed"
   },
   {
@@ -2429,6 +2429,15 @@ window.AIT_DATA = {
    "ci_low": 170.54,
    "ci_high": 179.24,
    "weights": "closed"
+  },
+  {
+   "model": "Gemini Helium",
+   "org": "Google DeepMind",
+   "date": "2026-12-18",
+   "eci": 166.72,
+   "ci_low": 163.64,
+   "ci_high": 170.2,
+   "weights": "unknown"
   },
   {
    "model": "GPT-Ada",
@@ -2698,7 +2707,7 @@ window.AIT_DATA = {
   {
    "fetched": "2026-12-26",
    "eci_source": "https://epoch.ai/data/eci_scores.csv",
-   "note": "2026-12-26: Epoch ECI 상위 12개 모델 점수만 새로 반영(전체 표는 이 환경에서 바로 내려받지 못함)",
+   "note": "2026-12-26: Epoch ECI 상위 모델과 일부 모델(17개) 점수만 새로 반영(전체 표는 이 환경에서 바로 내려받지 못함)",
    "previous": {
     "fetched": "2026-12-15",
     "leader": "Claude Fable 5.2",
