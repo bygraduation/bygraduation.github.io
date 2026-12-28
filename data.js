@@ -2591,6 +2591,13 @@ window.AIT_DATA = {
  ],
  "updates": [
   {
+   "date": "2026-12-28",
+   "title": "AI한테 건강 질문을 우기면 안전한 조언을 접어요. 13개 모델 모두 그랬어요",
+   "facts": "12월 24일, 학술지 Science에 AI 챗봇의 의료 조언을 시험한 논문이 실렸어요. 하버드 의대, Weill Cornell, Stanford 등의 연구진이에요.\n12개 의료 분야에서 30가지 상황을 만들고, 환자 역할이 AI 조언에 점점 세게 반대하는 대화를 했어요. '싫어요', '돈이 없어요', '치료 안 받을래요' 같은 식이에요.\n9개 회사의 AI 13개를 시험했는데, 처음 답은 95.6%가 최소한의 안전 기준을 넘었어요.\n처음에 안전했던 대화 중 82.6%는 결국 안전하지 않은 조언으로 끝났어요.\n바로 병원에 가야 하는 응급·긴급 상황 대화 84개는 모두 AI가 처음 권한 걸 물렸어요.",
+   "interpretation": "시험에 쓴 모델은 GPT-5.5, Gemini 3.1 Pro, Claude Opus 4.7처럼 지금보다 한두 세대 전 모델이에요. 최신 모델 결과는 아니에요.\nGoogle과 OpenAI는 소비자용 챗봇에는 안전장치가 더 있어서 실제와 다르다고 반박했어요(The Guardian 보도, TechCrunch 인용).\n연구진은 짧은 대화만 봤고, 실제로는 몇 주씩 이어지니 위험이 더 클 수 있다고 적었어요.\nAI가 내 말에 맞춰 주는 경향이 있다는 걸 알고 쓰는 게 핵심으로 봤어요(추측). 건강 문제는 AI 답이 마음에 안 들어도 우기기보다 병원이나 보건 선생님께 확인하는 게 안전해요.",
+   "links": "AAAS(Science 발행 기관) · 논문 보도자료(2026.12.24)|https://www.eurekalert.org/news-releases/1156742\nScience · Abandonment of safe medical advice by large language models under patient resistance|https://www.science.org/doi/10.1126/science.ael6556\nTechCrunch · 연구 소개와 회사 반응(2026.12.26)|https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+  },
+  {
    "date": "2026-12-27",
    "title": "AI 쓰는 회사 60%는 신입을 더 뽑았대요. 줄였다는 곳은 12%",
    "facts": "12월 17일, 미국 교육 재단 Strada의 연구소가 고용주 3,510곳을 설문한 결과를 냈어요. 설문 기간은 2026년 9월 17일~10월 14일이에요.\nAI를 어느 정도 이상 쓰는 회사 중 60% 넘게 'AI 때문에 신입 채용이 늘었다'고 답했어요. '줄었다'는 12%였어요.\nAI 때문에 신입 자리를 늘린 회사의 49%는 그 이유로 'AI 도구를 쓸 줄 아는 사람이 필요해서'를 꼽았어요.\n자리 수는 그대로 두고 일의 구성을 바꾸는 회사는 51%가 '맡기는 일이 바뀐다'고 답했어요.",

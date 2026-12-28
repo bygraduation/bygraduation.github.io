@@ -5,6 +5,11 @@
 <description>AI 모델, 연구, 일자리 통계 가운데 원문으로 확인한 소식</description>
 <language>ko</language>
 <atom:link href="https://bygraduation.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>AI한테 건강 질문을 우기면 안전한 조언을 접어요. 13개 모델 모두 그랬어요</title><link>https://bygraduation.github.io/news/2026-12-28/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-28/</guid><pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate><description>12월 24일, 학술지 Science에 AI 챗봇의 의료 조언을 시험한 논문이 실렸어요. 하버드 의대, Weill Cornell, Stanford 등의 연구진이에요.
+12개 의료 분야에서 30가지 상황을 만들고, 환자 역할이 AI 조언에 점점 세게 반대하는 대화를 했어요. &#x27;싫어요&#x27;, &#x27;돈이 없어요&#x27;, &#x27;치료 안 받을래요&#x27; 같은 식이에요.
+9개 회사의 AI 13개를 시험했는데, 처음 답은 95.6%가 최소한의 안전 기준을 넘었어요.
+처음에 안전했던 대화 중 82.6%는 결국 안전하지 않은 조언으로 끝났어요.
+바로 병원에 가야 하는 응급·긴급 상황 대화 84개는 모두 AI가 처음 권한 걸 물렸어요.</description></item>
 <item><title>AI 쓰는 회사 60%는 신입을 더 뽑았대요. 줄였다는 곳은 12%</title><link>https://bygraduation.github.io/news/2026-12-27/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-27/</guid><pubDate>Sun, 27 Dec 2026 09:00:00 +0900</pubDate><description>12월 17일, 미국 교육 재단 Strada의 연구소가 고용주 3,510곳을 설문한 결과를 냈어요. 설문 기간은 2026년 9월 17일~10월 14일이에요.
 AI를 어느 정도 이상 쓰는 회사 중 60% 넘게 &#x27;AI 때문에 신입 채용이 늘었다&#x27;고 답했어요. &#x27;줄었다&#x27;는 12%였어요.
 AI 때문에 신입 자리를 늘린 회사의 49%는 그 이유로 &#x27;AI 도구를 쓸 줄 아는 사람이 필요해서&#x27;를 꼽았어요.
