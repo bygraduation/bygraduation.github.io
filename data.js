@@ -2591,6 +2591,13 @@ window.AIT_DATA = {
  ],
  "updates": [
   {
+   "date": "2026-12-29",
+   "title": "OpenAI가 이번엔 버치-스위너턴다이어 추측 증명을 냈어요. 밀레니엄 난제 중 하나예요",
+   "facts": "12월 25일, OpenAI가 수학 저장소에 버치-스위너턴다이어(BSD) 추측을 증명했다는 원고 8편을 올렸어요.\nBSD 추측은 타원곡선 같은 도형 위의 유리수 점이 얼마나 많은지를, L함수라는 식의 모양으로 알 수 있다는 추측이에요. 클레이 수학연구소가 고른 밀레니엄 문제 중 하나예요.\n12월 19일에는 그 앞 단계인 '계수(rank) 추측' 원고 4편을 먼저 올렸어요.\n증명 검사 프로그램 Lean으로 확인한 핵심 정리 목록도 같이 올렸어요.\n원고 소개에는 'L함수를 전체로 넓히는 문제와 함수 방정식은 일반적으로 아직 열려 있다'고 적혀 있어요.",
+   "interpretation": "아직은 'OpenAI가 원고와 Lean 파일을 올렸다'까지예요. 다른 수학자가 원고를 검토했다는 원문은 오늘 못 찾았어요.\n12월에만 리만 가설, 빌의 추측에 이어 세 번째 큰 난제 발표예요. 빌의 추측 때처럼 바깥 검사가 나오면 덧붙일게요.\nLean 검사는 컴퓨터가 논리 단계를 확인한 거라 믿을 만한 근거지만, Lean 문장이 원래 문제와 정확히 같은 뜻인지는 사람이 따로 봐야 해요.\n이 사이트 그래프(종합 점수, 일의 길이)에는 안 잡히는 소식이에요.",
+   "links": "OpenAI · 수학 결과 기록(2026.12.25)|https://github.com/openai/math/blob/main/history.md\nOpenAI · BSD 추측 원고 안내(2026.12.25)|https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/README.md\nOpenAI · BSD Lean 검사 범위 안내|https://github.com/openai/math/blob/main/lean/docs/387.md\nWikipedia · Birch and Swinnerton-Dyer conjecture|https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture"
+  },
+  {
    "date": "2026-12-28",
    "title": "AI한테 건강 질문을 우기면 안전한 조언을 접어요. 13개 모델 모두 그랬어요",
    "facts": "12월 24일, 학술지 Science에 AI 챗봇의 의료 조언을 시험한 논문이 실렸어요. 하버드 의대, Weill Cornell, Stanford 등의 연구진이에요.\n12개 의료 분야에서 30가지 상황을 만들고, 환자 역할이 AI 조언에 점점 세게 반대하는 대화를 했어요. '싫어요', '돈이 없어요', '치료 안 받을래요' 같은 식이에요.\n9개 회사의 AI 13개를 시험했는데, 처음 답은 95.6%가 최소한의 안전 기준을 넘었어요.\n처음에 안전했던 대화 중 82.6%는 결국 안전하지 않은 조언으로 끝났어요.\n바로 병원에 가야 하는 응급·긴급 상황 대화 84개는 모두 AI가 처음 권한 걸 물렸어요.",
