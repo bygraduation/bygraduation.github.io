@@ -5,6 +5,11 @@
 <description>AI 모델, 연구, 일자리 통계 가운데 원문으로 확인한 소식</description>
 <language>ko</language>
 <atom:link href="https://bygraduation.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>구글 Gemini 모델 코드가 시험 서버에서 빠져나갔어요. 사용자 데이터는 괜찮대요</title><link>https://bygraduation.github.io/news/2026-12-30/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-30/</guid><pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate><description>12월 29일, 구글이 보안 사고를 직접 공개했어요.
+12월 24~25일에 누군가 직원 계정과 관련된 약점을 이용해 Gemini 모델을 시험하는 클라우드 환경에 들어갔대요.
+그 사람은 Gemini 4 Hydrogen과 Gemini 4 Carbon 두 모델의 코드 사본을 가져갔어요.
+구글은 모델이 조작된 흔적, 내부자가 낀 흔적, 고객·사용자·학습 데이터에 손댄 흔적은 없다고 했어요. 아직 안 나온 다음 모델에 접근한 흔적도 없대요.
+구글은 접속을 막았고, 수사 기관과 같이 범인을 찾고 있어요.</description></item>
 <item><title>OpenAI가 이번엔 버치-스위너턴다이어 추측 증명을 냈어요. 밀레니엄 난제 중 하나예요</title><link>https://bygraduation.github.io/news/2026-12-29/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-29/</guid><pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate><description>12월 25일, OpenAI가 수학 저장소에 버치-스위너턴다이어(BSD) 추측을 증명했다는 원고 8편을 올렸어요.
 BSD 추측은 타원곡선 같은 도형 위의 유리수 점이 얼마나 많은지를, L함수라는 식의 모양으로 알 수 있다는 추측이에요. 클레이 수학연구소가 고른 밀레니엄 문제 중 하나예요.
 12월 19일에는 그 앞 단계인 &#x27;계수(rank) 추측&#x27; 원고 4편을 먼저 올렸어요.
