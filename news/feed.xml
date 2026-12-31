@@ -5,6 +5,11 @@
 <description>AI 모델, 연구, 일자리 통계 가운데 원문으로 확인한 소식</description>
 <language>ko</language>
 <atom:link href="https://bygraduation.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+<item><title>정부가 한국형 최고 AI 회사를 만들어요. 4조6450억 원을 넣는대요</title><link>https://bygraduation.github.io/news/2026-12-31/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-31/</guid><pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate><description>12월 30일, 과학기술정보통신부가 과학기술관계장관회의에서 &#x27;프론티어 AI&#x27; 계획을 발표했어요.
+정부가 2027년에 4조6450억 원을 출자해서 민간 기업과 같이 AI 회사를 새로 만든대요.
+지분은 공공이 30% 미만, 민간이 70% 넘게 가져요. 최대주주는 민간 기업이에요.
+참여할 기업 컨소시엄은 12월 31일부터 2027년 3월 30일까지 모집하고, 회사는 2027년 7월 출범이 목표예요.
+목표는 2027년에 세계 최상위 공개형 AI 모델과 비슷한 성능을 내고, 길게는 폐쇄형까지 포함한 최고 AI와 겨루는 거예요. 파라미터 2조 개 이상 모델을 만든다는 계획도 있어요.</description></item>
 <item><title>구글 Gemini 모델 코드가 시험 서버에서 빠져나갔어요. 사용자 데이터는 괜찮대요</title><link>https://bygraduation.github.io/news/2026-12-30/</link><guid isPermaLink="true">https://bygraduation.github.io/news/2026-12-30/</guid><pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate><description>12월 29일, 구글이 보안 사고를 직접 공개했어요.
 12월 24~25일에 누군가 직원 계정과 관련된 약점을 이용해 Gemini 모델을 시험하는 클라우드 환경에 들어갔대요.
 그 사람은 Gemini 4 Hydrogen과 Gemini 4 Carbon 두 모델의 코드 사본을 가져갔어요.
